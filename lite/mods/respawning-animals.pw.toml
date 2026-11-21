@@ -1,0 +1,12 @@
+name = "Respawning Animals"
+filename = "RespawningAnimals-v8.2.1-1.20.1-Forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0cefae421b7f93d5ec1189a7a3757dd4ef248e54"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 6016267
+project-id = 322765

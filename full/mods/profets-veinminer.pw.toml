@@ -1,0 +1,12 @@
+name = "Profet's Veinminer"
+filename = "veinminer-2.1.0-1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a596abbe059c76cd62470ef43fe13b12a71ffdb0"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9572180
+project-id = 1709829

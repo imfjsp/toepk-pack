@@ -484,6 +484,7 @@ tier,kind,item
 2,MAGIC,irons_spellbooks:uncommon_ink
 2,MAGIC,irons_spellbooks:visibility_ring
 2,MAGIC,irons_spellbooks:wayward_compass
+2,MAGIC,legendary_spellbooks:tempest_upgrade_template
 2,MAGIC,traveloptics:eldritch_upgrade_orb
 2,MAGIC,wom:golden_staff
 2,MAGIC,wom:iron_staff
@@ -847,6 +848,9 @@ tier,kind,item
 3,MAGIC,irons_spellbooks:villager_spell_book
 3,MAGIC,irons_spellbooks:wicked_bone_ring
 3,MAGIC,irons_spellbooks:wimpy_spell_book
+3,MAGIC,legendary_spellbooks:annihilators_protocol
+3,MAGIC,legendary_spellbooks:stormbound_grimoire
+3,MAGIC,legendary_spellbooks:upgrade_orb_annihilation
 3,MAGIC,traveloptics:aqua_upgrade_orb
 3,MAGIC,traveloptics:archive_of_abyssal_secrets
 3,MAGIC,traveloptics:chronicles_of_the_firelord
@@ -1956,6 +1960,10 @@ tier,kind,item
 6,ARMOR,legendary_monsters:annihilator_chestplate
 6,ARMOR,legendary_monsters:annihilator_helmet
 6,ARMOR,legendary_monsters:annihilator_leggings
+6,ARMOR,legendary_spellbooks:oblivionmancer_boots
+6,ARMOR,legendary_spellbooks:oblivionmancer_hat
+6,ARMOR,legendary_spellbooks:oblivionmancer_leggings
+6,ARMOR,legendary_spellbooks:oblivionmancer_robe
 6,ARMOR,monsterexpansion:leivekilth_boots
 6,ARMOR,monsterexpansion:leivekilth_chestplate
 6,ARMOR,monsterexpansion:leivekilth_helmet
@@ -2099,6 +2107,10 @@ tier,kind,item
 7,ARMOR,efn:duskfire_leggings
 7,ARMOR,irons_spellbooks:gold_crown
 7,ARMOR,irons_spellbooks:paladin_chestplate
+7,ARMOR,legendary_spellbooks:stormmancer_boots
+7,ARMOR,legendary_spellbooks:stormmancer_hood
+7,ARMOR,legendary_spellbooks:stormmancer_leggings
+7,ARMOR,legendary_spellbooks:stormmancer_robe
 7,ARMOR,traveloptics:cursed_wraithguard_boots
 7,ARMOR,traveloptics:cursed_wraithguard_chestplate
 7,ARMOR,traveloptics:cursed_wraithguard_crown

@@ -1,0 +1,22 @@
+{
+  // Most blocks one vein mines, the struck block included (1..1024)
+  "max_blocks": 64,
+  // true: only veins while sneaking
+  "require_sneak": true,
+  // 0: loot lands in front of the player's feet; 1: at the player's feet
+  "drops": 0,
+  // true: every extra block costs tool durability (Unbreaking applies); a vein never breaks the tool
+  "durability": true,
+  // true: veins also run through the 20 diagonal neighbours of a block
+  "diagonal": true,
+  // true: the blocks pop one after another in a chain; false: the whole vein breaks at once
+  "animation": true,
+  // true: action bar message when a vein ends
+  "feedback": true,
+  // Most cells one scan looks at (64..65536)
+  "visit_cap": 4096,
+  // Your own blocks: block ids ("minecraft:netherrack") or block tags ("#minecraft:logs"); each entry is a group of its own
+  "custom_blocks": [],
+  // Switch a group on or off: "tin": false, "dirt": true. Groups missing here use their default: ores on; dirt, sand, gravel, clay off
+  "groups": {}
+}
