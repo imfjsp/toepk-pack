@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "ce47186345c9648eca1679f0873b3af08704bc5e68e2c41efbd3858c30f32ad0"
+hash = "bd4c5225f5b3cda8337a8ad1c070ea2de371f7f0766b6c1333fd52e813ed85d0"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -458,7 +458,7 @@ hash = "eca9fdfb1e66e84c2e8772897152e7e32549d734c980d5abb3680555787dca1b"
 
 [[files]]
 file = "config/attributefix.json"
-hash = "b978f30957d55ca7a880c862ba1c81d0fcffef7299386c3de48c183c20b181c9"
+hash = "7eedda28aba033268770393e3cef4ca03020da9ad651d45a0b9f04cc96d92961"
 
 [[files]]
 file = "config/azurelib.json"
@@ -866,7 +866,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "d0785b2a6a3fbb95dd521119ec10702da1a3021db01f393345bb04d115b2c8c3"
+hash = "1b4ff000b0dd615047809569b2c061f6ac105b72f796b384831015808c48b081"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -966,7 +966,7 @@ hash = "3d29f1312d2c893a7938e977f3ca03ddeffd1c787e7405459601f252dc2c6f24"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "e11c1d0c741ef47c5811b1f4b7a0c1ebb874b7e58a84b8709962655fb9c7cd63"
+hash = "43c2f690604b04e02c0846c64f60a3dae5c9efb8a5bef7374a9b1dcc543c27a4"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1466,7 +1466,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "c944ba44cd08b1f812ea55d05088b57e81c6a8a3a4ff0765bfb0659bdf3ea4a2"
+hash = "d128e96da8ca6c298a073eda7266870ae1998ddbb5aa50cfb06f63264f236879"
 preserve = true
 
 [[files]]
@@ -1479,11 +1479,11 @@ hash = "5a5355c8ddaff901058e7c96c60d35a4adc7a80014030de8c8b191c4066a1c67"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
-hash = "a17bb146225b28ef6ba6caa05075001e9fe909e7d2af41231dd1ff6212282b64"
+hash = "159b0e950b7c129cd1a67addc4f72fe4c680a121e5f266ae1fdbbd467ef6b0d5"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.origen.json"
-hash = "cfb97266b7f6dd18dd51f62f26b415e5ad9183a5f0c460b1f3fc6ac281b9cc02"
+hash = "ded276a81c3bee7bee55b45af2aad4cfa083f6492bb5813a2305634b096b9f47"
 
 [[files]]
 file = "config/toepktweaks.properties"
@@ -2941,8 +2941,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.59.4.jar"
-hash = "7249399e10618e3d7681d6a01d41253437f422a082a6da18cd6dc329d0e266c2"
+file = "mods/toepk-0.59.5.jar"
+hash = "1e4a54c6ddfd56fd96fcbb22c11eabc43d659b98567070484e42087b02cdbb22"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"

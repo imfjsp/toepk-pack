@@ -605,6 +605,17 @@
         "value": 16
       }
     },
+    "legendary_spellbooks:annihilation_magic_resist": {
+      "enabled": false,
+      "min": {
+        "default": -100,
+        "value": -100
+      },
+      "max": {
+        "default": 100,
+        "value": 100
+      }
+    },
     "irons_spellbooks:lightning_spell_power": {
       "enabled": false,
       "min": {
@@ -779,6 +790,17 @@
       "max": {
         "default": 1024,
         "value": 1024
+      }
+    },
+    "legendary_spellbooks:annihilation_spell_power": {
+      "enabled": false,
+      "min": {
+        "default": -100,
+        "value": -100
+      },
+      "max": {
+        "default": 100,
+        "value": 100
       }
     },
     "block_factorys_bosses:roll_count": {
