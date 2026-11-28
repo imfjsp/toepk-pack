@@ -1742,6 +1742,30 @@ file = "config/zoltraak_cinematic-common.toml"
 hash = "05f6118a9a54ae8442a8e48789ec025f00c4d3b0ec9cc458fea19f0ab499c017"
 
 [[files]]
+file = "datapacks/toepk_arreglos/data/betterend/loot_tables/entities/end_slime.json"
+hash = "9622f9c6269db66533db6b610b1ab39297b1693be2b5b6b0b4925b1dc8c22c01"
+
+[[files]]
+file = "datapacks/toepk_arreglos/data/frogilib/loot_tables/blocks/big_cobweb.json"
+hash = "7d10a4899b4b5a4fc6387e317965cf7a839d5a2026c39cc20a11205e76c4e60a"
+
+[[files]]
+file = "datapacks/toepk_arreglos/data/irons_spellbooks/loot_tables/chests/catacombs/crypt_loot.json"
+hash = "f3d3777bb2156dca12e6c905705661db964f9501008a8316dced1acc1d7df8f5"
+
+[[files]]
+file = "datapacks/toepk_arreglos/data/irons_spellbooks/loot_tables/chests/citadel/citadel_tomes.json"
+hash = "764fc6bd1f75b12cbdfeed4d2266d87c45f338ddd1b7099e53e74cc3fc8c17b8"
+
+[[files]]
+file = "datapacks/toepk_arreglos/data/mansions/loot_tables/mansion_common.json"
+hash = "38ba7edcbd8d5a341e4afd62c7d8b6c0656c2516386011feeb61c77c632610c0"
+
+[[files]]
+file = "datapacks/toepk_arreglos/pack.mcmeta"
+hash = "c3bbd522575f76caa143553ee062ab84bdb4b2e6e09a0c6fd973e846ef1f7818"
+
+[[files]]
 file = "mods/EFRetaliation-1.0.0-forge-1.20.1-servidor.jar"
 hash = "b4d2f8e529587f328b6f2fe6e265e184c3c8f1ecf265a706dee49fe2be61ad80"
 
