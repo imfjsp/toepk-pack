@@ -1,12 +1,12 @@
 name = "T'O EPK"
 author = "T'O EPK"
-version = "0.68.0"
+version = "0.68.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e1fac442c660d869d021538c9c2c8b41ba8a57e17074fc1cd39f8df6a6303f44"
+hash = "ece0a7227b62e50eeea50028b72117b5c8d548b3edf914ad2afca2e1266982d3"
 
 [versions]
 minecraft = "1.20.1"
