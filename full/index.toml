@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "31a22b879d8c8c244eb00ac0f9c92ea86706ef10805e2d8341347fee91109467"
+hash = "1125a09141a2a16ac101d8c83ae90df2aaf02e4f2fe5519a2ab3b8ff6fe357b3"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -874,7 +874,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "5dc15cc218420812b9f9ba377645b9a329af665935b5a747bb505cad1a69012d"
+hash = "99217bfd848d807c979997583d6cf7f14282fdb4820e9e7e1f0934c379fe53d4"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -982,7 +982,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "89fbe433edbdfb4381bb4619270585323775524c36792b637a994808f4ebedeb"
+hash = "01cc688fb12d0400559d5aef5922f6a2708d936a8bde85bee79f3d46b5704a5b"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1494,7 +1494,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "1adee9834a89fc2551dbb3a847493c1e1048aa3a6773ebba15c4efa0c2c92da0"
+hash = "a1a65b3c09777b3b130b08210db9c6573e3d1f2bfed6ff69a0ff8574de69baba"
 preserve = true
 
 [[files]]
@@ -3038,8 +3038,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.70.0.jar"
-hash = "8c1e8800325f9ac4713abfdef707238da4bf2e155ea5f7bfd83c4a4ab2a75cad"
+file = "mods/toepk-0.70.1.jar"
+hash = "a73662a1a07b7a1a69336b98df9af19b68a4aaca3e61691982adcabd7bc6f471"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
