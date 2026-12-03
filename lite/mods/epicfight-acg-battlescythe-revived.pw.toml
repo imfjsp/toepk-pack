@@ -1,0 +1,12 @@
+name = "EpicFight: ACG Battlescythe - Revived"
+filename = "acgbattlescytherevived-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9d01de6c5e8e4d2c7036b496eefbedccf25af41a"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 7742473
+project-id = 1483383

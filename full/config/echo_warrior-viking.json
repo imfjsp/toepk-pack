@@ -1,0 +1,6 @@
+{
+  "_allowBossPlunder": "允许从首领身上掠夺 / Allow plunder from bosses",
+  "allowBossPlunder": false,
+  "_sharePlunderHistory": "共享同一目标的掠夺记录。开启时，任一狂战士成功掠夺后，所有狂战士再掠夺该目标的概率均降低。 / Share each target\u0027s first plunder across all Vikings.",
+  "sharePlunderHistory": true
+}

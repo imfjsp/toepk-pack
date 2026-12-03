@@ -1,0 +1,9 @@
+
+[hadean_boss]
+	#Maximum damage the Hadean Boss can take from a single hit.
+	#Range: 0.0 ~ 1.7976931348623157E308
+	damage_cap = 50.0
+	#Damage cooldown time of the Hadean Boss, in ticks.
+	#Range: > 0
+	damage_time = 20
+

@@ -1,0 +1,26 @@
+
+[HadeanEnforcer]
+	#Hadean Enforcer max health value
+	#Range: 0.0 ~ 1.7976931348623157E308
+	hadeanEnforcerMaxHealth = 250.0
+	#Hadean Enforcer attack damage value
+	#Range: 0.0 ~ 1.7976931348623157E308
+	hadeanEnforcerAttackDamage = 10.0
+	#Hadean Enforcer armor value
+	#Range: 0.0 ~ 1.7976931348623157E308
+	hadeanEnforcerArmor = 12.0
+	#Maximum damage the Hadean Enforcer can take from a single hit
+	#Range: 0.0 ~ 3.4028234663852886E38
+	hadeanEnforcerDamageCap = 12.0
+	#Ticks of damage reduction the Hadean Enforcer gets after taking a hit
+	#Range: > 0
+	hadeanEnforcerDamageTime = 25
+
+[HadeanSmasher]
+	#Hadean Smasher Damage Time
+	#Range: > 0
+	hadeanSmasherDamageTime = 25
+	#Hadean Smasher Damage Cap
+	#Range: 0.0 ~ 3.4028234663852886E38
+	hadeanSmasherDamageCap = 12.0
+

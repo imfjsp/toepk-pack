@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "f97eda35c41e688691993a0921e5480c5f1e485aab242eaeb9426c9a2c8407ac"
+hash = "831e98f5fe854846bad838bba7eb9997495710056e06b4053a55e17bcdcfb73d"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -458,7 +458,7 @@ hash = "7510a5ffb71dcede8c0b5260f8c070e8a4a14ea294105efc069c53de46ac0fa2"
 
 [[files]]
 file = "config/attributefix.json"
-hash = "b1f7237d9b55c3e9dcfe353fc410a8a6870e925f34bc0b39b3ae46d2870d192a"
+hash = "a9970bf3cf7182f431e932db120deb2d7c3cbd50b915b49a9d420d3b41246919"
 
 [[files]]
 file = "config/azurelib.json"
@@ -749,6 +749,18 @@ file = "config/echo_spellbooks-client.toml"
 hash = "7f5a021bab5bcca6a7b51f8f525028da4d13b6b320942a76fbf51bc6abfe7a60"
 
 [[files]]
+file = "config/echo_warrior-bindings.json"
+hash = "9f969e21e3e93b09555eb91946435e2c24f38068410d263f5117be133c35ee25"
+
+[[files]]
+file = "config/echo_warrior-progression.json"
+hash = "bca30b41fadd9b43e97f922e8624e903f220dc41ffdf865ee339b12309121178"
+
+[[files]]
+file = "config/echo_warrior-viking.json"
+hash = "fcf190a5e53e6141e7a3d9717861edb135879b1a2cb7930db15b700dce01ee61"
+
+[[files]]
 file = "config/efdualwield_expansion-client.toml"
 hash = "60ed4de15274dc169dc1af37877350a6e6662aec1a51dbf631dec668276df87f"
 
@@ -874,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "574fda4aa9fb44abedff98bbb3e6e12f402cdc8970a5c900445f362f48c40a72"
+hash = "532df866231081cdf4bc21d492f49ff6cf88c6cc8850dfee679ff86cd6dc88c2"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -977,12 +989,20 @@ file = "config/gtbcs_spell_lib-common.toml"
 hash = "3d29f1312d2c893a7938e977f3ca03ddeffd1c787e7405459601f252dc2c6f24"
 
 [[files]]
+file = "config/hadean_breathe-common.toml"
+hash = "4f1c3a7d7eee24554bb4c9ca24c1b40c18e314fee84a714459e4455462b30289"
+
+[[files]]
+file = "config/hadean_spells-boss.toml"
+hash = "e012f92c8b856cf4bcfcb5140cdc6cc20e4c519ae3f0027790d821da90c675e5"
+
+[[files]]
 file = "config/handson_delight-book.properties"
 hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "203ecb6bed2038c929e911420220de30b2f2f4547411f8cd7ed31fa237db5fca"
+hash = "da5df42d61023dddd03e7a66f35785c101175d5aae412a32b15fa89f7019c4a8"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1273,6 +1293,18 @@ file = "config/ppfluids-common.toml"
 hash = "962a271978ada46ab0d65c3f256b446ec3d878cef7642e24ce857f5c01fd2089"
 
 [[files]]
+file = "config/project_babylon_armors-common.toml"
+hash = "91f1dcd1f3c88edaa889238f7a0bfe43d4c6589f64426364d3cf18e6429859c4"
+
+[[files]]
+file = "config/project_babylon_materials-client.toml"
+hash = "64f0c27d63b876a4fc040395351280c4e34ef89a7cc00de5f84b7602a650f530"
+
+[[files]]
+file = "config/project_babylon_weapons-common.toml"
+hash = "7816a07086f5945df550754d536ae65b68f1b0678199f78e6d17d1cec7a17bee"
+
+[[files]]
 file = "config/puzzlesapi-iteminteractions-client.toml"
 hash = "a6aaff33ecabcd21bd315e1f8167716faa333d64e5dc166b270a26274c5cbdd0"
 
@@ -1558,6 +1590,10 @@ file = "config/universalbonemeal-server.toml"
 hash = "9245e5a21014203a166836243939919040ade5d335f80df74a606e8c539366e8"
 
 [[files]]
+file = "config/unraveling_spells-common.toml"
+hash = "28f358c06b4d977f4eed0f93a494766dcb863e11584015bbaee883b311b8b311"
+
+[[files]]
 file = "config/vanillin-client.toml"
 hash = "5acad1a15ed59209585b7a9768e03b7b052dc583b4d551172a7f089dae67aa96"
 
@@ -1612,6 +1648,10 @@ hash = "7df911a0b4e5bdc3913f05fd06647292c32140b2cd0c79efebb60b672ae35311"
 [[files]]
 file = "config/voidmanifest.json"
 hash = "be5771dc4140c0993d33595133dedec1e8fad9aba2f6abefeceb4dd6adde96ce"
+
+[[files]]
+file = "config/vzling-client.toml"
+hash = "4f44a17104ea592eddc58ffc523f6a25fb267b1a716c5998e26cba28c1785192"
 
 [[files]]
 file = "config/watut-client.toml"
@@ -2306,6 +2346,11 @@ hash = "913629dfc21833a1dcb6f4bc512d0d0a4f784dfd0919d5f6a5dab1cc6cab6274"
 metafile = true
 
 [[files]]
+file = "mods/epicfight-acg-battlescythe-revived.pw.toml"
+hash = "205199c5180fa69cb7f5be76bab03eabe2311f9597b67396808666cd597b7ba5"
+metafile = true
+
+[[files]]
 file = "mods/epicfight-awaken.pw.toml"
 hash = "5bc78e879040b2161c489b606372df95f9103044604d501a4356399dd74588f4"
 metafile = true
@@ -2323,6 +2368,11 @@ metafile = true
 [[files]]
 file = "mods/epicfight-nightfall.pw.toml"
 hash = "c2ef8ddd0180a76876a81b41def0ec9f0a92bc941aef46746b25cf1d605ffde9"
+metafile = true
+
+[[files]]
+file = "mods/epicfight-project-babylon-weapons.pw.toml"
+hash = "7ebcfeeda9c203ada15410d616c7cba65721f2569a9826192c002aa165cd3354"
 metafile = true
 
 [[files]]
@@ -2598,6 +2648,11 @@ hash = "795b078c51a9799eca145cf655fa85481c9382e1654ad3f7bc937378daed32f7"
 metafile = true
 
 [[files]]
+file = "mods/ldlib.pw.toml"
+hash = "faa540abc3cfbb0ea29fc4092a6a5baa8c09fc8379257d004bd33b28f9292d1c"
+metafile = true
+
+[[files]]
 file = "mods/legendary-monsters.pw.toml"
 hash = "91ddac779096361761d746ddbac13777a4edd3baa80f958ab44a01ccbdf161d5"
 metafile = true
@@ -2783,6 +2838,11 @@ hash = "e2f770d5cad4ef2379480f898657cae5c27947f832fb9564124bc5070bda28e4"
 metafile = true
 
 [[files]]
+file = "mods/photon.pw.toml"
+hash = "d9cec50cfc030881bd266076cd72b5d52ce68367577111a272ebd1bb684d7b16"
+metafile = true
+
+[[files]]
 file = "mods/placebo.pw.toml"
 hash = "925e1205229b58000ac5b8a28b4018c5b541077ee0da43f721a73c868e808858"
 metafile = true
@@ -2830,6 +2890,16 @@ metafile = true
 [[files]]
 file = "mods/profets-veinminer.pw.toml"
 hash = "7c1952c8650a7975392a5ce34027007e648825cb42fba2ac4ae0863d6b726192"
+metafile = true
+
+[[files]]
+file = "mods/project-babylon-armors.pw.toml"
+hash = "d272bb63457a2edbdbcb9f105a35b9d220e9d3085ca3374f1a34bafa5655a52d"
+metafile = true
+
+[[files]]
+file = "mods/project-babylon-materials.pw.toml"
+hash = "8e7fbb4cd2a581a30f3527bd697e024b61000f85238ae76484514ce2b5e783d4"
 metafile = true
 
 [[files]]
@@ -3058,8 +3128,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.71.1.jar"
-hash = "2f81dbc79adfe28d2728180ae21e9131348a43bf021fcfd0392851d07a985d03"
+file = "mods/toepk-0.72.0.jar"
+hash = "31c2d77df7c4edcacde6d77d03d54f36f0ca8f2fa9208764c136cab6afdc6c6f"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
@@ -3073,6 +3143,11 @@ metafile = true
 [[files]]
 file = "mods/universal-bone-meal.pw.toml"
 hash = "373f0ece63910c42fe47c4fabfcc4cf2fb051bd67137e7e604e24cddc1a0671d"
+metafile = true
+
+[[files]]
+file = "mods/unraveling-the-spells.pw.toml"
+hash = "a091b99fbec1084e2b339a2e921a9e42e489a6214e28b38c0cf7a10311ac026b"
 metafile = true
 
 [[files]]
