@@ -454,7 +454,7 @@ hash = "8c3161f4749a84947aae2746c5f21465508667bca7b6952b73a2ce00534d11be"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
-hash = "eca9fdfb1e66e84c2e8772897152e7e32549d734c980d5abb3680555787dca1b"
+hash = "7510a5ffb71dcede8c0b5260f8c070e8a4a14ea294105efc069c53de46ac0fa2"
 
 [[files]]
 file = "config/attributefix.json"
@@ -2965,8 +2965,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.71.0.jar"
-hash = "8e83b00b37ac31bc2bf28433871e34b2d7f42ea0d3e37520f97124ccebf81adf"
+file = "mods/toepk-0.71.1.jar"
+hash = "2f81dbc79adfe28d2728180ae21e9131348a43bf021fcfd0392851d07a985d03"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"

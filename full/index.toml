@@ -450,11 +450,11 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "c0f461fa1d44f561aba684c593af41fd614d8306b9ab83a3fa3432787af9ccd9"
+hash = "f97eda35c41e688691993a0921e5480c5f1e485aab242eaeb9426c9a2c8407ac"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
-hash = "eca9fdfb1e66e84c2e8772897152e7e32549d734c980d5abb3680555787dca1b"
+hash = "7510a5ffb71dcede8c0b5260f8c070e8a4a14ea294105efc069c53de46ac0fa2"
 
 [[files]]
 file = "config/attributefix.json"
@@ -874,7 +874,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "d699d62edc822c6198890a22d8e39ddb9dff74345e713fe721e5b795ce0c0353"
+hash = "574fda4aa9fb44abedff98bbb3e6e12f402cdc8970a5c900445f362f48c40a72"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -982,7 +982,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "0df61817a3208bd45d3fb6906f788d360d2a8efadd34744f6151fcd8c892c2ad"
+hash = "203ecb6bed2038c929e911420220de30b2f2f4547411f8cd7ed31fa237db5fca"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1503,7 +1503,7 @@ hash = "15a78e430954530a1aa8dfc9e8ffc54e09ea1687cfc095e26e21b84c52da3973"
 
 [[files]]
 file = "config/toepk/tiers.csv"
-hash = "5a5355c8ddaff901058e7c96c60d35a4adc7a80014030de8c8b191c4066a1c67"
+hash = "4d8614aedcfa53d09b1f64048b4561fde7c154d3492e90b05377530329a5f353"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
@@ -2156,6 +2156,11 @@ hash = "4babd19eb27f770c3c269368551b53b766b959f4f6290bb533ae987fc7ce6294"
 metafile = true
 
 [[files]]
+file = "mods/echo-warrior.pw.toml"
+hash = "b015c7f7700ab3ae8851b28f7adbce329680dd81f1bf9e098fbf08d2e8fb8327"
+metafile = true
+
+[[files]]
 file = "mods/efn-enhance.pw.toml"
 hash = "289761ebc9071fa836b0b7d6f24b27b53a5c4d3c90036fda8f0ad3e10aadac3a"
 metafile = true
@@ -2466,6 +2471,16 @@ metafile = true
 [[files]]
 file = "mods/guhaos-vix.pw.toml"
 hash = "b8e5598c001f409fec98791fbc476121ccf5c3781d40d0a99ad9e9c5b3e089b8"
+metafile = true
+
+[[files]]
+file = "mods/hadean-breathe.pw.toml"
+hash = "609ea2d961d819c4e0f9106a10e29974afcbe1f24ad1a8ec0f8f297b476e9048"
+metafile = true
+
+[[files]]
+file = "mods/hadean-spells.pw.toml"
+hash = "850f6b37b53b48bacdca29b699df5b85f57ceee72e0ca5edfb460b8d4bd27937"
 metafile = true
 
 [[files]]
@@ -2973,6 +2988,11 @@ hash = "68864e0750f24d11e424e05a4352ee5a4c493c7c6e5a39e085a09383ede0b7f1"
 metafile = true
 
 [[files]]
+file = "mods/smartbrainlib.pw.toml"
+hash = "5b11f1c6fffab90235108d0d32dc8329e19c23992fd1a3f76475eba1b501f4fa"
+metafile = true
+
+[[files]]
 file = "mods/snappy-blocks.pw.toml"
 hash = "88dfd5e35dd570c89622596ccd2f35d37d31e7b29923d96c2256887c095cbdcc"
 metafile = true
@@ -3038,8 +3058,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.71.0.jar"
-hash = "8e83b00b37ac31bc2bf28433871e34b2d7f42ea0d3e37520f97124ccebf81adf"
+file = "mods/toepk-0.71.1.jar"
+hash = "2f81dbc79adfe28d2728180ae21e9131348a43bf021fcfd0392851d07a985d03"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
@@ -3068,6 +3088,11 @@ metafile = true
 [[files]]
 file = "mods/vminus.pw.toml"
 hash = "235ed980d97a6650943b39fa77eb2715112aa90b29bf63f8d3c7ce6a852d15bd"
+metafile = true
+
+[[files]]
+file = "mods/vzlinglib.pw.toml"
+hash = "bfeb7ab04ae70e4bda88132bb7dda4b6281d260cf3c789200b3ae34fc83802bc"
 metafile = true
 
 [[files]]
@@ -3145,7 +3170,7 @@ hash = "b9319db9492a829b1c072fc993a578bd67bfe227ced50237f43e142fb6160975"
 
 [[files]]
 file = "options.txt"
-hash = "6b50861befe20beb46409f3cd6800c5d0ac9b5c906471f1feae90847f341acf5"
+hash = "4dfe4cceb9bdca0a9a8de9f80e40294e971ba03f83003ceca5b16f007d0aba6c"
 preserve = true
 
 [[files]]

@@ -10,7 +10,7 @@
   },
   "tick": {
     "animationTickMode": true,
-    "particleAsyncMode": "DISABLE",
+    "particleAsyncMode": "SEQUENTIAL",
     "gpuOnlyAsyncParticleTick": false,
     "tickWeatherAsync": true,
     "deferredTextureTick": true,

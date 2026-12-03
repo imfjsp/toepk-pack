@@ -1,0 +1,12 @@
+name = "Hadean Spells"
+filename = "hadean_spells-0.1.5-hotfix-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c12a54097c2f40d5e1c64e0c3bc3bb730b09f5b9"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9611711
+project-id = 1795911

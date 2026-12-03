@@ -2057,6 +2057,10 @@ tier,kind,item
 6,WEAPON,netherman:azazel_scythe
 6,WEAPON,refm:witherite_rapier
 6,WEAPON,saintsdragons:dragonlord_sword
+6,WEAPON,traveloptics:abyssal_tidecaller
+6,WEAPON,traveloptics:abyssal_tidecaller_level_one
+6,WEAPON,traveloptics:abyssal_tidecaller_level_three
+6,WEAPON,traveloptics:abyssal_tidecaller_level_two
 6,WEAPON,traveloptics:staff_of_the_storm_empress
 6,WEAPON,traveloptics:trident_of_the_eternal_maelstrom
 6,WEAPON,traveloptics:trident_of_the_eternal_maelstrom_level_one
@@ -2164,10 +2168,7 @@ tier,kind,item
 7,WEAPON,iceandfire:dragonsteel_lightning_sword
 7,WEAPON,sword_soaring:vatansever
 7,WEAPON,thalassophobia:alpha_fang
-7,WEAPON,traveloptics:abyssal_tidecaller
-7,WEAPON,traveloptics:abyssal_tidecaller_level_one
-7,WEAPON,traveloptics:abyssal_tidecaller_level_three
-7,WEAPON,traveloptics:abyssal_tidecaller_level_two
+7,WEAPON,toepk:void_blade
 7,WEAPON,traveloptics:charged_sands
 7,WEAPON,traveloptics:charged_sands_level_one
 7,WEAPON,traveloptics:charged_sands_level_three
