@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "831e98f5fe854846bad838bba7eb9997495710056e06b4053a55e17bcdcfb73d"
+hash = "946999a889987670563c06ec9257c963517061e9df507a28e7869dcb46f06595"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -886,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "532df866231081cdf4bc21d492f49ff6cf88c6cc8850dfee679ff86cd6dc88c2"
+hash = "25a2bb9d15d0c69a81feb61d09de1eab852be0d7bfd34f086ea19d9b19be20ba"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1002,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "da5df42d61023dddd03e7a66f35785c101175d5aae412a32b15fa89f7019c4a8"
+hash = "b00d730f86f511bcaefac48525b7896059098811da0c3accd29dba0083d32e6d"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1526,7 +1526,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "a1a65b3c09777b3b130b08210db9c6573e3d1f2bfed6ff69a0ff8574de69baba"
+hash = "cacad48eecbd8ce41db0ff07ec435a2411d24a50b54961eed80003fb59045723"
 preserve = true
 
 [[files]]
@@ -1535,15 +1535,15 @@ hash = "15a78e430954530a1aa8dfc9e8ffc54e09ea1687cfc095e26e21b84c52da3973"
 
 [[files]]
 file = "config/toepk/tiers.csv"
-hash = "4d8614aedcfa53d09b1f64048b4561fde7c154d3492e90b05377530329a5f353"
+hash = "cc24ce44a9aa240bac41b781fe39b3645c4f636ca5746535ea50f242c310f4a6"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
-hash = "acd70e2d3252e656d0639a23495d7236aeedb0535bacb4bd1946d03bd0d3007c"
+hash = "705b52dbb3ac90abcd0cc5df6e2b0bd0226bd940834af989fc45463c7b5b52bb"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.origen.json"
-hash = "c25bee4ad6e0f29a61f3b4598bd6fd75078fd75b26d911061a2800e2556e6254"
+hash = "382f52b1e16f1fbe6e35fae8010bd7a5bae66ab9dba85ae192f095c604402d98"
 
 [[files]]
 file = "config/toepktweaks.properties"
@@ -1590,8 +1590,36 @@ file = "config/universalbonemeal-server.toml"
 hash = "9245e5a21014203a166836243939919040ade5d335f80df74a606e8c539366e8"
 
 [[files]]
+file = "config/unraveling_spells-client.toml"
+hash = "c589001ae18e34ad4628b1230dfe3f3e242cbc43689be1ef5ad4525c682668b5"
+
+[[files]]
 file = "config/unraveling_spells-common.toml"
-hash = "28f358c06b4d977f4eed0f93a494766dcb863e11584015bbaee883b311b8b311"
+hash = "fccf7d7199c5a94511d66cda8ad333b0a771efc20a9ffdcebecefdb65b5c5c4f"
+
+[[files]]
+file = "config/unraveling_spells/conflicts.json"
+hash = "d5a177800d3d0abfaf16c27ade262ff1e578c7a1c83adbc9f88b5e613f5c6fa0"
+
+[[files]]
+file = "config/unraveling_spells/conflicts_example.txt"
+hash = "e59bef4616b356b127d91a68d4b71f6a7e9c362ed73bbc89451d5ef2bb4d9672"
+
+[[files]]
+file = "config/unraveling_spells/events.json"
+hash = "1a46c0402c164e450fc729a327a7f36d64cf4e4425fc9fd7063a788623706f19"
+
+[[files]]
+file = "config/unraveling_spells/events_guide.txt"
+hash = "803e307f60cb5aa2965e499ea6b228681fb166cd76b0cb7d07c334f4a8628eb0"
+
+[[files]]
+file = "config/unraveling_spells/school_groups.json"
+hash = "e7354c22e472194e40ad0f6c40db5d2ef5fd294e752a3823911161f4d4f33279"
+
+[[files]]
+file = "config/unraveling_spells/school_groups_example.txt"
+hash = "577aaaab3a0af20983813380db223f01cf33f717a00a70b7f35201c49338858b"
 
 [[files]]
 file = "config/vanillin-client.toml"
@@ -3128,8 +3156,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.72.0.jar"
-hash = "31c2d77df7c4edcacde6d77d03d54f36f0ca8f2fa9208764c136cab6afdc6c6f"
+file = "mods/toepk-0.72.1.jar"
+hash = "05524f49d9903906ceb34fb0d2bcc8a91025dbbfcfab58c69609a1ae249e45a4"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"

@@ -1,0 +1,21 @@
+----- school_groups.json example -----
+Group IDs also determine the automatically searched school icon: textures/gui/icons/schools/<path>_school.png
+Use a translation key (for example school.unraveling_spells.example) or plain text for name.
+{
+  "groups": {
+    "example": {
+      "name": "school.unraveling_spells.example",
+      "schools": [
+        "irons_spellbooks:fire",
+        "irons_spellbooks:lightning"
+      ]
+    },
+    "test": {
+      "name": "test",
+      "schools": [
+        "irons_spellbooks:nature",
+        "irons_spellbooks:ice"
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+INSTRUCTIONS FOR USING EVENTS
+============================
+{
+  "events": [
+    {
+      "id": "learn_fireball_after_advancement",
+      "trigger": {
+        "type": "advancement",
+        "id": "minecraft:story/mine_diamond"
+      },
+      "once": true,
+      "message": "Congratulations, {player}! Event {event} has been completed!",
+      "actions": [
+        {
+          "action": "learn",
+          "target": "spell",
+          "id": "irons_spellbooks:fireball"
+        }
+      ]
+    }
+  ]
+}
+
+------------
+EVENT FIELDS
+------------
+id: Unique rule ID used to remember the once flag for each player. Do not reuse IDs
+trigger: The condition that starts the rule
+once: OPTIONAL boolean; defaults to true. When true, the rule runs once per player
+      and remains marked after death and server restarts. When false, it runs every
+      time the trigger matches
+message: Optional chat message sent to the player when the rule runs. Placeholders:
+         {player} - player name; {event} - rule ID; {trigger} - trigger ID
+         Use \n for a line break. Missing or empty means no message
+actions: Non-empty list of actions, performed in order
+
+--------
+TRIGGERS
+--------
+Advancement:
+"trigger": {
+  "type": "advancement",
+  "id": "minecraft:story/mine_diamond"
+}
+
+Use the full namespace:path ID. The trigger fires when the player earns that advancement
+
+Obtaining an item:
+"trigger": {
+  "type": "item",
+  "id": "minecraft:diamond",
+  "count": 3
+}
+
+Fires when the player picks the item up from the ground or receives it as a crafting
+result. Optional count is the minimum stack count and defaults to 1. This trigger does
+not detect /give, container contents, trades, or inventory-slot transfers
+
+-------
+ACTIONS
+-------
+Examples:
+{
+    "action": "learn",
+    "target": "school",
+    "id": "irons_spellbooks:fire"
+}
+
+{
+    "action": "forget",
+    "target": "spell",
+    "id": "irons_spellbooks:fireball"
+}
+
+If a school ID is a group ID from school_groups.json, the action applies to all schools
+in that group. With level-based spell learning enabled, learn without level fully learns
+the spell. Adding "level": 2 raises the player's learned level to at least 2, capped at
+the spell's maximum. The level field is unnecessary in normal mode
+
+An event can contain multiple actions. Unknown IDs are skipped and logged, an invalid
+event is skipped while the remaining rules continue loading
