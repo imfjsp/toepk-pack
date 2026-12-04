@@ -3055,8 +3055,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.73.2.jar"
-hash = "8fcc1586d32b849efd5ae22d6c54c9b073b118063d07f778384dde7bff471da2"
+file = "mods/toepk-0.74.0.jar"
+hash = "9394590677a558b7661de13d352f3ad5f7afa355f87123c7dba5142cc2b36e20"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"

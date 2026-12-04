@@ -614,7 +614,7 @@ hash = "73e89858b1378ae7329b64a33f1410648ce9e06bf6ba7e63b219b8d7cb64861b"
 
 [[files]]
 file = "config/chunky/config.json"
-hash = "7caccbc4484ede22058961e5bf8e513d5b26099db897c957e6904745d47a3298"
+hash = "1d5d0a2a2ae3c03fe738b7a96f3283b6024419e8dae7cf98fd045f5c4163c6e8"
 
 [[files]]
 file = "config/citadel-common.toml"
@@ -2920,8 +2920,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.73.2.jar"
-hash = "8fcc1586d32b849efd5ae22d6c54c9b073b118063d07f778384dde7bff471da2"
+file = "mods/toepk-0.74.0.jar"
+hash = "9394590677a558b7661de13d352f3ad5f7afa355f87123c7dba5142cc2b36e20"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"
