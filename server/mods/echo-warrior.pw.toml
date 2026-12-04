@@ -1,0 +1,12 @@
+name = "Echo Warrior"
+filename = "echo-warrior-forge-1.20.1-0.4.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5c7d6cbfec1107ecb513bdcb3a0eb394924af982"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9947585
+project-id = 1677436

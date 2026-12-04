@@ -1,0 +1,21 @@
+# T'O EPK 0.72: estudio de la magia. Forge completa el resto de opciones al arrancar.
+[general]
+	magic_lectern_max_stored_scrolls = 64
+	magic_lectern_max_stored_eldritch_manuscripts = 32
+	revealing_book_max_stored_items = 16
+
+	[general.schools]
+		blacklist_schools = []
+		enable_eldritch_school_learning = true
+
+	[general.spells]
+		blacklist_spells = []
+		default_spell_scroll_cost = 1
+		spell_scroll_costs = []
+		is_studying_by_lvls = false
+
+[types]
+	school_price_type = "STANDARD"
+
+	[types.standard]
+		max_schools = 3
