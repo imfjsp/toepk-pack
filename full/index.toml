@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "4bd1beb096a07c09c6e8bf8addf11e22de7792ae6d2b70ea27f4e4380db55d2f"
+hash = "4d3a59631d80a77ad55be58b95ead475439e0a80c727ad75a4c758781e49585a"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -886,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "b9907484aab99ba7ea7c01e9c05ba0c0e2027be87c35c72dad56332634c50cd9"
+hash = "b099d29141dd766be867d06349a397cdd9f55564f8ad4ce2cdedfb2e8f13d768"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1002,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "f78c1c694e02aedb36dfc10c57835b6fc0a1ad4c99f0e40a2378f7e17c9c7afa"
+hash = "f4082d1a0d7e0bf83d7199337ff4dec959c4c87aa8ab6f06410cebb6d07c6b2c"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1278,7 +1278,7 @@ hash = "66afd32595b00de5d2837780a5866d600e296d9200a4e4fb1b6a2ef94693c909"
 
 [[files]]
 file = "config/playerrevive.json"
-hash = "b9e819a796ace3fbf84dc6fd634c100e17c87afd56ddd7fa2a0ef4a719111b5f"
+hash = "185aed6cc1ba6fb2c71e4afdf3c40f041e397e58965ff3d243ecc9c8d322e8cf"
 
 [[files]]
 file = "config/polymorph-integrations.toml"
@@ -1526,7 +1526,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "94d2a8543a3dcca88933ffe0905203f9528fa127c05614b226639441fec42a60"
+hash = "3ac8d979d585f0b6c423040d7d57f124487fb90b87984bd1a01240272e57f878"
 preserve = true
 
 [[files]]
@@ -1535,7 +1535,7 @@ hash = "15a78e430954530a1aa8dfc9e8ffc54e09ea1687cfc095e26e21b84c52da3973"
 
 [[files]]
 file = "config/toepk/tiers.csv"
-hash = "cc24ce44a9aa240bac41b781fe39b3645c4f636ca5746535ea50f242c310f4a6"
+hash = "b370dd1b8829eee0774f212136363c176ac84e26a05c49e7dd968296f24686b2"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
@@ -1547,7 +1547,7 @@ hash = "382f52b1e16f1fbe6e35fae8010bd7a5bae66ab9dba85ae192f095c604402d98"
 
 [[files]]
 file = "config/toepk_servidores.json"
-hash = "7d8064f740668d9cb93abbc6a19e4a755db703c53efdf8fa2bfd27e3186d24a1"
+hash = "ee33f7fe1bf6c8b365f3c5a37eab6b06e0736074928ae975993ee4208a80c97e"
 
 [[files]]
 file = "config/toepktweaks.properties"
@@ -3160,8 +3160,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.75.0.jar"
-hash = "9dbaf555f46368cb3f17d380ebed7905b3115bf36212b4746e3765fc9f77e6d4"
+file = "mods/toepk-0.76.0.jar"
+hash = "8523b1cbf48731c867f49d9639245c540cc55717621e123e4359e5887f38be81"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
@@ -3277,7 +3277,7 @@ hash = "b9319db9492a829b1c072fc993a578bd67bfe227ced50237f43e142fb6160975"
 
 [[files]]
 file = "options.txt"
-hash = "4dfe4cceb9bdca0a9a8de9f80e40294e971ba03f83003ceca5b16f007d0aba6c"
+hash = "6e395f45bdb9e8c027d82df803d82dcce44c329f2bb47a80e2b7174944292a67"
 preserve = true
 
 [[files]]

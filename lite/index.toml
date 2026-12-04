@@ -1254,7 +1254,7 @@ hash = "66afd32595b00de5d2837780a5866d600e296d9200a4e4fb1b6a2ef94693c909"
 
 [[files]]
 file = "config/playerrevive.json"
-hash = "b9e819a796ace3fbf84dc6fd634c100e17c87afd56ddd7fa2a0ef4a719111b5f"
+hash = "185aed6cc1ba6fb2c71e4afdf3c40f041e397e58965ff3d243ecc9c8d322e8cf"
 
 [[files]]
 file = "config/polymorph-integrations.toml"
@@ -3055,8 +3055,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.75.0.jar"
-hash = "9dbaf555f46368cb3f17d380ebed7905b3115bf36212b4746e3765fc9f77e6d4"
+file = "mods/toepk-0.76.0.jar"
+hash = "8523b1cbf48731c867f49d9639245c540cc55717621e123e4359e5887f38be81"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
