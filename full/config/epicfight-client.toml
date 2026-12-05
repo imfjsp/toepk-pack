@@ -18,7 +18,7 @@ provider = "NULL"
 	ground_slams = true
 	#Range: 0 ~ 30
 	max_hit_projectiles = 30
-	first_person_model = false
+	first_person_model = true
 	enable_player_vanilla_model = false
 	enable_cosmetics = true
 	use_compute_shader = false
