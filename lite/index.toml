@@ -834,7 +834,7 @@ hash = "d7af7850416f142257401203fb0ec3c4a02cd53ec6056d9f6bb26a21475d7fee"
 
 [[files]]
 file = "config/epicfight-client.toml"
-hash = "b6f5ab791bc0870b1678e9d32d5269f80198f1479852a9071cd790352fe18dc7"
+hash = "ff7dffa3db86c9c013dad3aea16a848878ab649d86307d8e2af14162939de299"
 
 [[files]]
 file = "config/epicfight-common.toml"
@@ -3055,8 +3055,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.76.1.jar"
-hash = "c677a0b6ffccc2230d0146817cace21c93fd0d22f62c8db531e54c83305b8383"
+file = "mods/toepk-0.77.0.jar"
+hash = "880a65568dcd2a2fd9e0fc823cf6e284a8fed4ce5efb0f22c436a21d1476bc2f"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
