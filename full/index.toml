@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "e3a3b3a52310cde2d7cb54d145631d6b895358378acd5dafb70979dbb1ab923e"
+hash = "97dafa2a95c0355fda7ef0a83b46656275f0b255c525ba88af225ad3068607f9"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -886,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "6307129340bd8f156e93301936e97237732a5d8d6c0228ffbbb707653d086c14"
+hash = "414f8061c8fd2ce6b7d1524027663ede09ddd3ac40aa444d902a184829625507"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1002,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "a80741cabe72545ceee1bd1b70ac872dd39adb8e07cfb9f02763d07a8e9ff154"
+hash = "992b772abe1473f43244e71e925808e3c78e76ba26c2ff8d7d866cdc24b5a3d0"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1539,19 +1539,19 @@ hash = "15a78e430954530a1aa8dfc9e8ffc54e09ea1687cfc095e26e21b84c52da3973"
 
 [[files]]
 file = "config/toepk/tiers.csv"
-hash = "1f25a10eb2ffb41d7ac3aefb50adc4ee2efbd3bbc31e9ca85ab39f451d15d550"
+hash = "1dd3914e0e7b5ed1bad92e2c8a0d0913271dd02ab6f02fd9644873c09efc61a4"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
-hash = "705b52dbb3ac90abcd0cc5df6e2b0bd0226bd940834af989fc45463c7b5b52bb"
+hash = "bba5f0a5c274639a26838feaca6518f895a5052d6a548b5b4ff09276613e1d2c"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.origen.json"
-hash = "382f52b1e16f1fbe6e35fae8010bd7a5bae66ab9dba85ae192f095c604402d98"
+hash = "d47677437ac880d261e7949f591d0977cd06fc668abab37160dcdb007df63eb9"
 
 [[files]]
 file = "config/toepk_servidores.json"
-hash = "c6b4d6b4ddc5d3aed87e9fbf2be85b3551c0866989d3daff8f307f2efb91e7bc"
+hash = "397a31480b3097b78566a51f1a769c754c457e04b7da24c4e3b3135a777c5b57"
 
 [[files]]
 file = "config/toepktweaks.properties"
@@ -3187,8 +3187,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.85.1.jar"
-hash = "1cbe544fcb24c86b685c3d276ed83bbcf68f669b34eddafb420c9ee888818fa4"
+file = "mods/toepk-0.86.0.jar"
+hash = "b263eacc0b6b3c624285c2cff59f23fe58e19ad2b4bec5026a1272de95da4bae"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"

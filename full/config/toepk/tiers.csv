@@ -177,7 +177,6 @@ tier,kind,item
 1,WEAPON,alexscaves:sharpened_candy_cane
 1,WEAPON,alexscaves:totem_of_possession
 1,WEAPON,alexsmobs:tendon_whip
-1,WEAPON,aquamirae:terrible_chakram
 1,WEAPON,block_factorys_bosses:undying_tentacle
 1,WEAPON,cataclysm:khopesh
 1,WEAPON,cdmoveset:s_golden_greatsword
@@ -1725,7 +1724,6 @@ tier,kind,item
 5,TOOL,project_babylon_weapons:netherite_pickaxe
 5,TOOL,project_babylon_weapons:netherite_shovel
 5,WEAPON,aquamirae:dagger_of_greed
-5,WEAPON,aquamirae:maze_rose
 5,WEAPON,aquamirae:shatterblade
 5,WEAPON,aquamirae:shatterspike
 5,WEAPON,betternether:flaming_ruby_axe
