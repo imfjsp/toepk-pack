@@ -1,0 +1,12 @@
+name = "WATERMeDIA: Multimedia API"
+filename = "watermedia-3.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0103c0d7e272b733026d44be0a43e4d8f2d8dc27"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9982138
+project-id = 869524

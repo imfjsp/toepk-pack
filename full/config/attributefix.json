@@ -1045,17 +1045,6 @@
         "value": 100
       }
     },
-    "witherstormmod:hunchback_follow_range": {
-      "enabled": false,
-      "min": {
-        "default": 0,
-        "value": 0
-      },
-      "max": {
-        "default": 2048,
-        "value": 2048
-      }
-    },
     "project_babylon_materials:crit_damage": {
       "enabled": false,
       "min": {
@@ -1065,6 +1054,17 @@
       "max": {
         "default": 1024,
         "value": 1024
+      }
+    },
+    "witherstormmod:hunchback_follow_range": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 2048,
+        "value": 2048
       }
     },
     "irons_spellbooks:summon_damage": {

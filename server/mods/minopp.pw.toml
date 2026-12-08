@@ -1,0 +1,12 @@
+name = "Mino++"
+filename = "minopp-1.5.0+1.20.1-forge.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "bce8c489af48f75349aff322a84359a273c5af6c529f7bbb2d40261f289167c138d6ca821b1e02d3bafc33d2cd484d1f28bc2f1149c6ea44df51e2be9ac86568"
+url = "https://cdn.modrinth.com/data/4QitwNm0/versions/QtmdsSul/minopp-1.5.0%2B1.20.1-forge.jar"
+
+[update.modrinth]
+mod-id = "4QitwNm0"
+version = "QtmdsSul"

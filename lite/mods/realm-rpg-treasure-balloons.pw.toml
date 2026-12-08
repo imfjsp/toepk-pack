@@ -1,0 +1,12 @@
+name = "Realm RPG: Treasure Balloons"
+filename = "realmrpg_balloons-1.0.0-forge-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "76ac7a5873ba6de8563cc5b6e7415643bd6dacb3f905fed4312dfbee194fbcda7dd671e1209dcbf7668860400f48d94ff17c9b41ddf18479908353e26a3a251f"
+url = "https://cdn.modrinth.com/data/slMy2SdH/versions/yWlIKbyG/realmrpg_balloons-1.0.0-forge-1.20.1.jar"
+
+[update.modrinth]
+mod-id = "slMy2SdH"
+version = "yWlIKbyG"
