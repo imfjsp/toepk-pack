@@ -1010,7 +1010,7 @@ hash = "78169be0d0a9d334c454ba6403b817f2bdd754350b52c822c99c93ea03625821"
 
 [[files]]
 file = "config/immediatelyfast.json"
-hash = "15a8746e77637ebcd5c78b5c2062b966e97d7a8a3e586a10d6081c766228a0e8"
+hash = "db6e048d8681daeba9809bec720535658389dd827f806b8af30f4c857f64d196"
 
 [[files]]
 file = "config/immersive_eating.toml"
@@ -3086,8 +3086,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.86.1.jar"
-hash = "c79b09a7285555e95604c84fdfdaf5fe93cfad5ecef984a9acede581715a507d"
+file = "mods/toepk-0.86.2.jar"
+hash = "ec4bdefc6ce16c1bb32b6041e18bf2bd297a5249c9b379467a7d8d9237ca9c36"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
