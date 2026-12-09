@@ -1,5 +1,5 @@
 #After the break, move the camera behind the cue ball while lining up a shot.
-aimCamera = true
+aimCamera = false
 #How far the cue turns per mouse movement in the ball camera (1 = like turning your head).
 #Sneaking makes it a quarter of this.
 #Range: 0.05 ~ 2.0
