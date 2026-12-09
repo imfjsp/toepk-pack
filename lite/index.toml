@@ -1946,6 +1946,10 @@ hash = "2fbeee378d6196575d41d29e494d6d0d5ef0cd5cc2f91e41dc98dec6dceeb0ad"
 metafile = true
 
 [[files]]
+file = "mods/blockandboard-forge-1.20.1-0.6.1.jar"
+hash = "e7c464a6caf6abf6b59207077839c337bd7889b4a43fa6b95a870f6d5de6d868"
+
+[[files]]
 file = "mods/blueprint.pw.toml"
 hash = "7c1417762681a4c7db4536309bd43a7bcd21baa1b19a81d5f7b8136094993d2c"
 metafile = true
@@ -3081,8 +3085,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.86.3.jar"
-hash = "89b2028366b684db63e4fa9d9716b9b5b87fae3b10a43b931ab7608678ec8645"
+file = "mods/toepk-0.86.4.jar"
+hash = "ce94a2dadf40863e39afa0fafcfc317cb099e47044a6a53a56ce6cfe6041b5a3"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
