@@ -1010,7 +1010,7 @@ hash = "78169be0d0a9d334c454ba6403b817f2bdd754350b52c822c99c93ea03625821"
 
 [[files]]
 file = "config/immediatelyfast.json"
-hash = "db6e048d8681daeba9809bec720535658389dd827f806b8af30f4c857f64d196"
+hash = "15a8746e77637ebcd5c78b5c2062b966e97d7a8a3e586a10d6081c766228a0e8"
 
 [[files]]
 file = "config/immersive_eating.toml"
@@ -3066,11 +3066,6 @@ hash = "b9123278c1f34c093d82eec46da4f939fb25db22aeb0ccde87aaadc358fb6765"
 metafile = true
 
 [[files]]
-file = "mods/table-top-craft.pw.toml"
-hash = "f2dcb16c3dc1f0fbca90ed6d12fdd9286534a3f906fddbdc5c925413eecb7640"
-metafile = true
-
-[[files]]
 file = "mods/terrablender.pw.toml"
 hash = "beee71d1ec452cc59c1a3fee5f39188c141fc5a9435918f466a20de78d427e0c"
 metafile = true
@@ -3086,8 +3081,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.86.2.jar"
-hash = "ec4bdefc6ce16c1bb32b6041e18bf2bd297a5249c9b379467a7d8d9237ca9c36"
+file = "mods/toepk-0.86.3.jar"
+hash = "89b2028366b684db63e4fa9d9716b9b5b87fae3b10a43b931ab7608678ec8645"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"

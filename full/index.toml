@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "d237404320e1835d38749ce84d7975cb80f8ed322b7b95f95e5f34f27b00d4dd"
+hash = "487efc4752299ebe8debfb17684077ab925f75dd4d67b6996615c7703d85545f"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -886,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "e506ddde327c5b009158d1e5fcaa363ff04207fc8fe6961ed0c742827b2138cd"
+hash = "bd97af4e597ba3d34be8d51fc3b48f08d5d6a7bd6f6c980b1dfbd2020965bafa"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1002,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "4f03cfcdd20bdeeec4610555efa1e18e2f6b4006a26097d0b9ffb7a0ce9f0415"
+hash = "1a31fcdf69cda8d0a9ff43583fa380a5b2cf5e62784b535a46ffe610066c6e7d"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1026,7 +1026,7 @@ hash = "78169be0d0a9d334c454ba6403b817f2bdd754350b52c822c99c93ea03625821"
 
 [[files]]
 file = "config/immediatelyfast.json"
-hash = "db6e048d8681daeba9809bec720535658389dd827f806b8af30f4c857f64d196"
+hash = "15a8746e77637ebcd5c78b5c2062b966e97d7a8a3e586a10d6081c766228a0e8"
 
 [[files]]
 file = "config/immersive_eating.toml"
@@ -1539,7 +1539,7 @@ hash = "15a78e430954530a1aa8dfc9e8ffc54e09ea1687cfc095e26e21b84c52da3973"
 
 [[files]]
 file = "config/toepk/tiers.csv"
-hash = "1dd3914e0e7b5ed1bad92e2c8a0d0913271dd02ab6f02fd9644873c09efc61a4"
+hash = "1f25a10eb2ffb41d7ac3aefb50adc4ee2efbd3bbc31e9ca85ab39f451d15d550"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
@@ -3167,11 +3167,6 @@ hash = "b9123278c1f34c093d82eec46da4f939fb25db22aeb0ccde87aaadc358fb6765"
 metafile = true
 
 [[files]]
-file = "mods/table-top-craft.pw.toml"
-hash = "f2dcb16c3dc1f0fbca90ed6d12fdd9286534a3f906fddbdc5c925413eecb7640"
-metafile = true
-
-[[files]]
 file = "mods/terrablender.pw.toml"
 hash = "beee71d1ec452cc59c1a3fee5f39188c141fc5a9435918f466a20de78d427e0c"
 metafile = true
@@ -3187,8 +3182,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.86.2.jar"
-hash = "ec4bdefc6ce16c1bb32b6041e18bf2bd297a5249c9b379467a7d8d9237ca9c36"
+file = "mods/toepk-0.86.3.jar"
+hash = "89b2028366b684db63e4fa9d9716b9b5b87fae3b10a43b931ab7608678ec8645"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
