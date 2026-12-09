@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "8d9cd87512a6d372d43963e5b9ffaf606f0c6507e7a72b1995e0b633a8cb15c8"
+hash = "fc4ebc0c852b4f54edd6d3550591a010090579784e89490e0265d4a17cc240ab"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -886,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "7b9a4d18b5f21a43e324a1b16f186691b178a211997c815b479ee7c060992f3b"
+hash = "9c8195126b6cd595290e57c0a50ea0eee2c400eb452782efa31bc7dcc3d009f8"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1002,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "b13f9e9764e7194204ecb0684fe9c856ee368e4ab3b3a6d35d90cd02eb9603f8"
+hash = "22de08e5f8d98f78b3a80b4fe966b5e504d0e76e50c734c93af1553e011cd8bf"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1530,7 +1530,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "6e7ea28a8d6c4fbc16e8a59788cc869c82157c7349b94b483b53be0040f197c6"
+hash = "568aad80584556acb3e69848da631ff9b56d405de65a0f38fe5146b463304148"
 preserve = true
 
 [[files]]
@@ -1543,11 +1543,11 @@ hash = "1f25a10eb2ffb41d7ac3aefb50adc4ee2efbd3bbc31e9ca85ab39f451d15d550"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
-hash = "bba5f0a5c274639a26838feaca6518f895a5052d6a548b5b4ff09276613e1d2c"
+hash = "669699489f50d5b3079ccedacc677ae2c3da711994e486947040f1b8e8d47cff"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.origen.json"
-hash = "d47677437ac880d261e7949f591d0977cd06fc668abab37160dcdb007df63eb9"
+hash = "ae392ae3bf0311068e8ba82bacde3b1a222ae4fda785bb773118e1bfc951f132"
 
 [[files]]
 file = "config/toepk_servidores.json"
@@ -3186,8 +3186,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.87.0.jar"
-hash = "8eda1585f03f7d9f095fc74e096621a96ea65ff4f47c743e107a49c358897ba8"
+file = "mods/toepk-0.88.0.jar"
+hash = "5700c66652a31bbcd34978592683f60abc5b07a7be68f1e19fe1885d748b0412"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
