@@ -1530,7 +1530,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "403fe06afb523f283b746dfe106ede822ae3c070e9b509d85a3b1275b213b654"
+hash = "2850af20cb0e0c6bcb28976b08269e85fa78cd868ac1923f813885f28000d797"
 preserve = true
 
 [[files]]
@@ -3186,8 +3186,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.88.7.jar"
-hash = "55ed455c9f0db74c17796e865fea297f615a7277ac1c495c995491108ee8ec7d"
+file = "mods/toepk-0.88.8.jar"
+hash = "d8e82947551a0a39e3276a349f64a06819b7658bbdc12a7c87216e7385100405"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
