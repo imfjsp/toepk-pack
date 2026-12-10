@@ -5,7 +5,8 @@ toepk-server (rol propio toepkVmStarter: compute.instances.get + compute.instanc
 proyecto). No guarda claves: el token lo da Google a la cuenta de servicio.
 
   GET  /                   pagina para encender desde el navegador o el celular
-  GET  /?accion=estado     {"vm": "...", "minecraft": "apagado|cargando|listo", "jugadores": n, "max": n, "version": "..."}
+  GET  /?accion=estado     {"vm": "...", "minecraft": "apagado|cargando|listo", "jugadores": n, "max": n, "version": "...",
+                            "nombres": [...], "desde": segundos encendida (o -1), "apagada_hace": segundos (o -1)}
   POST /?accion=encender   enciende la VM si esta apagada (lo usa el boton del juego y la pagina)
 
 Variables: PROJECT, ZONE, VM, MC_HOST, MC_PORT (25565).
@@ -42,10 +43,25 @@ def _token():
     return _creds.token
 
 
-def _vm_status():
+def _vm():
     r = requests.get(API, headers={"Authorization": "Bearer " + _token()}, timeout=15)
     r.raise_for_status()
-    return r.json().get("status", "?")
+    return r.json()
+
+
+def _vm_status():
+    return _vm().get("status", "?")
+
+
+def _since(ts):
+    """segundos desde una marca RFC3339 de Compute ("2026-12-10T10:53:01.123-08:00")"""
+    if not ts:
+        return -1
+    try:
+        from datetime import datetime, timezone
+        return max(0, int((datetime.now(timezone.utc) - datetime.fromisoformat(ts)).total_seconds()))
+    except Exception:  # noqa: BLE001
+        return -1
 
 
 def _vm_start():
@@ -96,21 +112,28 @@ def _mc_status():
                 data += chunk
             st = json.loads(data.decode("utf-8", "replace"))
             p = st.get("players", {})
-            return p.get("online", 0), p.get("max", 0), st.get("version", {}).get("name", "")
+            names = [x.get("name", "") for x in (p.get("sample") or []) if isinstance(x, dict)][:12]
+            return p.get("online", 0), p.get("max", 0), st.get("version", {}).get("name", ""), names
     except Exception:
         return None
 
 
 def _estado():
-    vm = _vm_status()
-    out = {"vm": vm, "minecraft": "apagado", "jugadores": 0, "max": 0, "version": ""}
+    info = _vm()
+    vm = info.get("status", "?")
+    out = {"vm": vm, "minecraft": "apagado", "jugadores": 0, "max": 0, "version": "", "nombres": [],
+           "desde": -1, "apagada_hace": -1}
+    if vm in ("RUNNING", "STAGING", "PROVISIONING"):
+        out["desde"] = _since(info.get("lastStartTimestamp"))      # segundos desde que se encendio
+    else:
+        out["apagada_hace"] = _since(info.get("lastStopTimestamp"))
     if vm == "RUNNING":
         mc = _mc_status()
         if mc is None:
             out["minecraft"] = "cargando"
         else:
             out["minecraft"] = "listo"
-            out["jugadores"], out["max"], out["version"] = mc
+            out["jugadores"], out["max"], out["version"], out["nombres"] = mc
     elif vm in ("PROVISIONING", "STAGING"):
         out["minecraft"] = "cargando"
     return out
@@ -169,9 +192,9 @@ button:disabled{background:#3a2a55;color:#8e7bb5;cursor:default}.ip{margin-top:1
 </div><script>
 const $=id=>document.getElementById(id);let since=0;
 function show(e){const mc=e.minecraft;let c='var(--mut)',t='Apagado',d='Nadie lo está usando. Puedes encenderlo.';
- if(mc==='listo'){c='var(--ok)';t='Listo para jugar';d=e.jugadores+' de '+e.max+' jugadores conectados';since=0}
+ if(mc==='listo'){c='var(--ok)';t='Listo para jugar';d=e.jugadores+' de '+e.max+' jugadores conectados'+(e.nombres&&e.nombres.length?': '+e.nombres.join(', '):'');since=0}
  else if(mc==='cargando'||e.vm==='STAGING'||e.vm==='PROVISIONING'){c='var(--gold)';t='Encendiendo...';if(!since)since=Date.now();
-  const s=Math.round((Date.now()-since)/1000);d='Carga el modpack: suele tardar 3-4 minutos ('+Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+')';}
+  if(e.desde>=0)since=Date.now()-e.desde*1000;const s=Math.round((Date.now()-since)/1000);d='Carga el modpack: suele tardar 3-4 minutos ('+Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+')';}
  else if(e.vm==='STOPPING'){c='var(--bad)';t='Apagándose';d='Espera un minuto y vuelve a encenderlo.'}
  $('dot').style.background=c;$('st').textContent=t;$('det').textContent=d;
  const loading=t==='Encendiendo...';$('bar').style.display=loading?'block':'none';
