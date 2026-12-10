@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "26281e6edab1aed3a63785df504ffeef0f4117f33e47d2197d9cef6a64d1af38"
+hash = "b970c153c27e527c53e3390f7673eebdd9eeffee0f8a55c44dc5e4b60104c300"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -886,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "e69885fc24bff32b72075d7929f89c5a33f78050fe8179362cb2759012bca494"
+hash = "47a78d068d3346797ab4997a4322481e9197e4050eb56626a9a1fc0ee0ecde3a"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1002,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "a61028591742f3d696ed58a6e6c34188b298bf4b309ffbfb96e7fc2ee22117ce"
+hash = "f32ed4946aa8afbded801dff1fc2b1f50df8c3477ab448ee51f0a4fb22e8c709"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1530,7 +1530,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "54e424ca6c7c78ab66d9d0663267dbeef6b04af3078ce83563a2a1e6319f39ba"
+hash = "464efdc3b88e69f67f62de3e2c8d9ae99f195481863528f3c659a20c9da4f266"
 preserve = true
 
 [[files]]
@@ -1551,7 +1551,7 @@ hash = "ae392ae3bf0311068e8ba82bacde3b1a222ae4fda785bb773118e1bfc951f132"
 
 [[files]]
 file = "config/toepk_servidores.json"
-hash = "e9ea99d419e20c71e18e9ce8c03fff58dcdc73a0140ba67d2fceda920bff51e6"
+hash = "e4ecacedb364161a4f716bf6785d3016a5277ad40c6c440aae845ff85e91bb82"
 
 [[files]]
 file = "config/toepktweaks.properties"
@@ -3186,8 +3186,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.88.2.jar"
-hash = "d7439e3c1cdff766ab6cd9b2a84de494a44deeafcaf8f7238662e0355e017262"
+file = "mods/toepk-0.88.3.jar"
+hash = "6af9a9d1d918780fbd84784c9bff7bac981b66dcc60124fda96ce2912f77765d"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
