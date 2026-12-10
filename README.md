@@ -20,3 +20,10 @@ Direcciones de los packs (van en el comando previo al lanzamiento de la instanci
 Algunas mods van como archivo en este repositorio porque su fuente oficial no permite la descarga automática:
 
 - **Zoltraak: Cinematic Edition** (`zoltraak_cinematic-forge-1.20.1-1.0.5.jar`), de Aling7788565, con licencia **AGPL-3.0**. Proyecto y código: https://www.curseforge.com/minecraft/mc-mods/frieren-flight-irons-spells. Se distribuye sin modificar.
+
+## Encendido y apagado automático del servidor
+
+`servidor/encendido/`: una página (Cloud Run) para que los jugadores enciendan la VM sin entrar a Google Cloud, y un
+vigía en la VM que prende Minecraft al arrancar y apaga la VM cuando lleva un rato sin jugadores. Se instala una vez
+desde Cloud Shell con `bash <(curl -fsSL https://raw.githubusercontent.com/imfjsp/toepk-pack/main/servidor/encendido/instalar.sh)`.
+La cuenta del timbre solo puede ver y encender esa VM; la clave del panel queda solo en la VM.

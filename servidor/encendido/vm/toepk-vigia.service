@@ -1,0 +1,13 @@
+[Unit]
+Description=T'O EPK: prende Minecraft al encender la VM y apaga la VM sin jugadores
+After=network-online.target docker.service wings.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /opt/toepk/toepk-vigia.py
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
