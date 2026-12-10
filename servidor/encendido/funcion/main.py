@@ -5,7 +5,7 @@ toepk-server (rol propio toepkVmStarter: compute.instances.get + compute.instanc
 proyecto). No guarda claves: el token lo da Google a la cuenta de servicio.
 
   GET  /                   pagina para encender desde el navegador o el celular
-  GET  /?accion=estado     {"vm": "...", "minecraft": "apagado|cargando|listo", "jugadores": n, "max": n, "version": "...",
+  GET  /?accion=estado     {"vm": "...", "minecraft": "apagado|cargando|abriendo|listo", "jugadores": n, "max": n, "version": "...",
                             "nombres": [...], "desde": segundos encendida (o -1), "apagada_hace": segundos (o -1)}
   POST /?accion=encender   enciende la VM si esta apagada (lo usa el boton del juego y la pagina)
 
@@ -14,6 +14,7 @@ El apagado lo hace la propia VM (toepk-vigia) cuando lleva un rato sin jugadores
 """
 import json
 import os
+import re
 import socket
 import struct
 import time
@@ -113,9 +114,22 @@ def _mc_status():
             st = json.loads(data.decode("utf-8", "replace"))
             p = st.get("players", {})
             names = [x.get("name", "") for x in (p.get("sample") or []) if isinstance(x, dict)][:12]
-            return p.get("online", 0), p.get("max", 0), st.get("version", {}).get("name", ""), names
+            desc = json.dumps(st.get("description", ""))
+            return p.get("online", 0), p.get("max", 0), st.get("version", {}).get("name", ""), names, _ready(desc)
     except Exception:
         return None
+
+
+def _ready(desc):
+    """el servidor ya deja entrar: toepk 0.88.4+ lo marca con la insercion toepk:listo cuando termina de arrancar
+    (antes de eso Forge responde a la lista pero rechaza con "Server is still starting!"); uno mas viejo, al responder"""
+    if "toepk:listo" in desc:
+        return True
+    m = re.search(r"toepk:datos\|v=([0-9.]+)", desc)
+    if not m:
+        return True
+    v = [int(x) for x in m.group(1).split(".")[:3] if x.isdigit()] + [0, 0, 0]
+    return tuple(v[:3]) < (0, 88, 4)
 
 
 def _estado():
@@ -132,8 +146,8 @@ def _estado():
         if mc is None:
             out["minecraft"] = "cargando"
         else:
-            out["minecraft"] = "listo"
-            out["jugadores"], out["max"], out["version"], out["nombres"] = mc
+            out["jugadores"], out["max"], out["version"], out["nombres"], listo = mc
+            out["minecraft"] = "listo" if listo else "abriendo"
     elif vm in ("PROVISIONING", "STAGING"):
         out["minecraft"] = "cargando"
     return out
@@ -193,8 +207,8 @@ button:disabled{background:#3a2a55;color:#8e7bb5;cursor:default}.ip{margin-top:1
 const $=id=>document.getElementById(id);let since=0;
 function show(e){const mc=e.minecraft;let c='var(--mut)',t='Apagado',d='Nadie lo está usando. Puedes encenderlo.';
  if(mc==='listo'){c='var(--ok)';t='Listo para jugar';d=e.jugadores+' de '+e.max+' jugadores conectados'+(e.nombres&&e.nombres.length?': '+e.nombres.join(', '):'');since=0}
- else if(mc==='cargando'||e.vm==='STAGING'||e.vm==='PROVISIONING'){c='var(--gold)';t='Encendiendo...';if(!since)since=Date.now();
-  if(e.desde>=0)since=Date.now()-e.desde*1000;const s=Math.round((Date.now()-since)/1000);d='Carga el modpack: suele tardar 3-4 minutos ('+Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+')';}
+ else if(mc==='cargando'||mc==='abriendo'||e.vm==='STAGING'||e.vm==='PROVISIONING'){c='var(--gold)';t='Encendiendo...';if(!since)since=Date.now();
+  if(e.desde>=0)since=Date.now()-e.desde*1000;const s=Math.round((Date.now()-since)/1000);d=(mc==='abriendo'?'Abriendo el mundo, ya casi (':'Carga el modpack: suele tardar unos minutos (')+Math.floor(s/60)+':'+String(s%60).padStart(2,'0')+')';}
  else if(e.vm==='STOPPING'){c='var(--bad)';t='Apagándose';d='Espera un minuto y vuelve a encenderlo.'}
  $('dot').style.background=c;$('st').textContent=t;$('det').textContent=d;
  const loading=t==='Encendiendo...';$('bar').style.display=loading?'block':'none';
