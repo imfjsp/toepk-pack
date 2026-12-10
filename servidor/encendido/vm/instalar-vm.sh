@@ -1,21 +1,21 @@
 #!/bin/bash
-# T'O EPK - instala el vigia en la VM (lo llama instalar.sh desde Cloud Shell).
-#   sudo bash instalar-vm.sh <panel> <id-servidor> <minutos>     (la clave del panel llega por la entrada estandar)
+# T'O EPK - instala (o actualiza) el vigia en la VM:   sudo bash instalar-vm.sh [minutos] [id-servidor]
+# Usa el token de Wings que ya esta en la VM: no hace falta ninguna clave.
 set -euo pipefail
-PANEL="$1"; SERVER="$2"; MIN="${3:-15}"
+MIN="${1:-15}"; SERVER="${2:-217c29d3}"
 BASE=https://raw.githubusercontent.com/imfjsp/toepk-pack/main/servidor/encendido/vm
-read -r KEY
-[ -n "$KEY" ] || { echo "Falta la clave del panel"; exit 1; }
+[ -f /etc/pterodactyl/config.yml ] || { echo "No encuentro Wings (/etc/pterodactyl/config.yml)"; exit 1; }
 mkdir -p /opt/toepk /etc/toepk
 curl -fsSL "$BASE/toepk-vigia.py" -o /opt/toepk/toepk-vigia.py
 curl -fsSL "$BASE/toepk-vigia.service" -o /etc/systemd/system/toepk-vigia.service
 chmod 755 /opt/toepk/toepk-vigia.py
-umask 077
-printf 'PANEL=%s\nSERVER=%s\nKEY=%s\nMINUTOS=%s\n' "$PANEL" "$SERVER" "$KEY" "$MIN" > /etc/toepk/vigia.conf
-chmod 600 /etc/toepk/vigia.conf
-# comprobar la clave antes de dejarlo andando
-code=$(curl -s -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $KEY" -H 'Accept: application/json' "$PANEL/api/client/servers/$SERVER/resources")
-if [ "$code" != 200 ]; then echo "El panel rechazo la clave (HTTP $code). Revisa que sea una clave de cuenta (ptlc_...)."; exit 1; fi
+printf 'MINUTOS=%s\nSERVER=%s\n' "$MIN" "$SERVER" > /etc/toepk/vigia.conf
+# comprobar que Wings responde y conoce el servidor antes de dejarlo andando
+python3 - <<'PY'
+import importlib.util, sys
+spec = importlib.util.spec_from_file_location("v", "/opt/toepk/toepk-vigia.py"); v = importlib.util.module_from_spec(spec); spec.loader.exec_module(v)
+print("Servidor:", v.uuid(), "estado:", v.estado())
+PY
 systemctl daemon-reload
 systemctl enable toepk-vigia.service
 systemctl restart toepk-vigia.service

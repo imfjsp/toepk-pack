@@ -8,14 +8,13 @@
 #   1. una cuenta de servicio que SOLO puede ver y encender la VM toepk-server (rol propio puesto en la VM);
 #   2. el "timbre" en Cloud Run (toepk-encender): pagina para encender y la direccion que usa el boton del juego;
 #   3. el vigia en la VM: al encender prende Minecraft en Pterodactyl, y sin jugadores apaga la VM.
-# Pide la clave de API del panel (Pterodactyl > tu cuenta > Credenciales de API); va directo a la VM.
+# No pide ninguna clave: la cuenta del timbre solo puede encender la VM y el vigia usa el token de Wings de la VM.
 # Se puede volver a correr sin problema (actualiza lo que ya existe).
 set -euo pipefail
 VM=toepk-server
 ZONE=southamerica-west1-a
 REGION=us-central1
 FN=toepk-encender
-PANEL=https://34-176-132-83.sslip.io
 SERVER_ID=217c29d3
 MC_HOST=34.176.132.83
 MINUTOS=${MINUTOS:-15}
@@ -78,16 +77,11 @@ if [ "$(gcloud compute instances describe "$VM" --zone "$ZONE" --format='value(s
   gcloud compute instances start "$VM" --zone "$ZONE" >/dev/null
   echo "Esperando que arranque..."; sleep 40
 fi
-echo "Probando la conexion SSH (la primera vez crea una llave: puedes dejar la frase vacia con Enter)."
-gcloud compute ssh "$VM" --zone "$ZONE" --command "true"
+echo "La primera conexion SSH crea una llave: deja la frase vacia (Enter dos veces)."
 
 paso "5/5 Vigia en la VM"
-echo "Pega la clave de API del panel de Pterodactyl (empieza con ptlc_). No se ve al escribir:"
-read -rs KEY; echo
-[ -n "$KEY" ] || { echo "Sin clave no puedo instalar el vigia."; exit 1; }
-printf '%s\n' "$KEY" | gcloud compute ssh "$VM" --zone "$ZONE" \
-  --command "curl -fsSL $BASE/vm/instalar-vm.sh -o /tmp/instalar-vm.sh && sudo bash /tmp/instalar-vm.sh '$PANEL' '$SERVER_ID' '$MINUTOS'"
-unset KEY
+gcloud compute ssh "$VM" --zone "$ZONE" \
+  --command "curl -fsSL $BASE/vm/instalar-vm.sh -o /tmp/instalar-vm.sh && sudo bash /tmp/instalar-vm.sh '$MINUTOS' '$SERVER_ID'"
 
 printf '\n\033[1;32mListo.\033[0m\n'
 echo "Pagina para encender (pasala a tus amigos):"

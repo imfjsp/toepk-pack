@@ -26,4 +26,4 @@ Algunas mods van como archivo en este repositorio porque su fuente oficial no pe
 `servidor/encendido/`: una página (Cloud Run) para que los jugadores enciendan la VM sin entrar a Google Cloud, y un
 vigía en la VM que prende Minecraft al arrancar y apaga la VM cuando lleva un rato sin jugadores. Se instala una vez
 desde Cloud Shell con `bash <(curl -fsSL https://raw.githubusercontent.com/imfjsp/toepk-pack/main/servidor/encendido/instalar.sh)`.
-La cuenta del timbre solo puede ver y encender esa VM; la clave del panel queda solo en la VM.
+La cuenta del timbre solo puede ver y encender esa VM; el vigía usa el token de Wings que ya está en la VM.
