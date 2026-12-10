@@ -7,6 +7,7 @@ no necesita ninguna clave aparte.
 Ajustes en /etc/toepk/vigia.conf:  MINUTOS=15   SERVER=217c29d3 (prefijo del id del servidor en el panel)
 Para trabajar en la VM sin que se apague:  sudo touch /etc/toepk/no-apagar   (y borrarlo al terminar)
 Registro:  journalctl -u toepk-vigia -f
+A mano:    sudo python3 /opt/toepk/toepk-vigia.py estado | encender | reiniciar | detener
 """
 import json
 import os
@@ -189,4 +190,12 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    # a mano:  sudo python3 /opt/toepk/toepk-vigia.py estado | encender | reiniciar | detener
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ""
+    if cmd == "estado":
+        print("servidor:", estado(), "| jugadores:", jugadores())
+    elif cmd in ("encender", "reiniciar", "detener"):
+        power({"encender": "start", "reiniciar": "restart", "detener": "stop"}[cmd])
+    else:
+        main()
