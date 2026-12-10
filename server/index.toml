@@ -1502,7 +1502,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "03e58962f9078de97065433eeb6600f00d9280a5ee3c13aa12ec9c6c32bf966c"
+hash = "26790d2e7f39e25d83737bd495a17ec94d6e97f59c03aa1a6b159ce70439d71b"
 preserve = true
 
 [[files]]
@@ -2950,8 +2950,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.88.1.jar"
-hash = "2ff81df3f5739ddb309c13e934b374de9d19df4a9a282083a43e8807b8789320"
+file = "mods/toepk-0.88.2.jar"
+hash = "d7439e3c1cdff766ab6cd9b2a84de494a44deeafcaf8f7238662e0355e017262"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"
