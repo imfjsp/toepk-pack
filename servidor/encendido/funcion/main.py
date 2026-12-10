@@ -115,28 +115,34 @@ def _mc_status():
             p = st.get("players", {})
             names = [x.get("name", "") for x in (p.get("sample") or []) if isinstance(x, dict)][:12]
             desc = json.dumps(st.get("description", ""))
-            return p.get("online", 0), p.get("max", 0), st.get("version", {}).get("name", ""), names, _ready(desc)
+            return p.get("online", 0), p.get("max", 0), st.get("version", {}).get("name", ""), names, _ready(desc), _pack(desc)
     except Exception:
         return None
 
 
+def _pack(desc):
+    m = re.search(r"toepk:datos\|v=([0-9.]+)", desc)
+    return m.group(1) if m else ""
+
+
 def _ready(desc):
     """el servidor ya deja entrar: toepk 0.88.4+ lo marca con la insercion toepk:listo cuando termina de arrancar
-    (antes de eso Forge responde a la lista pero rechaza con "Server is still starting!"); uno mas viejo, al responder"""
+    (antes de eso Forge responde a la lista pero rechaza con "Server is still starting!"). Sin los datos de T'O EPK
+    aun es el estado provisional del arranque; con un toepk mas viejo, basta con que responda."""
     if "toepk:listo" in desc:
         return True
-    m = re.search(r"toepk:datos\|v=([0-9.]+)", desc)
-    if not m:
-        return True
-    v = [int(x) for x in m.group(1).split(".")[:3] if x.isdigit()] + [0, 0, 0]
-    return tuple(v[:3]) < (0, 88, 4)
+    v = _pack(desc)
+    if not v:
+        return False
+    n = [int(x) for x in v.split(".")[:3] if x.isdigit()] + [0, 0, 0]
+    return tuple(n[:3]) < (0, 88, 4)
 
 
 def _estado():
     info = _vm()
     vm = info.get("status", "?")
     out = {"vm": vm, "minecraft": "apagado", "jugadores": 0, "max": 0, "version": "", "nombres": [],
-           "desde": -1, "apagada_hace": -1}
+           "desde": -1, "apagada_hace": -1, "pack": ""}
     if vm in ("RUNNING", "STAGING", "PROVISIONING"):
         out["desde"] = _since(info.get("lastStartTimestamp"))      # segundos desde que se encendio
     else:
@@ -146,7 +152,7 @@ def _estado():
         if mc is None:
             out["minecraft"] = "cargando"
         else:
-            out["jugadores"], out["max"], out["version"], out["nombres"], listo = mc
+            out["jugadores"], out["max"], out["version"], out["nombres"], listo, out["pack"] = mc
             out["minecraft"] = "listo" if listo else "abriendo"
     elif vm in ("PROVISIONING", "STAGING"):
         out["minecraft"] = "cargando"
