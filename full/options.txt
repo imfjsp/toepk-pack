@@ -33,7 +33,7 @@ highContrast:false
 gamma:1.0
 renderDistance:10
 simulationDistance:6
-entityDistanceScaling:0.75
+entityDistanceScaling:1.0
 guiScale:2
 particles:1
 maxFps:260
@@ -170,8 +170,8 @@ key_key.traveloptics.ability4:key.keyboard.unknown
 key_key.traveloptics.lore_item_previous:key.keyboard.left
 key_key.traveloptics.lore_item_next:key.keyboard.right
 key_key.ponder.ponder:key.keyboard.w
-key_ec_ad.mount_special_attack:key.mouse.right
 key_ec_ad.armor:key.keyboard.i
+key_ec_ad.mount_special_attack:key.mouse.right
 key_ec_ad.mount_primary_attack:key.mouse.left
 key_gui.xaero_minimap_settings:key.keyboard.y
 key_gui.xaero_minimap_server_profiles:key.keyboard.unknown
@@ -399,7 +399,7 @@ key_key.efn.demon:key.mouse.right
 key_epicfight_edp.key.charged_attack:key.keyboard.unknown
 key_Sit:key.keyboard.grave.accent
 soundCategory_master:0.34602649006622516
-soundCategory_music:0.4612676056338028
+soundCategory_music:0.04929577464788732
 soundCategory_record:0.39436619718309857
 soundCategory_weather:0.45422535211267606
 soundCategory_block:0.397887323943662
