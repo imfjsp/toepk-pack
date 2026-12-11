@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "49795150d8cb7fae0e388e5945ecf9d4cb5eeafa9f08d1ae293febe3c794dd05"
+hash = "d7a85f8222fc4de07606b601e487d31d4d31be697f91a60322dffbee6ac1a6b9"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -886,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "fd2774b5967bf0ce2790449b05ce9d61c00b9a6f7d150b973bde898b709805a0"
+hash = "e168ea8a9be059fe3b67cc5c524eb58ba064939de7a544bddc487f00a202b9f7"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1002,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "8065dc3174a8b079651b25d3935a9065fe0a287ba795460231b502b7331e0ac9"
+hash = "b8341d9a670bb41faf784123201773d54e5d30d8c173490059b33bc369fba1bf"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1530,7 +1530,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "a8f1463a25bb537165d7af25b6a46a324818624d99d98e5b35650e5809f9a0d4"
+hash = "967c77850c05bd5127dc504972d25b7bc9721eb0ccd0c852993abbc21a0b16ae"
 preserve = true
 
 [[files]]
@@ -1675,7 +1675,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "4bf3a1fd3a3394f7941e31b371dffa68478b46d015e209fff77cf10c5cdb23e8"
+hash = "0333ecdc7adb1e9cfcaff3296fb9d7aac3a6c6ba6f7c1a7d5c95c41d68732f43"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -2254,11 +2254,6 @@ hash = "52dd77a4612a291de5e75b5975601bbd674770ae771a10cd6a862958a1d7bfb3"
 metafile = true
 
 [[files]]
-file = "mods/emi.pw.toml"
-hash = "75d0eb4390b8e32034fa2327badfbdaaa09b7e606d5b9b7f58901f75ddce671d"
-metafile = true
-
-[[files]]
 file = "mods/ender-dragon-plus.pw.toml"
 hash = "7cb25647397b3d5a7d27de2454cf19f9fabef88940ab7d48eea31deecbddc327"
 metafile = true
@@ -2664,6 +2659,10 @@ metafile = true
 file = "mods/jade.pw.toml"
 hash = "667b296a57661d352f62b67b94eb994b1ac8e0d59cd297d76d67a63bd75dcac6"
 metafile = true
+
+[[files]]
+file = "mods/jei-1.20.1-forge-15.75.0.244.jar"
+hash = "55bcbee33cae77741b98f5a62a9e2085bf12a76565f0b4d035cab635fd01445c"
 
 [[files]]
 file = "mods/jupiter.pw.toml"
@@ -3318,7 +3317,7 @@ hash = "b9319db9492a829b1c072fc993a578bd67bfe227ced50237f43e142fb6160975"
 
 [[files]]
 file = "options.txt"
-hash = "0ae5a1a1cf24c896c2f4d16e2f0699f989ea12c839e5fb894d8b03be7e079a94"
+hash = "850f0c0dc24dff266e92abd02a5c9a05a1c2c26b1392be808fc1510f42cfa876"
 preserve = true
 
 [[files]]

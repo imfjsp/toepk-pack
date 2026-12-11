@@ -158,7 +158,7 @@ key_key.mute_microphone:key.keyboard.f9
 key_key.disable_voice_chat:key.keyboard.unknown
 key_key.hide_icons:key.keyboard.unknown
 key_key.voice_chat:key.keyboard.f8
-key_key.voice_chat_settings:key.keyboard.slash
+key_key.voice_chat_settings:key.keyboard.minus
 key_key.voice_chat_group:key.keyboard.unknown
 key_key.voice_chat_toggle_recording:key.keyboard.unknown
 key_key.voice_chat_adjust_volumes:key.keyboard.unknown
@@ -170,9 +170,9 @@ key_key.traveloptics.ability4:key.keyboard.unknown
 key_key.traveloptics.lore_item_previous:key.keyboard.left
 key_key.traveloptics.lore_item_next:key.keyboard.right
 key_key.ponder.ponder:key.keyboard.w
-key_ec_ad.mount_primary_attack:key.mouse.left
 key_ec_ad.armor:key.keyboard.i
 key_ec_ad.mount_special_attack:key.mouse.right
+key_ec_ad.mount_primary_attack:key.mouse.left
 key_gui.xaero_minimap_settings:key.keyboard.y
 key_gui.xaero_minimap_server_profiles:key.keyboard.unknown
 key_gui.xaero_zoom_in:key.keyboard.unknown
@@ -226,10 +226,10 @@ key_placebo.toggleWings:key.keyboard.keypad.8
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.c
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.z:ALT
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
+key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
 key_key.relics.ability_list:key.keyboard.left.alt
 key_key.relics.research_relic:key.keyboard.left.shift
