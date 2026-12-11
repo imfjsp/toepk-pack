@@ -11,7 +11,7 @@
   "protection": true,
   "settingOverrides": {
     "displayHeight": 0.0,
-    "displayed": true,
+    "displayed": false,
     "heightBasedFade": true,
     "renderOrder": 0.0,
     "color": 13.0,
@@ -53,7 +53,10 @@
           "settingOverrides": {
             "renderOrder": 6.0,
             "heightLimit": 2050.0,
-            "color": 15.0
+            "color": 15.0,
+            "displayed": true,
+            "names": 1.0,
+            "icons": 2.0
           },
           "subCategories": [
             {

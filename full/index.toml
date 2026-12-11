@@ -1779,7 +1779,7 @@ hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
 
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_client.json"
-hash = "94fc0e69a1754ef80c54e1f3c9193526c620b0ac646f94a4a0f560bcc58826a8"
+hash = "90822c6f68fadc542622367be198d7e3acdc7d3c665715e40f4a35c045df8d01"
 
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_server.json"
@@ -1787,7 +1787,7 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "e650e2e916d5b690c9085473dc082fd737d2bb7b177d63041c0ec7c1290c37eb"
+hash = "7feb840a7e45f79dc1fdb30408f006a643b9a2cac49d51e745a661db86cab1e6"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -3186,8 +3186,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.90.0.jar"
-hash = "e18eedcc12289a96ac8384ef5df64f290485182199744d1db37c2a452538ca7f"
+file = "mods/toepk-0.91.0.jar"
+hash = "ca457d81b2ef0ec2abff2b4132b318f424cdeb2add1435160d11d6db418749ac"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
