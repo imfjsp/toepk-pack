@@ -1,6 +1,15 @@
 {
-  "latest": "0.93.0",
+  "latest": "0.93.1",
   "versions": [
+    {
+      "v": "0.93.1",
+      "date": "11-12-2026",
+      "title": "Armas de clase",
+      "changes": [
+        "El arma de tu clase (Katana del Trueno, Mandoble Brutal, Arco del Vendaval...) se puede usar desde el nivel 1.",
+        "Las demás clases no pueden usarla: el candado y la descripción lo indican."
+      ]
+    },
     {
       "v": "0.93.0",
       "date": "11-12-2026",
