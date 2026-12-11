@@ -1,6 +1,15 @@
 {
-  "latest": "0.93.2",
+  "latest": "0.93.3",
   "versions": [
+    {
+      "v": "0.93.3",
+      "date": "11-12-2026",
+      "title": "Estabilidad",
+      "changes": [
+        "Si un monstruo, jefe o bloque da un error al actualizarse, el servidor lo anota y sigue en vez de cerrarse.",
+        "Arreglados varios fallos que podían cerrar el servidor: al terminar portales y eventos, con el sangrado de las mascotas y con la jaula del mago."
+      ]
+    },
     {
       "v": "0.93.2",
       "date": "11-12-2026",
