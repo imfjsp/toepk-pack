@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "d7a85f8222fc4de07606b601e487d31d4d31be697f91a60322dffbee6ac1a6b9"
+hash = "fa7ac7d8a3d78518ea9a75889117f24694efd5933aeb74cf221c4d8b1ab0b973"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -886,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "e168ea8a9be059fe3b67cc5c524eb58ba064939de7a544bddc487f00a202b9f7"
+hash = "0989f2e5a8706c4b36b57ec9d11521e48cc7c0183cb0f7b74fde0abe3810ab58"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1002,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "b8341d9a670bb41faf784123201773d54e5d30d8c173490059b33bc369fba1bf"
+hash = "69838697385fec531bc0e47748eabc3822585407e1eeae5d5875116822757d2b"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1075,6 +1075,42 @@ hash = "11b978c69b4c7645d115d6ec6a0b7dbb6b7f69e18627fff9b6c8b9c68fe69080"
 [[files]]
 file = "config/jade/sort-order.json"
 hash = "f209e5ca50829d53e1063c9fcb6e28ba7d130c589d9b846870be8f368c4f5a0d"
+
+[[files]]
+file = "config/jei/blacklist.json"
+hash = "3ca754fefc49ea02e5203353bc3390e520e6717dd8b148aa07042f0b48a78621"
+
+[[files]]
+file = "config/jei/client/default/jei-client.ini"
+hash = "cdadcf027b25930a10d7aa888883e78d0e3b1b46fb75b7982022130d9bb75d54"
+
+[[files]]
+file = "config/jei/client/default/jei-colors.ini"
+hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
+
+[[files]]
+file = "config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+
+[[files]]
+file = "config/jei/client/default/jei-mod-id-format.ini"
+hash = "91a43d72f693d46e22f08986fe23a810e4998b3b4c9cb97f3b9474e019d3d32f"
+
+[[files]]
+file = "config/jei/client/ingredient-list-mod-sort-order.ini"
+hash = "23ebcefb7b373847b188986e9198295a3c96f3f32b06558aefe37d799c73b9ec"
+
+[[files]]
+file = "config/jei/client/ingredient-list-type-sort-order.ini"
+hash = "359bee5c7a36ba751976b3f8e47d2a3fdf9b3a8fd40d0efdb6fe94e1a007b995"
+
+[[files]]
+file = "config/jei/client/jei-client.ini"
+hash = "f677c943f3a8703d4c9b79d538ac6409bfbb2c8b0dab1410b740f2ebdf6aa9a6"
+
+[[files]]
+file = "config/jei/client/recipe-category-sort-order.ini"
+hash = "821f0c110ff3a1f8f615be84f1140f1db7bc6de3b6647ed73f74bb661817959d"
 
 [[files]]
 file = "config/jerotes-common.toml"
@@ -1543,11 +1579,11 @@ hash = "1dd3914e0e7b5ed1bad92e2c8a0d0913271dd02ab6f02fd9644873c09efc61a4"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
-hash = "669699489f50d5b3079ccedacc677ae2c3da711994e486947040f1b8e8d47cff"
+hash = "641643c57735110000f7f5fce36b3d470bf6ff9307c3f5e417e022644e9e0557"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.origen.json"
-hash = "ae392ae3bf0311068e8ba82bacde3b1a222ae4fda785bb773118e1bfc951f132"
+hash = "3bcd65a9b37f3cbac79e2d82d077d3f4ef6fad16b64734e05ee05f49a2817963"
 
 [[files]]
 file = "config/toepk_servidores.json"
@@ -3185,8 +3221,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.92.0.jar"
-hash = "43de62937875e60d0f9284a1f43d2ce5afaee0c60573d3368f4ccffddf0cd0e0"
+file = "mods/toepk-0.92.1.jar"
+hash = "6b1945b8cce0754014408145f9c340dace15e818a5e87d7ae32fbad027685f37"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
@@ -3317,7 +3353,7 @@ hash = "b9319db9492a829b1c072fc993a578bd67bfe227ced50237f43e142fb6160975"
 
 [[files]]
 file = "options.txt"
-hash = "850f0c0dc24dff266e92abd02a5c9a05a1c2c26b1392be808fc1510f42cfa876"
+hash = "cc47c7854d8026b714b1322034df26ba04db44740cb17bc1dc222bc71c8ca018"
 preserve = true
 
 [[files]]

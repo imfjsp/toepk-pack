@@ -1,6 +1,15 @@
 {
-  "latest": "0.92.0",
+  "latest": "0.92.1",
   "versions": [
+    {
+      "v": "0.92.1",
+      "date": "11-12-2026",
+      "title": "Memoria",
+      "changes": [
+        "Si tu PC tiene RAM de sobra pero el juego usa poca, el menú te avisa cómo darle más (evita los congelones cada tantos segundos).",
+        "La interfaz dibuja sus círculos con menos trabajo."
+      ]
+    },
     {
       "v": "0.92.0",
       "date": "11-12-2026",
