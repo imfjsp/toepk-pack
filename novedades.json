@@ -1,6 +1,14 @@
 {
-  "latest": "0.93.1",
+  "latest": "0.93.2",
   "versions": [
+    {
+      "v": "0.93.2",
+      "date": "11-12-2026",
+      "title": "Arreglo",
+      "changes": [
+        "Arreglado el cierre del servidor al matar al Señor de la Escarcha con espinas o daño reflejado mientras salían sus ondas de hielo."
+      ]
+    },
     {
       "v": "0.93.1",
       "date": "11-12-2026",
