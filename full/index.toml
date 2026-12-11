@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "cb7dbf6362d47741f5a3f405b3776aaa1d50d987e01087ca38baba3f437d7b8b"
+hash = "d2bbd266272ca63760799330b48cd89dfc7875e9594f1ad48ec0a4a372779a39"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -886,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "58e771a849f9cb26b0346cbb7e29b4be040aa57950d8689ace6fabea21a77006"
+hash = "590df682ed9c93a6cd01aee8b9b87c7379b724c18c4a4f4e099cfd4b30e3bb73"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1002,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "9ba7445f0e4f524dd6c6949f4a3a36b0a37803b194fa39c86c3e84cfd5205a9c"
+hash = "0f78b3f340538eeba861d0d79e8d7a4e16302c8255b6cdd487dea310a9e8543a"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1530,7 +1530,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "ea709ed5f9250bc5318700b9d362723c8e7476971b6c9225bd5ad78431b01e3b"
+hash = "8ef9554a72202bec77389def2b85ef7ac1c0463051ef8bdf777384db8e8539cb"
 preserve = true
 
 [[files]]
@@ -1675,7 +1675,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "57f7b8b66035a7f0513b4135e1d1664cecdf1f31ed4baace399e554997750eb2"
+hash = "4bf3a1fd3a3394f7941e31b371dffa68478b46d015e209fff77cf10c5cdb23e8"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -3186,8 +3186,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.89.2.jar"
-hash = "a414e5209dea9b0306971460eaf31527ad002b149fa796b1d2620ddd83523099"
+file = "mods/toepk-0.89.3.jar"
+hash = "2097feab7488b25382fd9e1bad77d3d99179745e0bf091cda4957d19e38c1fc8"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
@@ -3318,7 +3318,7 @@ hash = "b9319db9492a829b1c072fc993a578bd67bfe227ced50237f43e142fb6160975"
 
 [[files]]
 file = "options.txt"
-hash = "fdb5faa3dbdf0b7b803b3b77de527b577a34036aedb62ebcc43b62051ee219ed"
+hash = "684fa213d680dec5229c02cb865c11269e5f7bafbc7eb4aed2ee72badabfde8d"
 preserve = true
 
 [[files]]
