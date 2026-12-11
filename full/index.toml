@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "fa7ac7d8a3d78518ea9a75889117f24694efd5933aeb74cf221c4d8b1ab0b973"
+hash = "0db8cef7fddf44cff582310139d230b5ae9b9cee092a65d6beb634b39ed83f47"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -886,7 +886,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "0989f2e5a8706c4b36b57ec9d11521e48cc7c0183cb0f7b74fde0abe3810ab58"
+hash = "3d4664bca523a7c18d83b1ac620ad5acff1c9cb64f4d1ba27bc83b217e56996a"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1002,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "69838697385fec531bc0e47748eabc3822585407e1eeae5d5875116822757d2b"
+hash = "f70479f6d96ef49b1a2a930bf99f2e7ff3179cf4ccb52eb52fe4abf4de23550f"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1106,7 +1106,7 @@ hash = "359bee5c7a36ba751976b3f8e47d2a3fdf9b3a8fd40d0efdb6fe94e1a007b995"
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
-hash = "f677c943f3a8703d4c9b79d538ac6409bfbb2c8b0dab1410b740f2ebdf6aa9a6"
+hash = "de8e89bd95b22e9633a438aa7c5c2f3d3a842b2e6f88c4bc29ae024e78bec0cf"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
@@ -1566,7 +1566,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "967c77850c05bd5127dc504972d25b7bc9721eb0ccd0c852993abbc21a0b16ae"
+hash = "20eaf32f7ed47fde28e174adccec0a1188482e579e55cc73f92e4e7aade08806"
 preserve = true
 
 [[files]]
@@ -3221,8 +3221,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.92.1.jar"
-hash = "6b1945b8cce0754014408145f9c340dace15e818a5e87d7ae32fbad027685f37"
+file = "mods/toepk-0.93.0.jar"
+hash = "e86b9fc710dac117424ade2d979ea1b8f08ba74738dd55bf32f381efdd5d878d"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"

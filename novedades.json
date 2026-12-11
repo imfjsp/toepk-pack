@@ -1,6 +1,17 @@
 {
-  "latest": "0.92.1",
+  "latest": "0.93.0",
   "versions": [
+    {
+      "v": "0.93.0",
+      "date": "11-12-2026",
+      "title": "Casino",
+      "changes": [
+        "Llega el casino: mesas de ruleta, blackjack y dados, bacará, rueda de la fortuna y 7 tragamonedas distintas.",
+        "Clic derecho en una máquina o mesa para jugar. Cada juego tiene su botón «?» con las reglas y los pagos.",
+        "Las fichas se compran y se cobran en la Caja con tus monedas (1 ficha = 1 plata).",
+        "Las piezas del casino solo las puede quitar un admin."
+      ]
+    },
     {
       "v": "0.92.1",
       "date": "11-12-2026",

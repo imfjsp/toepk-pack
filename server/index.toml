@@ -2949,8 +2949,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.92.1.jar"
-hash = "6b1945b8cce0754014408145f9c340dace15e818a5e87d7ae32fbad027685f37"
+file = "mods/toepk-0.93.0.jar"
+hash = "e86b9fc710dac117424ade2d979ea1b8f08ba74738dd55bf32f381efdd5d878d"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"
