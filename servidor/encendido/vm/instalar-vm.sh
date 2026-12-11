@@ -2,7 +2,7 @@
 # T'O EPK - instala (o actualiza) el vigia en la VM:   sudo bash instalar-vm.sh [minutos] [id-servidor]
 # Usa el token de Wings que ya esta en la VM: no hace falta ninguna clave.
 set -euo pipefail
-MIN="${1:-15}"; SERVER="${2:-217c29d3}"
+MIN="${1:-10}"; SERVER="${2:-217c29d3}"
 BASE=https://raw.githubusercontent.com/imfjsp/toepk-pack/main/servidor/encendido/vm
 [ -f /etc/pterodactyl/config.yml ] || { echo "No encuentro Wings (/etc/pterodactyl/config.yml)"; exit 1; }
 mkdir -p /opt/toepk /etc/toepk

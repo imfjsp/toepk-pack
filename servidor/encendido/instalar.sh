@@ -17,7 +17,7 @@ REGION=us-central1
 FN=toepk-encender
 SERVER_ID=217c29d3
 MC_HOST=34.176.132.83
-MINUTOS=${MINUTOS:-15}
+MINUTOS=${MINUTOS:-10}
 BASE=https://raw.githubusercontent.com/imfjsp/toepk-pack/main/servidor/encendido
 
 paso() { printf '\n\033[1;35m== %s\033[0m\n' "$*"; }

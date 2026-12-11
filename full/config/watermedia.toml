@@ -189,7 +189,7 @@
 [platforms]
   # Allow resolving streams/videos marked as mature content (e.g. Kick).
   # When false, mature streams throw and never reach the player.
-  allowMatureContent = false
+  allowMatureContent = true
 
   # Cleanup interval in minutes for the in-memory platform search results cache
   # Identical searches are served from memory until the whole cache is flushed on this interval (general sweep)

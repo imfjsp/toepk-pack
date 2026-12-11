@@ -1647,7 +1647,7 @@ hash = "c1718d4aca5fea72621172ba38365f1b47ab15e0af9f8f7d9830fcbb759fc7d4"
 
 [[files]]
 file = "config/watermedia.toml"
-hash = "6750cfbf1fb1e579baf786362c453834d82293a9080ae98668823949be12d041"
+hash = "a0168e81462336a048d5d448b73271b2748f1fa2d5e379dee8d57ba44a801e6c"
 
 [[files]]
 file = "config/watut-client.toml"
@@ -3085,8 +3085,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.91.0.jar"
-hash = "ca457d81b2ef0ec2abff2b4132b318f424cdeb2add1435160d11d6db418749ac"
+file = "mods/toepk-0.92.0.jar"
+hash = "43de62937875e60d0f9284a1f43d2ce5afaee0c60573d3368f4ccffddf0cd0e0"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"

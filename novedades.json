@@ -1,35 +1,97 @@
 {
-  "latest": "0.91.0",
+  "latest": "0.92.0",
   "versions": [
-    {"v": "0.91.0", "date": "11-12-2026", "title": "Marca de muerte, cuerpos perdidos y más", "changes": [
-      "Una calavera en la brújula te lleva al lugar donde moriste; se va cuando llegas.",
-      "Si tu cuerpo se pierde (vacío, lava o un error), el chat te deja recuperarlo con monedas o avisar a un admin.",
-      "Los demás jugadores se ven en el minimapa.",
-      "La bóveda se abre con clic derecho teniéndola en la mano.",
-      "El pergamino de volver a la cama ya no te tira al vacío.",
-      "Los días de evento, el mundo avisa que algo extraño podría ocurrir.",
-      "Anuncios de los admins más vistosos, y estas notas en el menú."]},
-    {"v": "0.90.0", "date": "11-12-2026", "title": "Medallas", "changes": [
-      "30 medallas por jefes, horas jugadas, oro, pesca, exploración y más.",
-      "Hasta 3 se ven junto a tu nombre en el chat; pasa el cursor para ver de qué son.",
-      "Usa /medallas para verlas y elegir cuáles mostrar."]},
-    {"v": "0.89.5", "date": "11-12-2026", "title": "Entradas y salidas", "changes": [
-      "Mensajes nuevos cuando alguien entra o sale del servidor, con los jugadores en línea.",
-      "La primera vez que alguien entra, todos le dan la bienvenida."]},
-    {"v": "0.89.3", "date": "10-12-2026", "title": "Jefes más justos", "changes": [
-      "Todos los que pelean contra un jefe reciben su bolsa de clase.",
-      "La experiencia del jefe se reparte según el daño que hizo cada uno.",
-      "El daño de tus mascotas, mechas y flechas cuenta como tuyo."]},
-    {"v": "0.89.2", "date": "10-12-2026", "title": "Música épica", "changes": [
-      "En los menús suena el tema de Aquamirae."]},
-    {"v": "0.89.0", "date": "10-12-2026", "title": "Gráfica dedicada", "changes": [
-      "En Windows, si el juego usa la gráfica integrada y tienes una dedicada, se configura solo y te pide reiniciar."]},
-    {"v": "0.88.9", "date": "10-12-2026", "title": "Menú multijugador", "changes": [
-      "El menú del servidor es más fluido y más claro.",
-      "Puedes encender el servidor desde el juego si está apagado."]},
-    {"v": "0.88.8", "date": "10-12-2026", "title": "Botín por clase", "changes": [
-      "Las bolsas de clase traen materiales útiles de tu clase, sin armas ni armaduras.",
-      "Los mobs con rango sueltan bolsas de tu clase.",
-      "Subir de nivel es un poco más lento."]}
+    {
+      "v": "0.92.0",
+      "date": "11-12-2026",
+      "title": "Definitivas a la vista",
+      "changes": [
+        "Al usar tu definitiva en primera persona, la cámara se aleja para que veas su animación y luego vuelve.",
+        "Se corrigieron dos animaciones del Mago que no se veían.",
+        "Las chispas amarillas de la absorción ya no te tapan la pantalla.",
+        "El menú multijugador muestra cuánto falta para que el servidor se apague si no hay nadie.",
+        "El servidor se apaga a los 10 minutos sin jugadores.",
+        "La barra de la araña mecánica solo aparece cuando estás cerca de ella.",
+        "El aviso de dormir y los anuncios ya no tapan la brújula."
+      ]
+    },
+    {
+      "v": "0.91.0",
+      "date": "11-12-2026",
+      "title": "Marca de muerte, cuerpos perdidos y más",
+      "changes": [
+        "Una calavera en la brújula te lleva al lugar donde moriste; se va cuando llegas.",
+        "Si tu cuerpo se pierde (vacío, lava o un error), el chat te deja recuperarlo con monedas o avisar a un admin.",
+        "Los demás jugadores se ven en el minimapa.",
+        "La bóveda se abre con clic derecho teniéndola en la mano.",
+        "El pergamino de volver a la cama ya no te tira al vacío.",
+        "Los días de evento, el mundo avisa que algo extraño podría ocurrir.",
+        "Anuncios de los admins más vistosos, y estas notas en el menú."
+      ]
+    },
+    {
+      "v": "0.90.0",
+      "date": "11-12-2026",
+      "title": "Medallas",
+      "changes": [
+        "30 medallas por jefes, horas jugadas, oro, pesca, exploración y más.",
+        "Hasta 3 se ven junto a tu nombre en el chat; pasa el cursor para ver de qué son.",
+        "Usa /medallas para verlas y elegir cuáles mostrar."
+      ]
+    },
+    {
+      "v": "0.89.5",
+      "date": "11-12-2026",
+      "title": "Entradas y salidas",
+      "changes": [
+        "Mensajes nuevos cuando alguien entra o sale del servidor, con los jugadores en línea.",
+        "La primera vez que alguien entra, todos le dan la bienvenida."
+      ]
+    },
+    {
+      "v": "0.89.3",
+      "date": "10-12-2026",
+      "title": "Jefes más justos",
+      "changes": [
+        "Todos los que pelean contra un jefe reciben su bolsa de clase.",
+        "La experiencia del jefe se reparte según el daño que hizo cada uno.",
+        "El daño de tus mascotas, mechas y flechas cuenta como tuyo."
+      ]
+    },
+    {
+      "v": "0.89.2",
+      "date": "10-12-2026",
+      "title": "Música épica",
+      "changes": [
+        "En los menús suena el tema de Aquamirae."
+      ]
+    },
+    {
+      "v": "0.89.0",
+      "date": "10-12-2026",
+      "title": "Gráfica dedicada",
+      "changes": [
+        "En Windows, si el juego usa la gráfica integrada y tienes una dedicada, se configura solo y te pide reiniciar."
+      ]
+    },
+    {
+      "v": "0.88.9",
+      "date": "10-12-2026",
+      "title": "Menú multijugador",
+      "changes": [
+        "El menú del servidor es más fluido y más claro.",
+        "Puedes encender el servidor desde el juego si está apagado."
+      ]
+    },
+    {
+      "v": "0.88.8",
+      "date": "10-12-2026",
+      "title": "Botín por clase",
+      "changes": [
+        "Las bolsas de clase traen materiales útiles de tu clase, sin armas ni armaduras.",
+        "Los mobs con rango sueltan bolsas de tu clase.",
+        "Subir de nivel es un poco más lento."
+      ]
+    }
   ]
 }

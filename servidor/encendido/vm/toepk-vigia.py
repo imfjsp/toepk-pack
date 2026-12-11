@@ -4,7 +4,7 @@ lo detiene (guarda el mundo) y apaga la VM para no gastar credito.
 
 Habla con Wings (el demonio de Pterodactyl) en la propia VM, con el token que ya esta en /etc/pterodactyl/config.yml:
 no necesita ninguna clave aparte.
-Ajustes en /etc/toepk/vigia.conf:  MINUTOS=15   SERVER=217c29d3 (prefijo del id del servidor en el panel)
+Ajustes en /etc/toepk/vigia.conf:  MINUTOS=10   SERVER=217c29d3 (prefijo del id del servidor en el panel)
 Para trabajar en la VM sin que se apague:  sudo touch /etc/toepk/no-apagar   (y borrarlo al terminar)
 Registro:  journalctl -u toepk-vigia -f
 A mano:    sudo python3 /opt/toepk/toepk-vigia.py estado | encender | reiniciar | detener
@@ -40,7 +40,7 @@ def conf():
 
 
 C = conf()
-MINUTOS = int(C.get("MINUTOS", "15"))
+MINUTOS = int(C.get("MINUTOS", "10"))
 SERVER = C.get("SERVER", "217c29d3")
 MC_PORT = int(C.get("MC_PORT", "25565"))
 _ctx = ssl.create_default_context()
