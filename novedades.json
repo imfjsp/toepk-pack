@@ -1,6 +1,20 @@
 {
-  "latest": "0.93.3",
+  "latest": "0.93.4",
   "versions": [
+    {
+      "v": "0.93.4",
+      "date": "11-12-2026",
+      "title": "Casino pulido",
+      "changes": [
+        "Sonidos del casino rehechos: fichas, cartas, dados y botones con un clic más nítido.",
+        "Tragamonedas: suenan los rodillos al girar, cada rodillo al frenar, la tensión del último y un sonido distinto al ganar o perder.",
+        "Ya te puedes sentar en las sillas, butacas y sofás del casino (clic derecho; agáchate para levantarte).",
+        "Si cierras un juego con una apuesta en curso, el chat te dice el resultado: la ronda ya se jugó y el premio se paga igual.",
+        "La Triple 7 ya no tiene huecos en blanco en los rodillos.",
+        "Arreglados el título repetido de la caja y los iconos gigantes del inventario creativo.",
+        "Quitadas la ruleta pequeña y la mesita con mantel (queda la mesa de ruleta grande)."
+      ]
+    },
     {
       "v": "0.93.3",
       "date": "11-12-2026",
