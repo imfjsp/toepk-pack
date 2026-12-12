@@ -1,6 +1,19 @@
 {
-  "latest": "0.93.4",
+  "latest": "0.94.0",
   "versions": [
+    {
+      "v": "0.94.0",
+      "date": "12-12-2026",
+      "title": "Casino MineVegas",
+      "changes": [
+        "El casino ahora es MineVegas Casino: ruleta, tragamonedas, blackjack, póker, bacará, rueda de la fortuna, Plinko y carrera de patos.",
+        "Las fichas ahora son items (de 1, 5, 25, 100, 500 y 1000) y se apuestan en todas sus máquinas. Si tenías fichas, al entrar te llegan al inventario.",
+        "El cajero del casino (un NPC) cambia monedas por fichas y fichas por monedas: 1 ficha = 1 moneda de plata.",
+        "Las pantallas de MineVegas vienen en rojo y dorado, como el casino de T'O EPK (se puede apagar en Ajustes > Apuestas).",
+        "Se quitó el casino anterior con sus máquinas y decoraciones; las que estaban puestas desaparecen solas.",
+        "Nueva mod Easy NPC, para los NPCs del servidor."
+      ]
+    },
     {
       "v": "0.93.4",
       "date": "11-12-2026",

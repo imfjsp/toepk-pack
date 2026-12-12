@@ -21,6 +21,13 @@ Algunas mods van como archivo en este repositorio porque su fuente oficial no pe
 
 - **Zoltraak: Cinematic Edition** (`zoltraak_cinematic-forge-1.20.1-1.0.5.jar`), de Aling7788565, con licencia **AGPL-3.0**. Proyecto y código: https://www.curseforge.com/minecraft/mc-mods/frieren-flight-irons-spells. Se distribuye sin modificar.
 
+## Casino: MineVegas Casino
+
+El casino del modpack es **MineVegas Casino** (byMehd), sin modificar: https://www.curseforge.com/minecraft/mc-mods/minevegas-casino.
+La mod propia de T'O EPK le añade fichas de casino que se apuestan en sus máquinas y, en el cliente, viste sus pantallas
+en rojo y dorado: texturas de interfaz de MineVegas recoloreadas (paquete integrado `toepk_casino`, con la licencia
+original) y sus colores de interfaz cambiados al dibujar.
+
 ## Encendido y apagado automático del servidor
 
 `servidor/encendido/`: una página (Cloud Run) para que los jugadores enciendan la VM sin entrar a Google Cloud, y un

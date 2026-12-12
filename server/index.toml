@@ -2123,6 +2123,21 @@ hash = "5a7cc7c9c48051497c1d71541cbbe159b1d9fd80ee65c3a627c3e9067082001a"
 metafile = true
 
 [[files]]
+file = "mods/easy-npc-config-ui.pw.toml"
+hash = "d7c7807c6ffc419dcfaaf7a9c9152d89712be6338b8e0be1285ffedf91a07771"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc-core.pw.toml"
+hash = "c0d83ef5aaa7185b11d702598bf9ee513719f003e5dd6363d2074872e1b0aaa1"
+metafile = true
+
+[[files]]
+file = "mods/easy-npc.pw.toml"
+hash = "837ca42500a428aeda84ee2fd56085b3af223283ba12877681f11495df12ce72"
+metafile = true
+
+[[files]]
 file = "mods/easy-shulker-boxes.pw.toml"
 hash = "4babd19eb27f770c3c269368551b53b766b959f4f6290bb533ae987fc7ce6294"
 metafile = true
@@ -2584,6 +2599,11 @@ hash = "57c0066e8b96e8bcd3f537be78b7620ecc5b86a366941adfc14687f95d8703c9"
 metafile = true
 
 [[files]]
+file = "mods/minevegas-casino.pw.toml"
+hash = "7231bcb17dd64bd1e626c089975a55236579292e306a18d4ffea6c41aa51a0d7"
+metafile = true
+
+[[files]]
 file = "mods/minopp.pw.toml"
 hash = "171d65c49f5c8dd345132a60ed177d5e20b19b07ad3e321d7aaa324390c6ac32"
 metafile = true
@@ -2949,8 +2969,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.93.4.jar"
-hash = "a2db52640be9c4525fd05a85f91b61595737c719c202652091c70cbd57b10830"
+file = "mods/toepk-0.94.0.jar"
+hash = "d9e791229ff3033a7adc8329aeaa4fc8b6b58f0b7dc494598b4a5f530d5aad64"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"
