@@ -1,6 +1,35 @@
 {
-  "latest": "0.95.0",
+  "latest": "0.96.0",
   "versions": [
+    {
+      "v": "0.96.0",
+      "date": "12-12-2026",
+      "title": "Caja del casino y spawn con vida",
+      "changes": [
+        "El cajero del casino tiene su propia caja: arma tu pedido de fichas con un clic (o los botones rápidos) y paga con la bolsa o la bóveda.",
+        "En la caja también cobras tus fichas a la bolsa o directo a la bóveda, cambias una ficha grande por chicas o las agrupas en las más grandes.",
+        "El spawn se llena de efectos: luciérnagas, auroras, anillos de runas, haces de luz, pétalos, nieve, fuegos artificiales y más.",
+        "Para los admins: /npc para poner comerciantes con una galería y editar sus tradeos en el juego, editor visual de hologramas (/holo) y de efectos (/efecto)."
+      ]
+    },
+    {
+      "v": "0.95.2",
+      "date": "12-12-2026",
+      "title": "Más tienda en el spawn",
+      "changes": [
+        "El Rey vende tótems y objetos de vidas; la Encantadora, pergaminos y experiencia; el Alquimista, hechizos.",
+        "El Herrero y el Armero venden materiales y telas de Project Babylon; el Buhonero, utilidades y hasta élitros."
+      ]
+    },
+    {
+      "v": "0.95.1",
+      "date": "12-12-2026",
+      "title": "Comerciantes del spawn",
+      "changes": [
+        "15 comerciantes nuevos para el spawn, cada uno con su modelo y su tienda: herrero, armero, arquera, minero, leñador, granjera, encantadora, alquimista, tabernero, cocinero, cazador, polvorista, buhonero, bufón y rey.",
+        "Suben de nivel con cada intercambio y reponen cada mañana; algunas cosas cambian al reponer."
+      ]
+    },
     {
       "v": "0.95.0",
       "date": "12-12-2026",
