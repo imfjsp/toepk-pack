@@ -1,6 +1,18 @@
 {
-  "latest": "0.94.1",
+  "latest": "0.95.0",
   "versions": [
+    {
+      "v": "0.95.0",
+      "date": "12-12-2026",
+      "title": "El spawn de todos",
+      "changes": [
+        "Se viene el spawn del servidor: una obra cercada que los jugadores terminan aportando materiales (clic derecho desde el borde).",
+        "Cerca del borde aparece el recuadro de materiales faltantes; cada aporte suma y se ve volar a la obra.",
+        "Cuando se completa, la obra se desarma y el spawn se levanta por partes, con cinemática; quienes aportaron reciben recompensas.",
+        "/spawn te lleva a la obra (y al spawn cuando esté terminado). Aparece en la brújula al terminarse.",
+        "Hologramas animados para el servidor, y al entrar a un parche nuevo te llegan sus novedades por el chat."
+      ]
+    },
     {
       "v": "0.94.1",
       "date": "12-12-2026",

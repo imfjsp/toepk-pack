@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "4cbf415921c896475ac98766b4ceb8123b9b3a242c70b66dada9d3d2238ea77c"
+hash = "57a1246440956f7ebbabb3f3a5964e1a3aa8fe51036efb128a51c8ce06ff342d"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -458,7 +458,7 @@ hash = "7510a5ffb71dcede8c0b5260f8c070e8a4a14ea294105efc069c53de46ac0fa2"
 
 [[files]]
 file = "config/attributefix.json"
-hash = "d100741fc7015aaad5282310ce5e72c014bc5a44f1daa2ae75ce0114c92855f2"
+hash = "0d37bbf277bb7689fe494ecf62616278da4ccdaa988484062ddc76f485994e87"
 
 [[files]]
 file = "config/azurelib.json"
@@ -733,6 +733,154 @@ file = "config/easegui.json"
 hash = "dd1d57e7a0426e307441bd6c00066c23aeb66649691ba8681b38b969d5888213"
 
 [[files]]
+file = "config/easy_npc/custom_skin.cfg"
+hash = "5204986959329028d9113a1b5f286613177d22a102aace79fb10c6ccd62f2e5e"
+
+[[files]]
+file = "config/easy_npc/dialog_client.cfg"
+hash = "216c6c5717fa69950a3f6f40b5f438236183746db0f6b58703039c85e1eba388"
+
+[[files]]
+file = "config/easy_npc/dialog_options.cfg"
+hash = "aa12990f48b61e7d464b4bd38157283ad3fdc9084916210bcec74d85b0fd1d88"
+
+[[files]]
+file = "config/easy_npc/highlight_client.cfg"
+hash = "541682c720470894e6bcb264585fe524ce3cb3f71bf8fe0c81bcd2496b279c09"
+
+[[files]]
+file = "config/easy_npc/name_tag_client.cfg"
+hash = "5c9930e6e00a2518453c4b40f7181ec26d8b5e67adce403a6eb5a1e2482b6fe1"
+
+[[files]]
+file = "config/easy_npc/npc_base.cfg"
+hash = "9c6866c09439110c4c23bc44bef1f79896f69551589372e89524f9d80ccfe4ef"
+
+[[files]]
+file = "config/easy_npc/remote_texture.cfg"
+hash = "607525d42e2b7b2f954f32294452696ca5b342aa90f3ee2dac0b0d691c77d3c5"
+
+[[files]]
+file = "config/easy_npc/render_entity_type_support.cfg"
+hash = "2b0b216de4b667a6655c7dd3c09c1367084de302bbb8014d4b0b774de7522c85"
+
+[[files]]
+file = "config/easy_npc/security.cfg"
+hash = "bb84065caff8375aa0b0588606459f6774aa623176d46f58dd2f176ea2585a70"
+
+[[files]]
+file = "config/easy_npc/skin/allay/allay_template.png"
+hash = "5851df322e03f8c7d4ccd5875a7b8f38b692d6484cd9a8a34ca3ba2e51bcde1a"
+
+[[files]]
+file = "config/easy_npc/skin/cat/cat_template.png"
+hash = "c9c22851b6ce2a97d731b4e476423abcfc4911acd9e29ae157b8be5b42088364"
+
+[[files]]
+file = "config/easy_npc/skin/chicken/chicken_template.png"
+hash = "c9a5d1a53f844f32e2d530103540b4a91cfe8d53861c7b70bcae950742c50422"
+
+[[files]]
+file = "config/easy_npc/skin/creeper/creeper_template.png"
+hash = "effaa2db2b00b87505ed4e59549598106a7c63684b69e0c820c308b41eeb2385"
+
+[[files]]
+file = "config/easy_npc/skin/ender_man/ender_man_template.png"
+hash = "73579f345c51e7096168cacddf4b3e0a93b6c9880bded532a9d292c5917642a3"
+
+[[files]]
+file = "config/easy_npc/skin/fairy/fairy_template.png"
+hash = "db071fe581827f3a195df8344909bafb243cbf54c8931dc60a7785285946d1bb"
+
+[[files]]
+file = "config/easy_npc/skin/fox/fox_template.png"
+hash = "8cce109a5322cff97d82ea51c2c50d54d4486e57d48d72f20354d0e2e7aaf9a6"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid/humanoid_template.png"
+hash = "b96aee293379a6a60a0e862dc338eb6a14ea31929b4f78d9923eb6b60940106c"
+
+[[files]]
+file = "config/easy_npc/skin/humanoid_slim/humanoid_slim_template.png"
+hash = "1c194da6ebe3a991146b0ef04a6000451789887a62bf7ee2d8a49b50b4bec6dd"
+
+[[files]]
+file = "config/easy_npc/skin/husk/husk_template.png"
+hash = "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624"
+
+[[files]]
+file = "config/easy_npc/skin/illager/illager_template.png"
+hash = "d3a9f1a01c6b711bb3ca70f598f14f3cfde8017542a8a48f93f8489b514dc03c"
+
+[[files]]
+file = "config/easy_npc/skin/iron_golem/iron_golem_template.png"
+hash = "2fadcece746b8a921130968a567296e63d4dbdfd1282e21d71fbd278994a4fe6"
+
+[[files]]
+file = "config/easy_npc/skin/orc/orc_template.png"
+hash = "1469eab5ffabb32f3b8ed9965de819db03ee6b0bd950885ad88fc5c517eaf817"
+
+[[files]]
+file = "config/easy_npc/skin/pig/pig_template.png"
+hash = "e1d27259fbaab2ae6924d5fc73ed462215395f08f79ef1518005ee0f73f2a81a"
+
+[[files]]
+file = "config/easy_npc/skin/piglin/piglin_template.png"
+hash = "9d2dfd8515332c4ac529e51599ee89b8a4c359617a225d15a5147020034870a5"
+
+[[files]]
+file = "config/easy_npc/skin/skeleton/skeleton_template.png"
+hash = "aa91f44a9c36bea6c14537e4f73ab69a4b50d4406370577a7a0d63af4783a8c6"
+
+[[files]]
+file = "config/easy_npc/skin/spider/spider_template.png"
+hash = "f9f894b50e1ebf1a2ea9cede0e6b8eadb816ef951b4d4ad6a7e55ce85be3bf1e"
+
+[[files]]
+file = "config/easy_npc/skin/stray/stray_template.png"
+hash = "81f7fb65d89044326626462c36bfdc28b45d7fb307543d5b28abfa7a3a031624"
+
+[[files]]
+file = "config/easy_npc/skin/vex/vex_template.png"
+hash = "56c665b06aa06dcc111c6a7c09e02729c026350a30c98635df5f54e3d12d4bcf"
+
+[[files]]
+file = "config/easy_npc/skin/villager/villager_template.png"
+hash = "ee42acf22b0f8df770510a77e1c0988af96bb4f24e3b82a32b3364be021c760c"
+
+[[files]]
+file = "config/easy_npc/skin/villager/villager_without_hat_template.png"
+hash = "d24d599378f1fb54f343926c2d39c078c81021cab7da6337f7a688621327cac5"
+
+[[files]]
+file = "config/easy_npc/skin/witch/witch_template.png"
+hash = "ef51d0f6a893c201752ce5b12ee352651928d42497b102ba429d1b8cd25f2722"
+
+[[files]]
+file = "config/easy_npc/skin/wolf/wolf_template.png"
+hash = "47833f4690766423c63905c6950224b77867e1c30833fd9a7cdcc0d6455d743a"
+
+[[files]]
+file = "config/easy_npc/skin/zombie/zombie_template.png"
+hash = "e9a38d8b1980d1390575658004f1a8274d57e5f14afaff9a2c7dc06315d01f54"
+
+[[files]]
+file = "config/easy_npc/skin/zombie_villager/zombie_villager_template.png"
+hash = "fdeea612041dc4c5137675bfb656ff570cad4b33fffa995746f1e56290614516"
+
+[[files]]
+file = "config/easy_npc/spawner_type.cfg"
+hash = "8f454413714b740029e832e832a10ffa0f158fafa42598b1e9665e1e900df585"
+
+[[files]]
+file = "config/easy_npc/speech_bubble_client.cfg"
+hash = "9d5c85dc6147fba6837f74b0bb29d232a6db7448fb47483f29b8b8504b44b551"
+
+[[files]]
+file = "config/easy_npc/storage.cfg"
+hash = "52ad92f012a5218197c48cbff44d268d0cb1e6fe06c0e39788a5990390b71745"
+
+[[files]]
 file = "config/easymagic-client.toml"
 hash = "187085002566bc0ad0bd0262459f92716261ae66c3b96147096a5a4ef7a25abf"
 
@@ -886,7 +1034,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "4651620b1db834a5d704d6810011d2d2efcfedde0c09e947b20765967d17ce0c"
+hash = "ccc7d812480e05f9438bd7c5ba773f8d039447cf80ef18398b24f4e1d4082c5e"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1002,7 +1150,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "2693b5075b2c8d34db455d345b07dff4418f72e7ed42665f25f2c8bc68acd05e"
+hash = "305c30d89e0f6c5bdfd43a9c002bda9d284b1db2fb423bdf6874a99fd3ef95d6"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1098,7 +1246,7 @@ hash = "91a43d72f693d46e22f08986fe23a810e4998b3b4c9cb97f3b9474e019d3d32f"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "23ebcefb7b373847b188986e9198295a3c96f3f32b06558aefe37d799c73b9ec"
+hash = "24c210c2c911066e087bc1c6147aa8d6d7d6eeccad9580f1764ea304709fffcd"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1570,7 +1718,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "6360e7bbbdc00f5710a04cb73b9093400dfe97bf0fb8e0eb09cdbdcee8a76f8a"
+hash = "fc335eae02cb7da53752a1ee2dee148045f2e6110b9478ab0d2d13d2fb65a0f4"
 preserve = true
 
 [[files]]
@@ -1583,11 +1731,11 @@ hash = "1f25a10eb2ffb41d7ac3aefb50adc4ee2efbd3bbc31e9ca85ab39f451d15d550"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
-hash = "641643c57735110000f7f5fce36b3d470bf6ff9307c3f5e417e022644e9e0557"
+hash = "593a1a4a3b20b2a1b33be2ffb1a6d80d963bf3680f2740fa82ccd6130fcb9474"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.origen.json"
-hash = "3bcd65a9b37f3cbac79e2d82d077d3f4ef6fad16b64734e05ee05f49a2817963"
+hash = "fbd002c995e2286dce656f7ac53ff67eea73a78627ba7537d7f0416f997b144f"
 
 [[files]]
 file = "config/toepk_servidores.json"
@@ -3245,8 +3393,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-0.94.1.jar"
-hash = "a86ad23c05d8b25da803a5a301b11f6b558ea6a1f84cbde6257f172403aef3f3"
+file = "mods/toepk-0.95.0.jar"
+hash = "97616d0f427bf76a242a593a63d0368d99be5e951594ad24462b4d7144172e3d"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
