@@ -1,6 +1,14 @@
 {
-  "latest": "0.94.0",
+  "latest": "0.94.1",
   "versions": [
+    {
+      "v": "0.94.1",
+      "date": "12-12-2026",
+      "title": "Cajero del casino",
+      "changes": [
+        "El cajero del casino ahora tiene su propio aspecto: crupier de traje."
+      ]
+    },
     {
       "v": "0.94.0",
       "date": "12-12-2026",
