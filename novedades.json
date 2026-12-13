@@ -1,6 +1,14 @@
 {
-  "latest": "0.99.7",
+  "latest": "0.99.8",
   "versions": [
+    {
+      "v": "0.99.8",
+      "date": "13-12-2026",
+      "title": "Armas de Cataclysm: combos en el servidor",
+      "changes": [
+        "Arreglado: en el servidor las armas de Cataclysm (y otras con combos de teclas) daban uno o dos golpes y después dejaban de atacar. Tu juego perdía la cuenta de en qué parte del combo ibas, porque el servidor y tu juego numeraban distinto los pasos de cada combo."
+      ]
+    },
     {
       "v": "0.99.7",
       "date": "13-12-2026",
