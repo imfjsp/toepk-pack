@@ -1,6 +1,14 @@
 {
-  "latest": "0.99.6",
+  "latest": "0.99.7",
   "versions": [
+    {
+      "v": "0.99.7",
+      "date": "13-12-2026",
+      "title": "Diagnóstico de las armas de Cataclysm",
+      "changes": [
+        "Tu juego anota en su registro qué combos manda al servidor, para encontrar por qué las armas de Cataclysm no golpean."
+      ]
+    },
     {
       "v": "0.99.6",
       "date": "13-12-2026",
