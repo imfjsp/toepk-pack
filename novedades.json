@@ -1,6 +1,20 @@
 {
-  "latest": "0.99.1",
+  "latest": "0.99.2",
   "versions": [
+    {
+      "v": "0.99.2",
+      "date": "13-12-2026",
+      "title": "Descripciones nuevas, vanish que dura y cofre de admins",
+      "changes": [
+        "Descripciones de objetos rehechas al estilo Simply Tooltips: tarjeta con marco del color del tier, el objeto en un rombo, etiquetas de tier y tipo, y separadores.",
+        "Todos los iconos son del pack de íconos del servidor y del mismo tamaño; durabilidad, maestría y comida van en barras, y las runas en 8 puntitos.",
+        "Teclas dibujadas para la tarjeta: Ctrl con la lupa abre la descripción completa, Alt muestra lo avanzado, y las tarjetas largas se bajan con la rueda del ratón.",
+        "Arreglado: los atributos de armaduras y accesorios salían sin número.",
+        "El vanish se mantiene al salir y entrar, y desde la consola se puede poner vanish a alguien antes de que entre (/vanish <nombre>).",
+        "Nuevo /cofreadmin: un cofre compartido de admins con 6 páginas que se guarda con el mundo.",
+        "Los jefes de los eventos del mundo tienen un poco más de vida (+25 %) y daño (+15 %)."
+      ]
+    },
     {
       "v": "0.99.1",
       "date": "13-12-2026",
