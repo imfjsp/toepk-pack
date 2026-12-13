@@ -1,6 +1,15 @@
 {
-  "latest": "0.99.4",
+  "latest": "0.99.5",
   "versions": [
+    {
+      "v": "0.99.5",
+      "date": "13-12-2026",
+      "title": "Armas de Cataclysm en el servidor",
+      "changes": [
+        "Arreglado: las armas de Cataclysm (y otros combos de teclas) no golpeaban en el servidor. El servidor y tu juego numeraban distinto las teclas del combo, así que el servidor no entendía qué tecla apretabas.",
+        "Las peticiones de combo vacías ya no llenan el registro del servidor de errores."
+      ]
+    },
     {
       "v": "0.99.4",
       "date": "13-12-2026",
