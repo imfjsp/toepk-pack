@@ -1,6 +1,19 @@
 {
- "latest": "0.97.0",
+ "latest": "0.97.1",
  "versions": [
+  {
+   "v": "0.97.1",
+   "date": "12-12-2026",
+   "title": "Spawn protegido y cinemática de cerca",
+   "changes": [
+    "El spawn y su obra están protegidos: no se rompen ni se queman, no nacen ni entran monstruos y a sus NPC no se les puede hacer daño.",
+    "La obra queda centrada sobre el terreno aplanado.",
+    "Al terminar, el terreno aplanado de alrededor desaparece y la tierra se adapta a la forma del spawn, sin borde ni escalón.",
+    "El suelo del spawn sale tal cual se guardó: sin tierra encima y sin NPC enterrados.",
+    "La cinemática de construcción es más corta y se ve de cerca, con música y sonidos de obra; la cámara sube sola por encima de árboles y cerros.",
+    "Para los admins: /hub pulir arregla un spawn ya construido."
+   ]
+  },
   {
    "v": "0.97.0",
    "date": "12-12-2026",
