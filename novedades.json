@@ -1,6 +1,22 @@
 {
- "latest": "0.97.1",
+ "latest": "0.98.0",
  "versions": [
+  {
+   "v": "0.98.0",
+   "date": "13-12-2026",
+   "title": "Subir cuesta de nuevo",
+   "changes": [
+    "El renacer multiplica la experiencia hasta x8 y no más. Quienes estaban por encima de x8 vuelven a x2.",
+    "Renacer pide además una cripta completada desde el último renacer, 30 de oro por cada renacimiento y 48 horas de espera entre uno y otro.",
+    "Los monstruos se miden con tu poder real: cada renacimiento cuenta como 15 niveles más.",
+    "Del nivel 30 al 50 cada nivel cuesta más, hasta el doble.",
+    "Los jefes y los monstruos de las criptas dan bastante menos experiencia, y ninguna muerte, cofre o recompensa da más de medio nivel de una vez.",
+    "Los pergaminos, tomos y la recompensa de las criptas ya no se multiplican por el renacer.",
+    "Matar el mismo monstruo una y otra vez en el mismo lugar da cada vez menos experiencia.",
+    "Cofres de las criptas más moderados (menos tiradas, menos pergaminos de experiencia y menos diamantes) y el botín del jefe se reparte entre el grupo en vez de copiarse para cada uno.",
+    "Para los admins: el panel permite bajar la experiencia hasta 25 % (el servidor queda en 50 %) y muestra de dónde sale la experiencia de cada jugador."
+   ]
+  },
   {
    "v": "0.97.1",
    "date": "12-12-2026",
