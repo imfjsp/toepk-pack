@@ -1,6 +1,18 @@
 {
-  "latest": "0.99.3",
+  "latest": "0.99.4",
   "versions": [
+    {
+      "v": "0.99.4",
+      "date": "13-12-2026",
+      "title": "Desarmar mechas con la llave inglesa",
+      "changes": [
+        "La llave inglesa de Create desarma tu mecha: cada clic derecho saca una pieza y, al final, recoges el chasis.",
+        "Shift + clic derecho con la llave inglesa lo desarma entero de una vez.",
+        "El chasis guarda el mecha para transportarlo: mejoras, vapor, munición, integridad y su llave de arranque.",
+        "Al volver a montarle las piezas queda tal como estaba, y tu llave de siempre sigue sirviendo.",
+        "Desarmarlo con la llave de arranque (Shift + clic derecho) también guarda todo en el chasis."
+      ]
+    },
     {
       "v": "0.99.3",
       "date": "13-12-2026",
