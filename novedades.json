@@ -1,6 +1,18 @@
 {
-  "latest": "0.99.8",
+  "latest": "0.99.9",
   "versions": [
+    {
+      "v": "0.99.9",
+      "date": "13-12-2026",
+      "title": "Grieta del Vacío más justa",
+      "changes": [
+        "Salen menos criaturas de la Grieta del Vacío: como máximo 6 a la vez si estás solo (8 con dos jugadores, hasta 12) y nunca más de 6 por oleada.",
+        "Las oleadas llegan más espaciadas (cada 20 a 35 segundos) y romper un ancla ya no suelta una oleada extra encima de las que hay.",
+        "Sus criaturas pegan cerca de un tercio menos y tienen algo menos de vida; las potenciadas son menos frecuentes y un poco más débiles.",
+        "Mientras pelea el Señor de la Grieta solo lo acompañan hasta 3 criaturas.",
+        "Ya no siguen saliendo criaturas cuando algunas se alejan de la grieta."
+      ]
+    },
     {
       "v": "0.99.8",
       "date": "13-12-2026",
