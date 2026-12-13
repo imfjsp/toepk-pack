@@ -1,0 +1,119 @@
+{
+  "lobbyCentro": [
+    99,
+    117
+  ],
+  "lobbyTamaño": [
+    198,
+    127,
+    198
+  ],
+  "lobbyPiso": "auto",
+  "lobbyGuardado": [
+    -99,
+    46,
+    -117
+  ],
+  "obraCentro": [
+    99,
+    99
+  ],
+  "obraTamaño": [
+    198,
+    87,
+    198
+  ],
+  "obraPiso": "auto",
+  "obraGuardado": [
+    -418,
+    22,
+    -27
+  ],
+  "entrada": [
+    -0.06,
+    6.0,
+    -0.02,
+    -179.0
+  ],
+  "afuera": [
+    -31.04,
+    -40.0,
+    -345.5,
+    -175.0
+  ],
+  "margen": 4,
+  "suavizado": 12,
+  "titulo": "Spawn de T'O EPK",
+  "oroBase": 20,
+  "oroReparto": 400,
+  "materiales": [
+    {
+      "etiqueta": "minecraft:logs",
+      "cantidad": 384,
+      "nombre": "Troncos"
+    },
+    {
+      "etiqueta": "minecraft:planks",
+      "cantidad": 768,
+      "nombre": "Tablones"
+    },
+    {
+      "item": "minecraft:cobblestone",
+      "cantidad": 1536
+    },
+    {
+      "item": "minecraft:stone_bricks",
+      "cantidad": 512
+    },
+    {
+      "item": "minecraft:bricks",
+      "cantidad": 256,
+      "puntos": 2
+    },
+    {
+      "item": "minecraft:sand",
+      "cantidad": 512
+    },
+    {
+      "item": "minecraft:gravel",
+      "cantidad": 384
+    },
+    {
+      "item": "minecraft:glass",
+      "cantidad": 256
+    },
+    {
+      "item": "minecraft:smooth_stone",
+      "cantidad": 256
+    },
+    {
+      "item": "minecraft:terracotta",
+      "cantidad": 192
+    },
+    {
+      "etiqueta": "minecraft:wool",
+      "cantidad": 128,
+      "nombre": "Lana"
+    },
+    {
+      "item": "minecraft:lantern",
+      "cantidad": 64,
+      "puntos": 3
+    },
+    {
+      "item": "minecraft:iron_block",
+      "cantidad": 32,
+      "puntos": 20
+    },
+    {
+      "item": "minecraft:copper_block",
+      "cantidad": 48,
+      "puntos": 8
+    },
+    {
+      "item": "minecraft:gold_block",
+      "cantidad": 8,
+      "puntos": 40
+    }
+  ]
+}
