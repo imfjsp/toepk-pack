@@ -1,6 +1,18 @@
 {
-  "latest": "0.99.2",
+  "latest": "0.99.3",
   "versions": [
+    {
+      "v": "0.99.3",
+      "date": "13-12-2026",
+      "title": "Íconos limpios en las descripciones",
+      "changes": [
+        "Los íconos de las descripciones ya no tienen el cuadro de fondo ni el borde gris: solo el dibujo, del mismo tamaño.",
+        "Las teclas CTRL, ALT y SHIFT de la tarjeta ya no tienen fondo: solo su contorno.",
+        "Nuevo aviso SHIFT «Más» en los objetos que muestran más información con Mayús.",
+        "Arreglado: salían dos separadores seguidos en objetos sin descripción.",
+        "Diagnóstico más preciso para las armas de Cataclysm que no golpean en el servidor."
+      ]
+    },
     {
       "v": "0.99.2",
       "date": "13-12-2026",
