@@ -1,6 +1,15 @@
 {
-  "latest": "0.99.5",
+  "latest": "0.99.6",
   "versions": [
+    {
+      "v": "0.99.6",
+      "date": "13-12-2026",
+      "title": "Fichas del casino en 3D",
+      "changes": [
+        "Las fichas del casino (1, 5, 25, 100, 500 y 1000) ahora son modelos 3D, con su valor en la cara.",
+        "Cuando juntas varias fichas del mismo valor se ven como una pila."
+      ]
+    },
     {
       "v": "0.99.5",
       "date": "13-12-2026",
