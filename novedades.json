@@ -1,220 +1,235 @@
 {
-  "latest": "0.96.0",
-  "versions": [
-    {
-      "v": "0.96.0",
-      "date": "12-12-2026",
-      "title": "Caja del casino y spawn con vida",
-      "changes": [
-        "El cajero del casino tiene su propia caja: arma tu pedido de fichas con un clic (o los botones rápidos) y paga con la bolsa o la bóveda.",
-        "En la caja también cobras tus fichas a la bolsa o directo a la bóveda, cambias una ficha grande por chicas o las agrupas en las más grandes.",
-        "El spawn se llena de efectos: luciérnagas, auroras, anillos de runas, haces de luz, pétalos, nieve, fuegos artificiales y más.",
-        "Para los admins: /npc para poner comerciantes con una galería y editar sus tradeos en el juego, editor visual de hologramas (/holo) y de efectos (/efecto)."
-      ]
-    },
-    {
-      "v": "0.95.2",
-      "date": "12-12-2026",
-      "title": "Más tienda en el spawn",
-      "changes": [
-        "El Rey vende tótems y objetos de vidas; la Encantadora, pergaminos y experiencia; el Alquimista, hechizos.",
-        "El Herrero y el Armero venden materiales y telas de Project Babylon; el Buhonero, utilidades y hasta élitros."
-      ]
-    },
-    {
-      "v": "0.95.1",
-      "date": "12-12-2026",
-      "title": "Comerciantes del spawn",
-      "changes": [
-        "15 comerciantes nuevos para el spawn, cada uno con su modelo y su tienda: herrero, armero, arquera, minero, leñador, granjera, encantadora, alquimista, tabernero, cocinero, cazador, polvorista, buhonero, bufón y rey.",
-        "Suben de nivel con cada intercambio y reponen cada mañana; algunas cosas cambian al reponer."
-      ]
-    },
-    {
-      "v": "0.95.0",
-      "date": "12-12-2026",
-      "title": "El spawn de todos",
-      "changes": [
-        "Se viene el spawn del servidor: una obra cercada que los jugadores terminan aportando materiales (clic derecho desde el borde).",
-        "Cerca del borde aparece el recuadro de materiales faltantes; cada aporte suma y se ve volar a la obra.",
-        "Cuando se completa, la obra se desarma y el spawn se levanta por partes, con cinemática; quienes aportaron reciben recompensas.",
-        "/spawn te lleva a la obra (y al spawn cuando esté terminado). Aparece en la brújula al terminarse.",
-        "Hologramas animados para el servidor, y al entrar a un parche nuevo te llegan sus novedades por el chat."
-      ]
-    },
-    {
-      "v": "0.94.1",
-      "date": "12-12-2026",
-      "title": "Cajero del casino",
-      "changes": [
-        "El cajero del casino ahora tiene su propio aspecto: crupier de traje."
-      ]
-    },
-    {
-      "v": "0.94.0",
-      "date": "12-12-2026",
-      "title": "Casino MineVegas",
-      "changes": [
-        "El casino ahora es MineVegas Casino: ruleta, tragamonedas, blackjack, póker, bacará, rueda de la fortuna, Plinko y carrera de patos.",
-        "Las fichas ahora son items (de 1, 5, 25, 100, 500 y 1000) y se apuestan en todas sus máquinas. Si tenías fichas, al entrar te llegan al inventario.",
-        "El cajero del casino (un NPC) cambia monedas por fichas y fichas por monedas: 1 ficha = 1 moneda de plata.",
-        "Las pantallas de MineVegas vienen en rojo y dorado, como el casino de T'O EPK (se puede apagar en Ajustes > Apuestas).",
-        "Se quitó el casino anterior con sus máquinas y decoraciones; las que estaban puestas desaparecen solas.",
-        "Nueva mod Easy NPC, para los NPCs del servidor."
-      ]
-    },
-    {
-      "v": "0.93.4",
-      "date": "11-12-2026",
-      "title": "Casino pulido",
-      "changes": [
-        "Sonidos del casino rehechos: fichas, cartas, dados y botones con un clic más nítido.",
-        "Tragamonedas: suenan los rodillos al girar, cada rodillo al frenar, la tensión del último y un sonido distinto al ganar o perder.",
-        "Ya te puedes sentar en las sillas, butacas y sofás del casino (clic derecho; agáchate para levantarte).",
-        "Si cierras un juego con una apuesta en curso, el chat te dice el resultado: la ronda ya se jugó y el premio se paga igual.",
-        "La Triple 7 ya no tiene huecos en blanco en los rodillos.",
-        "Arreglados el título repetido de la caja y los iconos gigantes del inventario creativo.",
-        "Quitadas la ruleta pequeña y la mesita con mantel (queda la mesa de ruleta grande)."
-      ]
-    },
-    {
-      "v": "0.93.3",
-      "date": "11-12-2026",
-      "title": "Estabilidad",
-      "changes": [
-        "Si un monstruo, jefe o bloque da un error al actualizarse, el servidor lo anota y sigue en vez de cerrarse.",
-        "Arreglados varios fallos que podían cerrar el servidor: al terminar portales y eventos, con el sangrado de las mascotas y con la jaula del mago."
-      ]
-    },
-    {
-      "v": "0.93.2",
-      "date": "11-12-2026",
-      "title": "Arreglo",
-      "changes": [
-        "Arreglado el cierre del servidor al matar al Señor de la Escarcha con espinas o daño reflejado mientras salían sus ondas de hielo."
-      ]
-    },
-    {
-      "v": "0.93.1",
-      "date": "11-12-2026",
-      "title": "Armas de clase",
-      "changes": [
-        "El arma de tu clase (Katana del Trueno, Mandoble Brutal, Arco del Vendaval...) se puede usar desde el nivel 1.",
-        "Las demás clases no pueden usarla: el candado y la descripción lo indican."
-      ]
-    },
-    {
-      "v": "0.93.0",
-      "date": "11-12-2026",
-      "title": "Casino",
-      "changes": [
-        "Llega el casino: mesas de ruleta, blackjack y dados, bacará, rueda de la fortuna y 7 tragamonedas distintas.",
-        "Clic derecho en una máquina o mesa para jugar. Cada juego tiene su botón «?» con las reglas y los pagos.",
-        "Las fichas se compran y se cobran en la Caja con tus monedas (1 ficha = 1 plata).",
-        "Las piezas del casino solo las puede quitar un admin."
-      ]
-    },
-    {
-      "v": "0.92.1",
-      "date": "11-12-2026",
-      "title": "Memoria",
-      "changes": [
-        "Si tu PC tiene RAM de sobra pero el juego usa poca, el menú te avisa cómo darle más (evita los congelones cada tantos segundos).",
-        "La interfaz dibuja sus círculos con menos trabajo."
-      ]
-    },
-    {
-      "v": "0.92.0",
-      "date": "11-12-2026",
-      "title": "Definitivas a la vista",
-      "changes": [
-        "El buscador de recetas ahora es JEI (antes EMI).",
-        "Al usar tu definitiva en primera persona, la cámara se aleja para que veas su animación y luego vuelve.",
-        "Se corrigieron dos animaciones del Mago que no se veían.",
-        "Las chispas amarillas de la absorción ya no te tapan la pantalla.",
-        "El menú multijugador muestra cuánto falta para que el servidor se apague si no hay nadie.",
-        "El servidor se apaga a los 10 minutos sin jugadores.",
-        "La barra de la araña mecánica solo aparece cuando estás cerca de ella.",
-        "El aviso de dormir y los anuncios ya no tapan la brújula."
-      ]
-    },
-    {
-      "v": "0.91.0",
-      "date": "11-12-2026",
-      "title": "Marca de muerte, cuerpos perdidos y más",
-      "changes": [
-        "Una calavera en la brújula te lleva al lugar donde moriste; se va cuando llegas.",
-        "Si tu cuerpo se pierde (vacío, lava o un error), el chat te deja recuperarlo con monedas o avisar a un admin.",
-        "Los demás jugadores se ven en el minimapa.",
-        "La bóveda se abre con clic derecho teniéndola en la mano.",
-        "El pergamino de volver a la cama ya no te tira al vacío.",
-        "Los días de evento, el mundo avisa que algo extraño podría ocurrir.",
-        "Anuncios de los admins más vistosos, y estas notas en el menú."
-      ]
-    },
-    {
-      "v": "0.90.0",
-      "date": "11-12-2026",
-      "title": "Medallas",
-      "changes": [
-        "30 medallas por jefes, horas jugadas, oro, pesca, exploración y más.",
-        "Hasta 3 se ven junto a tu nombre en el chat; pasa el cursor para ver de qué son.",
-        "Usa /medallas para verlas y elegir cuáles mostrar."
-      ]
-    },
-    {
-      "v": "0.89.5",
-      "date": "11-12-2026",
-      "title": "Entradas y salidas",
-      "changes": [
-        "Mensajes nuevos cuando alguien entra o sale del servidor, con los jugadores en línea.",
-        "La primera vez que alguien entra, todos le dan la bienvenida."
-      ]
-    },
-    {
-      "v": "0.89.3",
-      "date": "10-12-2026",
-      "title": "Jefes más justos",
-      "changes": [
-        "Todos los que pelean contra un jefe reciben su bolsa de clase.",
-        "La experiencia del jefe se reparte según el daño que hizo cada uno.",
-        "El daño de tus mascotas, mechas y flechas cuenta como tuyo."
-      ]
-    },
-    {
-      "v": "0.89.2",
-      "date": "10-12-2026",
-      "title": "Música épica",
-      "changes": [
-        "En los menús suena el tema de Aquamirae."
-      ]
-    },
-    {
-      "v": "0.89.0",
-      "date": "10-12-2026",
-      "title": "Gráfica dedicada",
-      "changes": [
-        "En Windows, si el juego usa la gráfica integrada y tienes una dedicada, se configura solo y te pide reiniciar."
-      ]
-    },
-    {
-      "v": "0.88.9",
-      "date": "10-12-2026",
-      "title": "Menú multijugador",
-      "changes": [
-        "El menú del servidor es más fluido y más claro.",
-        "Puedes encender el servidor desde el juego si está apagado."
-      ]
-    },
-    {
-      "v": "0.88.8",
-      "date": "10-12-2026",
-      "title": "Botín por clase",
-      "changes": [
-        "Las bolsas de clase traen materiales útiles de tu clase, sin armas ni armaduras.",
-        "Los mobs con rango sueltan bolsas de tu clase.",
-        "Subir de nivel es un poco más lento."
-      ]
-    }
-  ]
+ "latest": "0.97.0",
+ "versions": [
+  {
+   "v": "0.97.0",
+   "date": "12-12-2026",
+   "title": "Criptas con intentos y entrada sin congelones",
+   "changes": [
+    "Criptas con 3 intentos por jugador: si caes no mueres, quedas como fantasma hasta que tu grupo gane la sala; si cae todo el grupo, esa sala vuelve a empezar (los cofres no se rellenan).",
+    "Al quedarte sin intentos sales a la entrada de la cripta con todo tu inventario y la armadura puesta (solo pierdes la vida).",
+    "Los minijefes de las criptas (Kobolediator, Wadjet, Golem del End y otros) ya no salen dormidos: se mueven, pegan y reciben daño.",
+    "El guardián de la llave ya no se aleja de su sitio y el marcador lo sigue; los marcadores de meteoritos y jefes errantes apuntan justo al centro.",
+    "Al renacer conservas lo de tus clases anteriores: un ex ingeniero sigue manejando mechas y fabricando su equipo, y las armas de clase siguen siendo tuyas.",
+    "Entrar al servidor congela mucho menos (las recetas de JEI de Iron's Spells se recortaron) y el servidor ya no echa a quien tarda en cargar.",
+    "Las criptas se construyen sin trabar el servidor y varios errores que podían botarlo ahora solo se anotan.",
+    "El spawn se construye en trozos grandes entre humo, la cinemática se ve completa y se asienta al nivel del suelo."
+   ]
+  },
+  {
+   "v": "0.96.0",
+   "date": "12-12-2026",
+   "title": "Caja del casino y spawn con vida",
+   "changes": [
+    "El cajero del casino tiene su propia caja: arma tu pedido de fichas con un clic (o los botones rápidos) y paga con la bolsa o la bóveda.",
+    "En la caja también cobras tus fichas a la bolsa o directo a la bóveda, cambias una ficha grande por chicas o las agrupas en las más grandes.",
+    "El spawn se llena de efectos: luciérnagas, auroras, anillos de runas, haces de luz, pétalos, nieve, fuegos artificiales y más.",
+    "Para los admins: /npc para poner comerciantes con una galería y editar sus tradeos en el juego, editor visual de hologramas (/holo) y de efectos (/efecto)."
+   ]
+  },
+  {
+   "v": "0.95.2",
+   "date": "12-12-2026",
+   "title": "Más tienda en el spawn",
+   "changes": [
+    "El Rey vende tótems y objetos de vidas; la Encantadora, pergaminos y experiencia; el Alquimista, hechizos.",
+    "El Herrero y el Armero venden materiales y telas de Project Babylon; el Buhonero, utilidades y hasta élitros."
+   ]
+  },
+  {
+   "v": "0.95.1",
+   "date": "12-12-2026",
+   "title": "Comerciantes del spawn",
+   "changes": [
+    "15 comerciantes nuevos para el spawn, cada uno con su modelo y su tienda: herrero, armero, arquera, minero, leñador, granjera, encantadora, alquimista, tabernero, cocinero, cazador, polvorista, buhonero, bufón y rey.",
+    "Suben de nivel con cada intercambio y reponen cada mañana; algunas cosas cambian al reponer."
+   ]
+  },
+  {
+   "v": "0.95.0",
+   "date": "12-12-2026",
+   "title": "El spawn de todos",
+   "changes": [
+    "Se viene el spawn del servidor: una obra cercada que los jugadores terminan aportando materiales (clic derecho desde el borde).",
+    "Cerca del borde aparece el recuadro de materiales faltantes; cada aporte suma y se ve volar a la obra.",
+    "Cuando se completa, la obra se desarma y el spawn se levanta por partes, con cinemática; quienes aportaron reciben recompensas.",
+    "/spawn te lleva a la obra (y al spawn cuando esté terminado). Aparece en la brújula al terminarse.",
+    "Hologramas animados para el servidor, y al entrar a un parche nuevo te llegan sus novedades por el chat."
+   ]
+  },
+  {
+   "v": "0.94.1",
+   "date": "12-12-2026",
+   "title": "Cajero del casino",
+   "changes": [
+    "El cajero del casino ahora tiene su propio aspecto: crupier de traje."
+   ]
+  },
+  {
+   "v": "0.94.0",
+   "date": "12-12-2026",
+   "title": "Casino MineVegas",
+   "changes": [
+    "El casino ahora es MineVegas Casino: ruleta, tragamonedas, blackjack, póker, bacará, rueda de la fortuna, Plinko y carrera de patos.",
+    "Las fichas ahora son items (de 1, 5, 25, 100, 500 y 1000) y se apuestan en todas sus máquinas. Si tenías fichas, al entrar te llegan al inventario.",
+    "El cajero del casino (un NPC) cambia monedas por fichas y fichas por monedas: 1 ficha = 1 moneda de plata.",
+    "Las pantallas de MineVegas vienen en rojo y dorado, como el casino de T'O EPK (se puede apagar en Ajustes > Apuestas).",
+    "Se quitó el casino anterior con sus máquinas y decoraciones; las que estaban puestas desaparecen solas.",
+    "Nueva mod Easy NPC, para los NPCs del servidor."
+   ]
+  },
+  {
+   "v": "0.93.4",
+   "date": "11-12-2026",
+   "title": "Casino pulido",
+   "changes": [
+    "Sonidos del casino rehechos: fichas, cartas, dados y botones con un clic más nítido.",
+    "Tragamonedas: suenan los rodillos al girar, cada rodillo al frenar, la tensión del último y un sonido distinto al ganar o perder.",
+    "Ya te puedes sentar en las sillas, butacas y sofás del casino (clic derecho; agáchate para levantarte).",
+    "Si cierras un juego con una apuesta en curso, el chat te dice el resultado: la ronda ya se jugó y el premio se paga igual.",
+    "La Triple 7 ya no tiene huecos en blanco en los rodillos.",
+    "Arreglados el título repetido de la caja y los iconos gigantes del inventario creativo.",
+    "Quitadas la ruleta pequeña y la mesita con mantel (queda la mesa de ruleta grande)."
+   ]
+  },
+  {
+   "v": "0.93.3",
+   "date": "11-12-2026",
+   "title": "Estabilidad",
+   "changes": [
+    "Si un monstruo, jefe o bloque da un error al actualizarse, el servidor lo anota y sigue en vez de cerrarse.",
+    "Arreglados varios fallos que podían cerrar el servidor: al terminar portales y eventos, con el sangrado de las mascotas y con la jaula del mago."
+   ]
+  },
+  {
+   "v": "0.93.2",
+   "date": "11-12-2026",
+   "title": "Arreglo",
+   "changes": [
+    "Arreglado el cierre del servidor al matar al Señor de la Escarcha con espinas o daño reflejado mientras salían sus ondas de hielo."
+   ]
+  },
+  {
+   "v": "0.93.1",
+   "date": "11-12-2026",
+   "title": "Armas de clase",
+   "changes": [
+    "El arma de tu clase (Katana del Trueno, Mandoble Brutal, Arco del Vendaval...) se puede usar desde el nivel 1.",
+    "Las demás clases no pueden usarla: el candado y la descripción lo indican."
+   ]
+  },
+  {
+   "v": "0.93.0",
+   "date": "11-12-2026",
+   "title": "Casino",
+   "changes": [
+    "Llega el casino: mesas de ruleta, blackjack y dados, bacará, rueda de la fortuna y 7 tragamonedas distintas.",
+    "Clic derecho en una máquina o mesa para jugar. Cada juego tiene su botón «?» con las reglas y los pagos.",
+    "Las fichas se compran y se cobran en la Caja con tus monedas (1 ficha = 1 plata).",
+    "Las piezas del casino solo las puede quitar un admin."
+   ]
+  },
+  {
+   "v": "0.92.1",
+   "date": "11-12-2026",
+   "title": "Memoria",
+   "changes": [
+    "Si tu PC tiene RAM de sobra pero el juego usa poca, el menú te avisa cómo darle más (evita los congelones cada tantos segundos).",
+    "La interfaz dibuja sus círculos con menos trabajo."
+   ]
+  },
+  {
+   "v": "0.92.0",
+   "date": "11-12-2026",
+   "title": "Definitivas a la vista",
+   "changes": [
+    "El buscador de recetas ahora es JEI (antes EMI).",
+    "Al usar tu definitiva en primera persona, la cámara se aleja para que veas su animación y luego vuelve.",
+    "Se corrigieron dos animaciones del Mago que no se veían.",
+    "Las chispas amarillas de la absorción ya no te tapan la pantalla.",
+    "El menú multijugador muestra cuánto falta para que el servidor se apague si no hay nadie.",
+    "El servidor se apaga a los 10 minutos sin jugadores.",
+    "La barra de la araña mecánica solo aparece cuando estás cerca de ella.",
+    "El aviso de dormir y los anuncios ya no tapan la brújula."
+   ]
+  },
+  {
+   "v": "0.91.0",
+   "date": "11-12-2026",
+   "title": "Marca de muerte, cuerpos perdidos y más",
+   "changes": [
+    "Una calavera en la brújula te lleva al lugar donde moriste; se va cuando llegas.",
+    "Si tu cuerpo se pierde (vacío, lava o un error), el chat te deja recuperarlo con monedas o avisar a un admin.",
+    "Los demás jugadores se ven en el minimapa.",
+    "La bóveda se abre con clic derecho teniéndola en la mano.",
+    "El pergamino de volver a la cama ya no te tira al vacío.",
+    "Los días de evento, el mundo avisa que algo extraño podría ocurrir.",
+    "Anuncios de los admins más vistosos, y estas notas en el menú."
+   ]
+  },
+  {
+   "v": "0.90.0",
+   "date": "11-12-2026",
+   "title": "Medallas",
+   "changes": [
+    "30 medallas por jefes, horas jugadas, oro, pesca, exploración y más.",
+    "Hasta 3 se ven junto a tu nombre en el chat; pasa el cursor para ver de qué son.",
+    "Usa /medallas para verlas y elegir cuáles mostrar."
+   ]
+  },
+  {
+   "v": "0.89.5",
+   "date": "11-12-2026",
+   "title": "Entradas y salidas",
+   "changes": [
+    "Mensajes nuevos cuando alguien entra o sale del servidor, con los jugadores en línea.",
+    "La primera vez que alguien entra, todos le dan la bienvenida."
+   ]
+  },
+  {
+   "v": "0.89.3",
+   "date": "10-12-2026",
+   "title": "Jefes más justos",
+   "changes": [
+    "Todos los que pelean contra un jefe reciben su bolsa de clase.",
+    "La experiencia del jefe se reparte según el daño que hizo cada uno.",
+    "El daño de tus mascotas, mechas y flechas cuenta como tuyo."
+   ]
+  },
+  {
+   "v": "0.89.2",
+   "date": "10-12-2026",
+   "title": "Música épica",
+   "changes": [
+    "En los menús suena el tema de Aquamirae."
+   ]
+  },
+  {
+   "v": "0.89.0",
+   "date": "10-12-2026",
+   "title": "Gráfica dedicada",
+   "changes": [
+    "En Windows, si el juego usa la gráfica integrada y tienes una dedicada, se configura solo y te pide reiniciar."
+   ]
+  },
+  {
+   "v": "0.88.9",
+   "date": "10-12-2026",
+   "title": "Menú multijugador",
+   "changes": [
+    "El menú del servidor es más fluido y más claro.",
+    "Puedes encender el servidor desde el juego si está apagado."
+   ]
+  },
+  {
+   "v": "0.88.8",
+   "date": "10-12-2026",
+   "title": "Botín por clase",
+   "changes": [
+    "Las bolsas de clase traen materiales útiles de tu clase, sin armas ni armaduras.",
+    "Los mobs con rango sueltan bolsas de tu clase.",
+    "Subir de nivel es un poco más lento."
+   ]
+  }
+ ]
 }
