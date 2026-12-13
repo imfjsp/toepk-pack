@@ -1,6 +1,19 @@
 {
- "latest": "0.98.0",
+ "latest": "0.99.0",
  "versions": [
+  {
+   "v": "0.99.0",
+   "date": "13-12-2026",
+   "title": "Runas sin límite, descripciones nuevas y caídos en las criptas",
+   "changes": [
+    "Hasta 8 runas de cada tipo por pieza: cada una cuesta más experiencia en el yunque y suma un poco menos que la anterior.",
+    "Descripciones de objetos rehechas: atributos en dos columnas con iconos, durabilidad en barra, runas con su icono y cantidad, encantamientos juntos y la descripción tras Shift.",
+    "En las criptas ya no te vuelves espectador al instante: quedas tirado en el suelo y un compañero agachado a tu lado te levanta. Si nadie llega (o te rindes con Mayús), pierdes el intento.",
+    "Si todo el grupo queda en el suelo, la sala vuelve a empezar sin errores.",
+    "Las armaduras, escudos y artefactos ya no cuentan como armas para las maestrías.",
+    "Los eventos que hace tiempo no salen tienen más probabilidad, así aparecen todos (grietas, asedios, cofres del cielo...)."
+   ]
+  },
   {
    "v": "0.98.0",
    "date": "13-12-2026",
