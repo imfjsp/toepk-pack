@@ -1,6 +1,20 @@
 {
-  "latest": "1.0.1",
+  "latest": "1.0.2",
   "versions": [
+    {
+      "v": "1.0.2",
+      "date": "14-12-2026",
+      "title": "Runas con tope y criptas con mejor botín",
+      "changes": [
+        "Runas: como máximo 3 de robo de vida y 6 de cada una de las demás por pieza. Las armas y armaduras que tenían más se ajustan solas.",
+        "Las runas de un objeto ahora se leen como texto con su icono: «Robo de vida: +10.8%», «Daño: +4.1», etc., con puntitos de cuántas lleva.",
+        "Los cofres de las criptas son mucho más variados: materiales (también de Project Babylon, Dungeons and Combat y Create), pergaminos de hechizos y tintas, artefactos y reliquias, tótems, experiencia y piezas de Create (los ingenieros encuentran más).",
+        "En las criptas de Abismo y Obsidiana salen materiales de Nightfall.",
+        "Muy de vez en cuando, un arma de Dungeons and Combat, Project Babylon, Simply Swords o Weapons of Miracles, encantada y con runas puestas.",
+        "La armadura de clase ya no sale en cada cofre, y se acabaron los cofres con el botín del fuerte (las mismas armaduras de hierro).",
+        "Las armas de Project Babylon ya no muestran la descripción fuera de la ventana del objeto."
+      ]
+    },
     {
       "v": "1.0.1",
       "date": "14-12-2026",
