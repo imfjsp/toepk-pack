@@ -1,6 +1,19 @@
 {
-  "latest": "0.99.9",
+  "latest": "1.0.0",
   "versions": [
+    {
+      "v": "1.0.0",
+      "date": "14-12-2026",
+      "title": "Nuevo evento: la Torre maldita",
+      "changes": [
+        "Nuevo evento de día: una torre maldita surge de la tierra cerca de un jugador.",
+        "Cinco pisos con su propia oleada y un capitán brillante; cada piso despejado deja un cofre para cada uno.",
+        "El círculo del centro de un piso despejado te sube al siguiente; agachado sobre él bajas.",
+        "En la cima espera el Rey Esqueleto. Si un compañero muere, la maldición arrastra al grupo un piso abajo.",
+        "Tras la victoria la torre se derrumba a los 2 minutos y la tierra queda como estaba.",
+        "Página nueva en la wiki: Torre maldita."
+      ]
+    },
     {
       "v": "0.99.9",
       "date": "13-12-2026",
