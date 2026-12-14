@@ -1,6 +1,17 @@
 {
-  "latest": "1.0.0",
+  "latest": "1.0.1",
   "versions": [
+    {
+      "v": "1.0.1",
+      "date": "14-12-2026",
+      "title": "Tres torres malditas",
+      "changes": [
+        "La Torre maldita ahora es una de tres torres, al azar: la Torre Arcana, la Torre Gótica y la Torre del Reloj Astral. Son mucho más grandes, con salas amplias para pelear.",
+        "Se entra por el círculo de fuego azul de la puerta. En cada piso despejado, el círculo de obsidiana te sube al siguiente (agachado, bajas).",
+        "El Rey Esqueleto ahora espera en la cima con su guardia.",
+        "Página de la wiki actualizada: Torre maldita."
+      ]
+    },
     {
       "v": "1.0.0",
       "date": "14-12-2026",
