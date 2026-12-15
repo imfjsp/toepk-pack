@@ -1,6 +1,15 @@
 {
-  "latest": "1.0.7",
+  "latest": "1.0.8",
   "versions": [
+    {
+      "v": "1.0.8",
+      "date": "15-12-2026",
+      "title": "Fuente grande",
+      "changes": [
+        "Nueva decoración: una fuente grande con agua animada (toepk:deco_fountain_6), para el spawn.",
+        "Mantiene todo lo de la 1.0.7: hologramas, precios iguales en el spawn, ofertas nuevas, taco prestado y apuestas."
+      ]
+    },
     {
       "v": "1.0.7",
       "date": "15-12-2026",
