@@ -1,6 +1,20 @@
 {
-  "latest": "1.0.4",
+  "latest": "1.0.5",
   "versions": [
+    {
+      "v": "1.0.5",
+      "date": "15-12-2026",
+      "title": "Hogares, ofertas y un spawn con borde",
+      "changes": [
+        "Hogares: /sethome [nombre], /home [nombre], /homes y /delhome. Hasta 3 por jugador; ponerlos y viajar cuesta plata de la bóveda.",
+        "Días de ofertas: algunos días comerciantes del spawn venden con rebaja (20-50 %) y otros días las máquinas del casino pagan x2. Se anuncia en el chat y en pantalla; /promos muestra las de hoy.",
+        "El spawn tiene un borde rojo bajito: al cruzarlo te avisa dónde termina la zona protegida (afuera puedes romper y los mobs te atacan).",
+        "Billar: si te alejas de la mesa o te desconectas, te levantas solo para que otros jueguen (a mitad de partida cuenta como rendirse).",
+        "Quien no vio levantarse el spawn ve su cinemática al entrar al servidor, esté donde esté. Si se corta al salir, la ve la próxima vez.",
+        "Las notas de cada versión ya no salen en el chat al entrar: están en Novedades del menú.",
+        "Técnicas: si el servidor no deja subir un rango, ahora dice por qué en el mismo menú, y el precio y la bóveda que muestra son los del servidor."
+      ]
+    },
     {
       "v": "1.0.4",
       "date": "15-12-2026",
