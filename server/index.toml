@@ -1566,14 +1566,6 @@ file = "config/universalbonemeal-server.toml"
 hash = "9245e5a21014203a166836243939919040ade5d335f80df74a606e8c539366e8"
 
 [[files]]
-file = "config/unraveling_spells-client.toml"
-hash = "c589001ae18e34ad4628b1230dfe3f3e242cbc43689be1ef5ad4525c682668b5"
-
-[[files]]
-file = "config/unraveling_spells-common.toml"
-hash = "28f358c06b4d977f4eed0f93a494766dcb863e11584015bbaee883b311b8b311"
-
-[[files]]
 file = "config/vanillin-client.toml"
 hash = "5acad1a15ed59209585b7a9768e03b7b052dc583b4d551172a7f089dae67aa96"
 
@@ -2969,8 +2961,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.2.jar"
-hash = "5803ecbf9156b9a643acbe7fa7804d038653ebb984b692703194ace781089c2a"
+file = "mods/toepk-1.0.3.jar"
+hash = "446f8a86ecde1427b225723009b36fd843455c7612e349dcad966bd4fbd55c26"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"
@@ -2988,11 +2980,6 @@ metafile = true
 [[files]]
 file = "mods/universal-bone-meal.pw.toml"
 hash = "373f0ece63910c42fe47c4fabfcc4cf2fb051bd67137e7e604e24cddc1a0671d"
-metafile = true
-
-[[files]]
-file = "mods/unraveling-the-spells.pw.toml"
-hash = "a091b99fbec1084e2b339a2e921a9e42e489a6214e28b38c0cf7a10311ac026b"
 metafile = true
 
 [[files]]

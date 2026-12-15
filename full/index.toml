@@ -1246,7 +1246,7 @@ hash = "91a43d72f693d46e22f08986fe23a810e4998b3b4c9cb97f3b9474e019d3d32f"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "24c210c2c911066e087bc1c6147aa8d6d7d6eeccad9580f1764ea304709fffcd"
+hash = "c471ed384b3c53eb75bf66147c7ec005b70e5acb7066cacb690908150af34290"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1718,7 +1718,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "f390b9f3bcdfa97b11c799b077fb82978d17c79be5c857d51aabfbe182a680f9"
+hash = "f842979cf3e5425a6848f9146d92fdf00227e793cea1d81f2c7e11b459dece93"
 preserve = true
 
 [[files]]
@@ -1731,11 +1731,11 @@ hash = "1dd3914e0e7b5ed1bad92e2c8a0d0913271dd02ab6f02fd9644873c09efc61a4"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
-hash = "593a1a4a3b20b2a1b33be2ffb1a6d80d963bf3680f2740fa82ccd6130fcb9474"
+hash = "5f94453e0a19e6fce900f387351f5c33ff95dddedfa98d8eac02c3dbea3c73ae"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.origen.json"
-hash = "fbd002c995e2286dce656f7ac53ff67eea73a78627ba7537d7f0416f997b144f"
+hash = "a0885807515d48f811e443310ffbe0b13f3e375d9ae21b7701545d01864ce839"
 
 [[files]]
 file = "config/toepk_servidores.json"
@@ -1784,38 +1784,6 @@ hash = "fe0bed19bd0927b3d519816c73378730689080a8f07e66a6167c266ffde29dd2"
 [[files]]
 file = "config/universalbonemeal-server.toml"
 hash = "9245e5a21014203a166836243939919040ade5d335f80df74a606e8c539366e8"
-
-[[files]]
-file = "config/unraveling_spells-client.toml"
-hash = "c589001ae18e34ad4628b1230dfe3f3e242cbc43689be1ef5ad4525c682668b5"
-
-[[files]]
-file = "config/unraveling_spells-common.toml"
-hash = "fccf7d7199c5a94511d66cda8ad333b0a771efc20a9ffdcebecefdb65b5c5c4f"
-
-[[files]]
-file = "config/unraveling_spells/conflicts.json"
-hash = "d5a177800d3d0abfaf16c27ade262ff1e578c7a1c83adbc9f88b5e613f5c6fa0"
-
-[[files]]
-file = "config/unraveling_spells/conflicts_example.txt"
-hash = "e59bef4616b356b127d91a68d4b71f6a7e9c362ed73bbc89451d5ef2bb4d9672"
-
-[[files]]
-file = "config/unraveling_spells/events.json"
-hash = "1a46c0402c164e450fc729a327a7f36d64cf4e4425fc9fd7063a788623706f19"
-
-[[files]]
-file = "config/unraveling_spells/events_guide.txt"
-hash = "803e307f60cb5aa2965e499ea6b228681fb166cd76b0cb7d07c334f4a8628eb0"
-
-[[files]]
-file = "config/unraveling_spells/school_groups.json"
-hash = "e7354c22e472194e40ad0f6c40db5d2ef5fd294e752a3823911161f4d4f33279"
-
-[[files]]
-file = "config/unraveling_spells/school_groups_example.txt"
-hash = "577aaaab3a0af20983813380db223f01cf33f717a00a70b7f35201c49338858b"
 
 [[files]]
 file = "config/vanillin-client.toml"
@@ -3393,8 +3361,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.2.jar"
-hash = "5803ecbf9156b9a643acbe7fa7804d038653ebb984b692703194ace781089c2a"
+file = "mods/toepk-1.0.3.jar"
+hash = "446f8a86ecde1427b225723009b36fd843455c7612e349dcad966bd4fbd55c26"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
@@ -3408,11 +3376,6 @@ metafile = true
 [[files]]
 file = "mods/universal-bone-meal.pw.toml"
 hash = "373f0ece63910c42fe47c4fabfcc4cf2fb051bd67137e7e604e24cddc1a0671d"
-metafile = true
-
-[[files]]
-file = "mods/unraveling-the-spells.pw.toml"
-hash = "a091b99fbec1084e2b339a2e921a9e42e489a6214e28b38c0cf7a10311ac026b"
 metafile = true
 
 [[files]]

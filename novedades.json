@@ -1,6 +1,16 @@
 {
-  "latest": "1.0.2",
+  "latest": "1.0.3",
   "versions": [
+    {
+      "v": "1.0.3",
+      "date": "15-12-2026",
+      "title": "Adiós al estudio de hechizos",
+      "changes": [
+        "Se quitó Unraveling the Spells: ya no hay que estudiar hechizos en el Atril mágico ni juntar pergaminos cifrados.",
+        "Todos los hechizos vuelven a estar aprendidos desde el principio: con el pergamino y la mesa de inscripción los pones en tu libro.",
+        "Se quitaron de la wiki las guías del estudio de hechizos y los pergaminos cifrados del mercader, las bolsas y los cofres."
+      ]
+    },
     {
       "v": "1.0.2",
       "date": "14-12-2026",
