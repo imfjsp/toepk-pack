@@ -835,6 +835,7 @@ hash = "d7af7850416f142257401203fb0ec3c4a02cd53ec6056d9f6bb26a21475d7fee"
 [[files]]
 file = "config/epicfight-client.toml"
 hash = "b6f5ab791bc0870b1678e9d32d5269f80198f1479852a9071cd790352fe18dc7"
+preserve = true
 
 [[files]]
 file = "config/epicfight-common.toml"
@@ -1267,6 +1268,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 [[files]]
 file = "config/pooltable-client.toml"
 hash = "c977f330a1c3181ea9628896808ab9cd634df65fe3b700140eb65a9199ae1f8e"
+preserve = true
 
 [[files]]
 file = "config/ppfluids-common.toml"
