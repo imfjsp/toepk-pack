@@ -1,6 +1,16 @@
 {
-  "latest": "1.0.10",
+  "latest": "1.0.11",
   "versions": [
+    {
+      "v": "1.0.11",
+      "date": "15-12-2026",
+      "title": "La fuente ya no siempre cumple",
+      "changes": [
+        "Fuente de los deseos: la mayoría de los deseos no da nada; la moneda se hunde y la fuente se la queda.",
+        "Se cumple 1 de cada 4 deseos con cobre, 1 de cada 3 con plata y 1 de cada 2 con oro. Los premios siguen siendo los mismos.",
+        "El pozo se puede ganar igual que antes, aunque el deseo no se cumpla."
+      ]
+    },
     {
       "v": "1.0.10",
       "date": "15-12-2026",

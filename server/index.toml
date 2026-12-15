@@ -835,6 +835,7 @@ hash = "d7af7850416f142257401203fb0ec3c4a02cd53ec6056d9f6bb26a21475d7fee"
 [[files]]
 file = "config/epicfight-client.toml"
 hash = "b6f5ab791bc0870b1678e9d32d5269f80198f1479852a9071cd790352fe18dc7"
+preserve = true
 
 [[files]]
 file = "config/epicfight-common.toml"
@@ -1267,6 +1268,7 @@ hash = "56291af4bc3506692c79f5c0155c47cce8577d0aae6ed5930c9074d5cb9bc5c8"
 [[files]]
 file = "config/pooltable-client.toml"
 hash = "c977f330a1c3181ea9628896808ab9cd634df65fe3b700140eb65a9199ae1f8e"
+preserve = true
 
 [[files]]
 file = "config/ppfluids-common.toml"
@@ -2961,8 +2963,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.10.jar"
-hash = "0048f060f88ecd2c56d354362177ffad802da6173bec6a722d4abe82846437a3"
+file = "mods/toepk-1.0.11.jar"
+hash = "d7428c28899b635cbfe73b71a694fb6865c2482481a78c17d60cf00286593fe4"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"
