@@ -1,6 +1,16 @@
 {
-  "latest": "1.0.3",
+  "latest": "1.0.4",
   "versions": [
+    {
+      "v": "1.0.4",
+      "date": "15-12-2026",
+      "title": "Arreglos de las criptas",
+      "changes": [
+        "Los cofres con llave (raros, épicos y legendarios) vuelven a aparecer en las criptas: cada expedición sortea los suyos. Antes solo los tenía la primera vez que se armaba la cripta, pero sus llaves seguían saliendo.",
+        "En las criptas los cofres con llave salen un poco más seguido.",
+        "El monumento siempre se levanta al acercarte a la marca del mapa: si no hay suelo seco y llano cerca, busca más lejos y, si aun así no hay, sale frente a ti. Si ya hay uno levantado ahí, se usa ese."
+      ]
+    },
     {
       "v": "1.0.3",
       "date": "15-12-2026",
