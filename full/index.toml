@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "3fdc28b16339686506b2286b51375a40fe1fbacca0a8d6a0858dc617bd251f99"
+hash = "64d0fd8b9762289386670b4afed74aef86aa6a768465cd1f20d1ecc1d187b6b0"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1035,7 +1035,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "112d755ffaeaae07aca318f1f76b80492e927a3637b8365979ba821772de1701"
+hash = "f28cd6b0bb36da3b9b929c35650236cc1e9623c4be4879dbca83c727b4fbaf96"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1151,7 +1151,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "660e202260bdeab2a4a2630693f935db0f692c5d0da4aeecf43ca65bad72a39d"
+hash = "0bc2e7cf2ef14140b7897bc5323e8ce46727df40b80008c0cfdaf793d6cba7ef"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1720,7 +1720,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "94bafc33dfcd4453a9e1fdc0694dd8ad1cc8f3a592e121eed1d1c0aff2d0f81c"
+hash = "6cd5bc5b5bbc0ab7d897ce42dfd1070564b74f633edf6e7d215d1e1a9b3503a0"
 preserve = true
 
 [[files]]
@@ -3364,8 +3364,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.12.jar"
-hash = "22f8d2d1574745901d7284e13329d2b9a79bf728671e2e77039a67b90c2deeac"
+file = "mods/toepk-1.0.13.jar"
+hash = "32fc6b0b06ad78861386158b9e05468bb039f758df2214397978c5b3ab55e2df"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
@@ -3491,7 +3491,7 @@ hash = "b9319db9492a829b1c072fc993a578bd67bfe227ced50237f43e142fb6160975"
 
 [[files]]
 file = "options.txt"
-hash = "ea5c1ae050c40765848ba65cefe6bec00eab7d2722149709eb3f9a40f49c6f93"
+hash = "796fe7dc5b8093439b8cdd15c398ae5619b3ec066d91908ea94991e48bffac7d"
 preserve = true
 
 [[files]]

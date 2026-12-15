@@ -1,6 +1,16 @@
 {
-  "latest": "1.0.12",
+  "latest": "1.0.13",
   "versions": [
+    {
+      "v": "1.0.13",
+      "date": "15-12-2026",
+      "title": "La ruleta del castigo",
+      "changes": [
+        "Cada muerte hace girar la ruleta del castigo en la pantalla de todos: hordas, monstruos feroces, grietas, menos botín, exp a la mitad, corazones rotos, precios abusivos y más, durante 24 horas reales. /castigos muestra los activos.",
+        "Torre maldita: ahora sale a unos 500 bloques, nunca cerca del spawn ni de estructuras o construcciones; no se puede romper; flechas brillantes marcan la entrada y los círculos para subir; oleadas mucho más variadas y cofres de común a legendario.",
+        "Fuente de los deseos más grande, sin texto flotante en el medio y con un holograma que explica cómo usarla."
+      ]
+    },
     {
       "v": "1.0.12",
       "date": "15-12-2026",
