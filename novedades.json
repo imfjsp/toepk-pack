@@ -1,6 +1,17 @@
 {
-  "latest": "1.0.9",
+  "latest": "1.0.10",
   "versions": [
+    {
+      "v": "1.0.10",
+      "date": "15-12-2026",
+      "title": "Deseos nuevos y botón de actualizar",
+      "changes": [
+        "Fuente de los deseos: una sola moneda por deseo (cobre, plata u oro) y luego descansa 30 minutos para ti.",
+        "Cada deseo siempre da algo: un efecto bueno por 30 minutos (prisa minera, fuerza, visión nocturna, velocidad, resistencia…), minerales, diamantes o una runa de T'O EPK. Con oro, mejores premios.",
+        "Lo que ganaste sale en el chat y en una tarjeta en pantalla.",
+        "Menú principal: al pulsar «Actualizado» busca actualizaciones al momento, con animación, y te dice si estás al día o si hay una versión nueva. El botón ya no se queda marcado."
+      ]
+    },
     {
       "v": "1.0.9",
       "date": "15-12-2026",
