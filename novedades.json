@@ -1,6 +1,17 @@
 {
-  "latest": "1.0.8",
+  "latest": "1.0.9",
   "versions": [
+    {
+      "v": "1.0.9",
+      "date": "15-12-2026",
+      "title": "La fuente de los deseos",
+      "changes": [
+        "La fuente grande del spawn es una fuente de los deseos: clic derecho con una moneda en la mano (Mayús: hasta 10) o tírala al agua.",
+        "Cada moneda es un deseo: una bendición de unos minutos (velocidad, suerte, fuerza…), monedas de vuelta x2 o x5, fichas del casino, experiencia o, muy rara vez, una llave de cofre. Mientras más vale la moneda, mejor la suerte.",
+        "Todas las monedas van al pozo de la fuente, y un deseo con suerte se lo lleva entero (se anuncia a todos).",
+        "20 deseos por día. Con /deseos ves el pozo, tus deseos de hoy y los más generosos."
+      ]
+    },
     {
       "v": "1.0.8",
       "date": "15-12-2026",
