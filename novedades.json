@@ -1,6 +1,22 @@
 {
-  "latest": "1.0.6",
+  "latest": "1.0.7",
   "versions": [
+    {
+      "v": "1.0.7",
+      "date": "15-12-2026",
+      "title": "Hologramas, comerciantes y apuestas",
+      "changes": [
+        "Editor de hologramas renovado: rueda de color con código hex, degradés de 2 a 4 colores sin saber códigos, iconos, subrayado y tachado, plantillas listas y 6 estilos de panel (oscuro, cristal, pergamino, neón, cinta o sin panel) con color de borde y de fondo a elección.",
+        "Los carteles de los comerciantes del spawn se ven limpios (sin la franja clara de arriba) y el herrero vuelve a tener el suyo.",
+        "Los tooltips de los menús de comerciantes ya no se salen de la pantalla.",
+        "Un mismo objeto cuesta lo mismo en todos los comerciantes del spawn.",
+        "Editor de comerciantes: elige qué cambia cada mañana (equipo, libros, hechizos, discos, tintes o tu propia lista de objetos), existencias sin límite y ordenar ofertas.",
+        "Las ofertas del día llegan con un recuadro nuevo en el chat y una tarjeta animada en pantalla.",
+        "Si eres nuevo en el servidor, apareces en el spawn al entrar. La marca del spawn en la brújula desaparece cuando ya lo visitaste.",
+        "Billar: al sentarte te prestan un taco, y se devuelve solo al dejar la mesa.",
+        "Apuestas en billar y Mino++: si te alejas de la mesa en plena partida tienes 20 segundos para volver; si no, pierdes lo apostado y lo gana el otro jugador."
+      ]
+    },
     {
       "v": "1.0.6",
       "date": "15-12-2026",
