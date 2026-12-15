@@ -1,6 +1,17 @@
 {
-  "latest": "1.0.5",
+  "latest": "1.0.6",
   "versions": [
+    {
+      "v": "1.0.6",
+      "date": "15-12-2026",
+      "title": "Actualizar desde el juego",
+      "changes": [
+        "En el menú principal hay un botón que dice si tu juego está actualizado. Cuando sale una versión nueva dice «1 actualización · Actualizar».",
+        "Al pulsarlo, el juego se cierra, Prism lo actualiza y lo vuelve a abrir solo; si el servidor ya tiene la versión nueva, entras directo.",
+        "Si el servidor te rechaza por versión vieja, aparece «Actualizar y entrar».",
+        "Funciona en la instancia para amigos de Prism, en Windows."
+      ]
+    },
     {
       "v": "1.0.5",
       "date": "15-12-2026",
