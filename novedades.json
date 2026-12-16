@@ -1,6 +1,28 @@
 {
-  "latest": "1.0.14",
+  "latest": "1.0.16",
   "versions": [
+    {
+      "v": "1.0.16",
+      "date": "16-12-2026",
+      "title": "Mascotas con camino y criptas por oleadas",
+      "changes": [
+        "Criptas: los enemigos llegan en oleadas de 2-3 hasta completar la sala (ya no se amontonan). El guardián de la llave brilla.",
+        "Criptas: estando en el suelo nada te hace daño; el intento solo se pierde cuando de verdad mueres.",
+        "Técnicas de clase (asesino y todas): mucho menos lag con muchos monstruos; los golpes ya no mandan decenas de efectos y sonidos a la vez.",
+        "Mascotas: niveles del 1 al 25 con un camino de etapas en el menú (más daño, vida y recarga), y al nivel 25 te levantan si caes.",
+        "Mascotas: botones de comportamiento y un interruptor para que recojan objetos o no, en el menú.",
+        "Hologramas: las letras ya no se ven rotas ni parpadean de lejos. La fuente avisa con un mensaje corto."
+      ]
+    },
+    {
+      "v": "1.0.15",
+      "date": "16-12-2026",
+      "title": "Volver a la cripta",
+      "changes": [
+        "Si alguien se desconecta dentro de una cripta y lo vuelven a traer (con /tp), regresa a la partida en vez de desaparecer.",
+        "Comando de admin /crypt traer <jugador>: trae a un jugador a tu lado dentro de la partida de cripta en la que estás."
+      ]
+    },
     {
       "v": "1.0.14",
       "date": "15-12-2026",
