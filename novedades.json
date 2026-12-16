@@ -1,6 +1,19 @@
 {
-  "latest": "1.0.16",
+  "latest": "1.0.17",
   "versions": [
+    {
+      "v": "1.0.17",
+      "date": "16-12-2026",
+      "title": "Torres en la superficie y ascensores",
+      "changes": [
+        "Torre maldita: el terreno se aplana antes de que salga (ya no queda enterrada) y busca lugares más planos.",
+        "Torre maldita: los monstruos aparecen solo en el piso al que llegas, siempre brillan y no se caen ni bajan de piso; se taparon huecos inalcanzables y las entradas de las escaleras.",
+        "Torre maldita: los círculos son ascensores: salta para subir y agáchate para bajar. Tras ganar, bajas piso a piso y sales desde el primero.",
+        "Mecha: ahora se puede cambiar la vista (detrás, cabina, de frente) mientras lo manejas.",
+        "Botín: las demás clases ya no reciben piezas de Create en las criptas ni de las criaturas de relojería; el ingeniero encuentra balas, cohetes y proyectiles para su mecha.",
+        "Ruleta del castigo: sonidos nuevos (música, clics, redoble, golpe final) y ya no suena girando cuando terminó."
+      ]
+    },
     {
       "v": "1.0.16",
       "date": "16-12-2026",
