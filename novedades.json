@@ -1,6 +1,19 @@
 {
-  "latest": "1.0.13",
+  "latest": "1.0.14",
   "versions": [
+    {
+      "v": "1.0.14",
+      "date": "15-12-2026",
+      "title": "La torre se alza y la ruleta suena",
+      "changes": [
+        "Torre maldita: ahora sí aparece (antes nunca llegaba a alzarse) y sale de la tierra animada como el monumento de las criptas; al ganar o perder se hunde igual.",
+        "Torre maldita: pisos sin agujeros, luz en todas las salas y no nacen monstruos dentro (los creepers ya no la rompen). Al vencer al Rey Esqueleto, los círculos verdes de cada piso te sacan de la torre.",
+        "Ya no quedan decoraciones flotando cuando la torre se hunde.",
+        "Ruleta del castigo: música propia que se frena y se apaga con la ruleta, clics, redoble y golpe final; luces, brillo y una tarjeta del resultado. Mensajes del chat y panel de castigos más bonitos.",
+        "Comandos de admin: /castigos ruleta, detener, activar, tiempo, pausa, reanudar, descanso e historial (/castigos ayuda).",
+        "El cuchillo infundido de sangre (y otras armas de Epic Fight Dawnday) ya no se dibuja lejos del cuerpo en la segunda mano."
+      ]
+    },
     {
       "v": "1.0.13",
       "date": "15-12-2026",
