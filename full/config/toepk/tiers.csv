@@ -2020,6 +2020,7 @@ tier,kind,item
 5,WEAPON,toepk:forest_staff
 5,WEAPON,toepk:gear_sword
 5,WEAPON,toepk:holy_hammer
+5,WEAPON,toepk:mystic_card
 5,WEAPON,toepk:steam_fist
 5,WEAPON,toepk:thunder_katana
 5,WEAPON,woc_remastered:zweiender
@@ -2227,7 +2228,6 @@ tier,kind,item
 6,MAGIC,irons_spellbooks:staff_of_the_nines
 6,MAGIC,project_babylon_weapons:dragonsteel_staff
 6,MAGIC,project_babylon_weapons:ethereal_staff
-6,MAGIC,toepk:mystic_card
 6,MAGIC,traveloptics:the_diamantic_archive
 6,RANGED,cataclysm:cursed_bow
 6,RANGED,olympusmythology:bow_of_artemis

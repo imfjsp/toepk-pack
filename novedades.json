@@ -1,639 +1,654 @@
 {
-  "latest": "1.0.23",
-  "versions": [
-    {
-      "v": "1.0.23",
-      "date": "17-12-2026",
-      "title": "Armas de clase más fuertes y con movimientos nuevos",
-      "changes": [
-        "Las armas de clase pegan más fuerte (alrededor de un 35 % más; los arcos y los bastones también suben).",
-        "El arma de clase se entrega una sola vez al llegar al nivel 5 y sube de grado sola al nivel 20 y al 40 (o antes, con los rangos de tus técnicas).",
-        "Está ligada a ti: vuelve contigo al morir, el fuego, la lava y las explosiones no la destruyen y si cae al vacío regresa a tus manos. Si aun así la pierdes, recupérala en Técnicas: gratis una vez al día (la copia vieja se deshace).",
-        "Movimientos nuevos de Epic Fight: Mandoble con el gran espadón de Nightfall, Katana Llameante con Bloodlust, Katana del Trueno con Kusabimaru, Martillo Sagrado con Torment (WoM), Bastón Arcano con el bastón de WoM, Hoja del Crepúsculo con la daga ritual nocturna, Maza del Alba con Gloria y Bastón del Bosque con el bastón de batalla (Dawnday), Carta Mística con la hoja corta de Nightfall.",
-        "Fuera de verdad los destellos dorados que quedaban pegados a la cámara (solo se iban con F11)."
-      ]
-    },
-    {
-      "v": "1.0.22",
-      "date": "17-12-2026",
-      "title": "La luz del Wither de la grieta",
-      "changes": [
-        "Cuando un Wither sale de una grieta antes del evento final ya no oscurece el cielo: sobre la niebla morada eso hacía parpadear la luz y partía la pantalla en una mitad iluminada y otra normal.",
-        "Los rayos y ataduras de los jefes (y los cristales) se desvanecen junto a tu cámara en vez de taparte la pantalla."
-      ]
-    },
-    {
-      "v": "1.0.21",
-      "date": "17-12-2026",
-      "title": "Sin destellos dorados ni luz morada en la cara",
-      "changes": [
-        "Fuera los destellos dorados que giraban alrededor de quien lleva la armadura de oro bendito (Dungeons and Combat): llenaban la pantalla y bajaban los FPS.",
-        "Evento final: las luces de las grietas, los corazones y los rayos que unen todo con la Tormenta ya no tapan la pantalla de morado cuando pasan por tu cámara; se desvanecen al acercarse."
-      ]
-    },
-    {
-      "v": "1.0.20",
-      "date": "17-12-2026",
-      "title": "Mascotas que te levantan y menos destellos",
-      "changes": [
-        "La mascota a nivel 25 (Lazo eterno) ya te levanta cuando quedas derribado: antes desaparecía en cuanto caías.",
-        "Fuera los destellos y anillos de los efectos de poción alrededor de los jugadores (con la pasiva del Berserker no se iban nunca y bajaban los FPS).",
-        "Los sonidos de la grieta del vacío suenan bastante más bajo y no se escuchan desde tan lejos.",
-        "La luz que recorre los carteles holográficos ya no se sale del cartel.",
-        "El juego ya no se cierra si alguien tiene EMI instalado junto a JEI."
-      ]
-    },
-    {
-      "v": "1.0.19",
-      "date": "17-12-2026",
-      "title": "Menos lag en PCs modestos",
-      "changes": [
-        "El juego ya no llena el registro con miles de líneas por segundo cuando hay una tecla de Epic Fight sin asignar, ni con los mensajes de diagnóstico de los combos (ahora vienen apagados). En PCs lentos esto quitaba FPS, sobre todo al usar habilidades."
-      ]
-    },
-    {
-      "v": "1.0.18",
-      "date": "16-12-2026",
-      "title": "Más FPS con las habilidades",
-      "changes": [
-        "Los efectos de las técnicas de clase se dibujan mucho más livianos: solo los que ves (no los de atrás ni los lejanos), los más cercanos primero con un tope por cuadro, y agrupados para que la tarjeta gráfica trabaje menos.",
-        "Menos partículas a la vez en todas las instancias (límite más bajo), para que el juego no se trabe en peleas grandes.",
-        "Nuevo: Forgematica (Litematica para Forge) en todas las instancias, para planos de construcciones."
-      ]
-    },
-    {
-      "v": "1.0.17",
-      "date": "16-12-2026",
-      "title": "Torres en la superficie y ascensores",
-      "changes": [
-        "Torre maldita: el terreno se aplana antes de que salga (ya no queda enterrada) y busca lugares más planos.",
-        "Torre maldita: los monstruos aparecen solo en el piso al que llegas, siempre brillan y no se caen ni bajan de piso; se taparon huecos inalcanzables y las entradas de las escaleras.",
-        "Torre maldita: los círculos son ascensores: salta para subir y agáchate para bajar. Tras ganar, bajas piso a piso y sales desde el primero.",
-        "Mecha: ahora se puede cambiar la vista (detrás, cabina, de frente) mientras lo manejas.",
-        "Botín: las demás clases ya no reciben piezas de Create en las criptas ni de las criaturas de relojería; el ingeniero encuentra balas, cohetes y proyectiles para su mecha.",
-        "Ruleta del castigo: sonidos nuevos (música, clics, redoble, golpe final) y ya no suena girando cuando terminó."
-      ]
-    },
-    {
-      "v": "1.0.16",
-      "date": "16-12-2026",
-      "title": "Mascotas con camino y criptas por oleadas",
-      "changes": [
-        "Criptas: los enemigos llegan en oleadas de 2-3 hasta completar la sala (ya no se amontonan). El guardián de la llave brilla.",
-        "Criptas: estando en el suelo nada te hace daño; el intento solo se pierde cuando de verdad mueres.",
-        "Técnicas de clase (asesino y todas): mucho menos lag con muchos monstruos; los golpes ya no mandan decenas de efectos y sonidos a la vez.",
-        "Mascotas: niveles del 1 al 25 con un camino de etapas en el menú (más daño, vida y recarga), y al nivel 25 te levantan si caes.",
-        "Mascotas: botones de comportamiento y un interruptor para que recojan objetos o no, en el menú.",
-        "Hologramas: las letras ya no se ven rotas ni parpadean de lejos. La fuente avisa con un mensaje corto."
-      ]
-    },
-    {
-      "v": "1.0.15",
-      "date": "16-12-2026",
-      "title": "Volver a la cripta",
-      "changes": [
-        "Si alguien se desconecta dentro de una cripta y lo vuelven a traer (con /tp), regresa a la partida en vez de desaparecer.",
-        "Comando de admin /crypt traer <jugador>: trae a un jugador a tu lado dentro de la partida de cripta en la que estás."
-      ]
-    },
-    {
-      "v": "1.0.14",
-      "date": "15-12-2026",
-      "title": "La torre se alza y la ruleta suena",
-      "changes": [
-        "Torre maldita: ahora sí aparece (antes nunca llegaba a alzarse) y sale de la tierra animada como el monumento de las criptas; al ganar o perder se hunde igual.",
-        "Torre maldita: pisos sin agujeros, luz en todas las salas y no nacen monstruos dentro (los creepers ya no la rompen). Al vencer al Rey Esqueleto, los círculos verdes de cada piso te sacan de la torre.",
-        "Ya no quedan decoraciones flotando cuando la torre se hunde.",
-        "Ruleta del castigo: música propia que se frena y se apaga con la ruleta, clics, redoble y golpe final; luces, brillo y una tarjeta del resultado. Mensajes del chat y panel de castigos más bonitos.",
-        "Comandos de admin: /castigos ruleta, detener, activar, tiempo, pausa, reanudar, descanso e historial (/castigos ayuda).",
-        "El cuchillo infundido de sangre (y otras armas de Epic Fight Dawnday) ya no se dibuja lejos del cuerpo en la segunda mano."
-      ]
-    },
-    {
-      "v": "1.0.13",
-      "date": "15-12-2026",
-      "title": "La ruleta del castigo",
-      "changes": [
-        "Cada muerte hace girar la ruleta del castigo en la pantalla de todos: hordas, monstruos feroces, grietas, menos botín, exp a la mitad, corazones rotos, precios abusivos y más, durante 24 horas reales. /castigos muestra los activos.",
-        "Torre maldita: ahora sale a unos 500 bloques, nunca cerca del spawn ni de estructuras o construcciones; no se puede romper; flechas brillantes marcan la entrada y los círculos para subir; oleadas mucho más variadas y cofres de común a legendario.",
-        "Fuente de los deseos más grande, sin texto flotante en el medio y con un holograma que explica cómo usarla."
-      ]
-    },
-    {
-      "v": "1.0.12",
-      "date": "15-12-2026",
-      "title": "Arreglo del botón de actualizar",
-      "changes": [
-        "El botón del menú que busca actualizaciones ya no cierra el juego al pulsarlo."
-      ]
-    },
-    {
-      "v": "1.0.11",
-      "date": "15-12-2026",
-      "title": "La fuente ya no siempre cumple",
-      "changes": [
-        "Fuente de los deseos: la mayoría de los deseos no da nada; la moneda se hunde y la fuente se la queda.",
-        "Se cumple 1 de cada 4 deseos con cobre, 1 de cada 3 con plata y 1 de cada 2 con oro. Los premios siguen siendo los mismos.",
-        "El pozo se puede ganar igual que antes, aunque el deseo no se cumpla."
-      ]
-    },
-    {
-      "v": "1.0.10",
-      "date": "15-12-2026",
-      "title": "Deseos nuevos y botón de actualizar",
-      "changes": [
-        "Fuente de los deseos: una sola moneda por deseo (cobre, plata u oro) y luego descansa 30 minutos para ti.",
-        "Cada deseo siempre da algo: un efecto bueno por 30 minutos (prisa minera, fuerza, visión nocturna, velocidad, resistencia…), minerales, diamantes o una runa de T'O EPK. Con oro, mejores premios.",
-        "Lo que ganaste sale en el chat y en una tarjeta en pantalla.",
-        "Menú principal: al pulsar «Actualizado» busca actualizaciones al momento, con animación, y te dice si estás al día o si hay una versión nueva. El botón ya no se queda marcado."
-      ]
-    },
-    {
-      "v": "1.0.9",
-      "date": "15-12-2026",
-      "title": "La fuente de los deseos",
-      "changes": [
-        "La fuente grande del spawn es una fuente de los deseos: clic derecho con una moneda en la mano (Mayús: hasta 10) o tírala al agua.",
-        "Cada moneda es un deseo: una bendición de unos minutos (velocidad, suerte, fuerza…), monedas de vuelta x2 o x5, fichas del casino, experiencia o, muy rara vez, una llave de cofre. Mientras más vale la moneda, mejor la suerte.",
-        "Todas las monedas van al pozo de la fuente, y un deseo con suerte se lo lleva entero (se anuncia a todos).",
-        "20 deseos por día. Con /deseos ves el pozo, tus deseos de hoy y los más generosos."
-      ]
-    },
-    {
-      "v": "1.0.8",
-      "date": "15-12-2026",
-      "title": "Fuente grande",
-      "changes": [
-        "Nueva decoración: una fuente grande con agua animada (toepk:deco_fountain_6), para el spawn.",
-        "Mantiene todo lo de la 1.0.7: hologramas, precios iguales en el spawn, ofertas nuevas, taco prestado y apuestas."
-      ]
-    },
-    {
-      "v": "1.0.7",
-      "date": "15-12-2026",
-      "title": "Hologramas, comerciantes y apuestas",
-      "changes": [
-        "Editor de hologramas renovado: rueda de color con código hex, degradés de 2 a 4 colores sin saber códigos, iconos, subrayado y tachado, plantillas listas y 6 estilos de panel (oscuro, cristal, pergamino, neón, cinta o sin panel) con color de borde y de fondo a elección.",
-        "Los carteles de los comerciantes del spawn se ven limpios (sin la franja clara de arriba) y el herrero vuelve a tener el suyo.",
-        "Los tooltips de los menús de comerciantes ya no se salen de la pantalla.",
-        "Un mismo objeto cuesta lo mismo en todos los comerciantes del spawn.",
-        "Editor de comerciantes: elige qué cambia cada mañana (equipo, libros, hechizos, discos, tintes o tu propia lista de objetos), existencias sin límite y ordenar ofertas.",
-        "Las ofertas del día llegan con un recuadro nuevo en el chat y una tarjeta animada en pantalla.",
-        "Si eres nuevo en el servidor, apareces en el spawn al entrar. La marca del spawn en la brújula desaparece cuando ya lo visitaste.",
-        "Billar: al sentarte te prestan un taco, y se devuelve solo al dejar la mesa.",
-        "Apuestas en billar y Mino++: si te alejas de la mesa en plena partida tienes 20 segundos para volver; si no, pierdes lo apostado y lo gana el otro jugador."
-      ]
-    },
-    {
-      "v": "1.0.6",
-      "date": "15-12-2026",
-      "title": "Actualizar desde el juego",
-      "changes": [
-        "En el menú principal hay un botón que dice si tu juego está actualizado. Cuando sale una versión nueva dice «1 actualización · Actualizar».",
-        "Al pulsarlo, el juego se cierra, Prism lo actualiza y lo vuelve a abrir solo; si el servidor ya tiene la versión nueva, entras directo.",
-        "Si el servidor te rechaza por versión vieja, aparece «Actualizar y entrar».",
-        "Funciona en la instancia para amigos de Prism, en Windows."
-      ]
-    },
-    {
-      "v": "1.0.5",
-      "date": "15-12-2026",
-      "title": "Hogares, ofertas y un spawn con borde",
-      "changes": [
-        "Hogares: /sethome [nombre], /home [nombre], /homes y /delhome. Hasta 3 por jugador; ponerlos y viajar cuesta plata de la bóveda.",
-        "Días de ofertas: algunos días comerciantes del spawn venden con rebaja (20-50 %) y otros días las máquinas del casino pagan x2. Se anuncia en el chat y en pantalla; /promos muestra las de hoy.",
-        "El spawn tiene un borde rojo bajito: al cruzarlo te avisa dónde termina la zona protegida (afuera puedes romper y los mobs te atacan).",
-        "Billar: si te alejas de la mesa o te desconectas, te levantas solo para que otros jueguen (a mitad de partida cuenta como rendirse).",
-        "Quien no vio levantarse el spawn ve su cinemática al entrar al servidor, esté donde esté. Si se corta al salir, la ve la próxima vez.",
-        "Las notas de cada versión ya no salen en el chat al entrar: están en Novedades del menú.",
-        "Técnicas: si el servidor no deja subir un rango, ahora dice por qué en el mismo menú, y el precio y la bóveda que muestra son los del servidor."
-      ]
-    },
-    {
-      "v": "1.0.4",
-      "date": "15-12-2026",
-      "title": "Arreglos de las criptas",
-      "changes": [
-        "Los cofres con llave (raros, épicos y legendarios) vuelven a aparecer en las criptas: cada expedición sortea los suyos. Antes solo los tenía la primera vez que se armaba la cripta, pero sus llaves seguían saliendo.",
-        "En las criptas los cofres con llave salen un poco más seguido.",
-        "El monumento siempre se levanta al acercarte a la marca del mapa: si no hay suelo seco y llano cerca, busca más lejos y, si aun así no hay, sale frente a ti. Si ya hay uno levantado ahí, se usa ese."
-      ]
-    },
-    {
-      "v": "1.0.3",
-      "date": "15-12-2026",
-      "title": "Adiós al estudio de hechizos",
-      "changes": [
-        "Se quitó Unraveling the Spells: ya no hay que estudiar hechizos en el Atril mágico ni juntar pergaminos cifrados.",
-        "Todos los hechizos vuelven a estar aprendidos desde el principio: con el pergamino y la mesa de inscripción los pones en tu libro.",
-        "Se quitaron de la wiki las guías del estudio de hechizos y los pergaminos cifrados del mercader, las bolsas y los cofres."
-      ]
-    },
-    {
-      "v": "1.0.2",
-      "date": "14-12-2026",
-      "title": "Runas con tope y criptas con mejor botín",
-      "changes": [
-        "Runas: como máximo 3 de robo de vida y 6 de cada una de las demás por pieza. Las armas y armaduras que tenían más se ajustan solas.",
-        "Las runas de un objeto ahora se leen como texto con su icono: «Robo de vida: +10.8%», «Daño: +4.1», etc., con puntitos de cuántas lleva.",
-        "Los cofres de las criptas son mucho más variados: materiales (también de Project Babylon, Dungeons and Combat y Create), pergaminos de hechizos y tintas, artefactos y reliquias, tótems, experiencia y piezas de Create (los ingenieros encuentran más).",
-        "En las criptas de Abismo y Obsidiana salen materiales de Nightfall.",
-        "Muy de vez en cuando, un arma de Dungeons and Combat, Project Babylon, Simply Swords o Weapons of Miracles, encantada y con runas puestas.",
-        "La armadura de clase ya no sale en cada cofre, y se acabaron los cofres con el botín del fuerte (las mismas armaduras de hierro).",
-        "Las armas de Project Babylon ya no muestran la descripción fuera de la ventana del objeto."
-      ]
-    },
-    {
-      "v": "1.0.1",
-      "date": "14-12-2026",
-      "title": "Tres torres malditas",
-      "changes": [
-        "La Torre maldita ahora es una de tres torres, al azar: la Torre Arcana, la Torre Gótica y la Torre del Reloj Astral. Son mucho más grandes, con salas amplias para pelear.",
-        "Se entra por el círculo de fuego azul de la puerta. En cada piso despejado, el círculo de obsidiana te sube al siguiente (agachado, bajas).",
-        "El Rey Esqueleto ahora espera en la cima con su guardia.",
-        "Página de la wiki actualizada: Torre maldita."
-      ]
-    },
-    {
-      "v": "1.0.0",
-      "date": "14-12-2026",
-      "title": "Nuevo evento: la Torre maldita",
-      "changes": [
-        "Nuevo evento de día: una torre maldita surge de la tierra cerca de un jugador.",
-        "Cinco pisos con su propia oleada y un capitán brillante; cada piso despejado deja un cofre para cada uno.",
-        "El círculo del centro de un piso despejado te sube al siguiente; agachado sobre él bajas.",
-        "En la cima espera el Rey Esqueleto. Si un compañero muere, la maldición arrastra al grupo un piso abajo.",
-        "Tras la victoria la torre se derrumba a los 2 minutos y la tierra queda como estaba.",
-        "Página nueva en la wiki: Torre maldita."
-      ]
-    },
-    {
-      "v": "0.99.9",
-      "date": "13-12-2026",
-      "title": "Grieta del Vacío más justa",
-      "changes": [
-        "Salen menos criaturas de la Grieta del Vacío: como máximo 6 a la vez si estás solo (8 con dos jugadores, hasta 12) y nunca más de 6 por oleada.",
-        "Las oleadas llegan más espaciadas (cada 20 a 35 segundos) y romper un ancla ya no suelta una oleada extra encima de las que hay.",
-        "Sus criaturas pegan cerca de un tercio menos y tienen algo menos de vida; las potenciadas son menos frecuentes y un poco más débiles.",
-        "Mientras pelea el Señor de la Grieta solo lo acompañan hasta 3 criaturas.",
-        "Ya no siguen saliendo criaturas cuando algunas se alejan de la grieta."
-      ]
-    },
-    {
-      "v": "0.99.8",
-      "date": "13-12-2026",
-      "title": "Armas de Cataclysm: combos en el servidor",
-      "changes": [
-        "Arreglado: en el servidor las armas de Cataclysm (y otras con combos de teclas) daban uno o dos golpes y después dejaban de atacar. Tu juego perdía la cuenta de en qué parte del combo ibas, porque el servidor y tu juego numeraban distinto los pasos de cada combo."
-      ]
-    },
-    {
-      "v": "0.99.7",
-      "date": "13-12-2026",
-      "title": "Diagnóstico de las armas de Cataclysm",
-      "changes": [
-        "Tu juego anota en su registro qué combos manda al servidor, para encontrar por qué las armas de Cataclysm no golpean."
-      ]
-    },
-    {
-      "v": "0.99.6",
-      "date": "13-12-2026",
-      "title": "Fichas del casino en 3D",
-      "changes": [
-        "Las fichas del casino (1, 5, 25, 100, 500 y 1000) ahora son modelos 3D, con su valor en la cara.",
-        "Cuando juntas varias fichas del mismo valor se ven como una pila."
-      ]
-    },
-    {
-      "v": "0.99.5",
-      "date": "13-12-2026",
-      "title": "Armas de Cataclysm en el servidor",
-      "changes": [
-        "Arreglado: las armas de Cataclysm (y otros combos de teclas) no golpeaban en el servidor. El servidor y tu juego numeraban distinto las teclas del combo, así que el servidor no entendía qué tecla apretabas.",
-        "Las peticiones de combo vacías ya no llenan el registro del servidor de errores."
-      ]
-    },
-    {
-      "v": "0.99.4",
-      "date": "13-12-2026",
-      "title": "Desarmar mechas con la llave inglesa",
-      "changes": [
-        "La llave inglesa de Create desarma tu mecha: cada clic derecho saca una pieza y, al final, recoges el chasis.",
-        "Shift + clic derecho con la llave inglesa lo desarma entero de una vez.",
-        "El chasis guarda el mecha para transportarlo: mejoras, vapor, munición, integridad y su llave de arranque.",
-        "Al volver a montarle las piezas queda tal como estaba, y tu llave de siempre sigue sirviendo.",
-        "Desarmarlo con la llave de arranque (Shift + clic derecho) también guarda todo en el chasis."
-      ]
-    },
-    {
-      "v": "0.99.3",
-      "date": "13-12-2026",
-      "title": "Íconos limpios en las descripciones",
-      "changes": [
-        "Los íconos de las descripciones ya no tienen el cuadro de fondo ni el borde gris: solo el dibujo, del mismo tamaño.",
-        "Las teclas CTRL, ALT y SHIFT de la tarjeta ya no tienen fondo: solo su contorno.",
-        "Nuevo aviso SHIFT «Más» en los objetos que muestran más información con Mayús.",
-        "Arreglado: salían dos separadores seguidos en objetos sin descripción.",
-        "Diagnóstico más preciso para las armas de Cataclysm que no golpean en el servidor."
-      ]
-    },
-    {
-      "v": "0.99.2",
-      "date": "13-12-2026",
-      "title": "Descripciones nuevas, vanish que dura y cofre de admins",
-      "changes": [
-        "Descripciones de objetos rehechas al estilo Simply Tooltips: tarjeta con marco del color del tier, el objeto en un rombo, etiquetas de tier y tipo, y separadores.",
-        "Todos los iconos son del pack de íconos del servidor y del mismo tamaño; durabilidad, maestría y comida van en barras, y las runas en 8 puntitos.",
-        "Teclas dibujadas para la tarjeta: Ctrl con la lupa abre la descripción completa, Alt muestra lo avanzado, y las tarjetas largas se bajan con la rueda del ratón.",
-        "Arreglado: los atributos de armaduras y accesorios salían sin número.",
-        "El vanish se mantiene al salir y entrar, y desde la consola se puede poner vanish a alguien antes de que entre (/vanish <nombre>).",
-        "Nuevo /cofreadmin: un cofre compartido de admins con 6 páginas que se guarda con el mundo.",
-        "Los jefes de los eventos del mundo tienen un poco más de vida (+25 %) y daño (+15 %)."
-      ]
-    },
-    {
-      "v": "0.99.1",
-      "date": "13-12-2026",
-      "title": "Criptas con PlayerRevive",
-      "changes": [
-        "Caer en una cripta ahora funciona igual que en el mundo normal: te desangras con PlayerRevive y un compañero te revive con los controles de siempre.",
-        "Solo si nadie te revive (o te rindes) pierdes el intento y quedas como fantasma.",
-        "Mientras te desangras en una cripta, los monstruos te dejan en paz y la lava o el vacío no te rematan.",
-        "Si todo el grupo queda en el suelo, a los 5 segundos se desangran todos y la sala vuelve a empezar.",
-        "Ganar la sala o matar al jefe revive también a los que se estaban desangrando."
-      ]
-    },
-    {
-      "v": "0.99.0",
-      "date": "13-12-2026",
-      "title": "Runas sin límite, descripciones nuevas y caídos en las criptas",
-      "changes": [
-        "Hasta 8 runas de cada tipo por pieza: cada una cuesta más experiencia en el yunque y suma un poco menos que la anterior.",
-        "Descripciones de objetos rehechas: atributos en dos columnas con iconos, durabilidad en barra, runas con su icono y cantidad, encantamientos juntos y la descripción tras Shift.",
-        "En las criptas ya no te vuelves espectador al instante: quedas tirado en el suelo y un compañero agachado a tu lado te levanta. Si nadie llega (o te rindes con Mayús), pierdes el intento.",
-        "Si todo el grupo queda en el suelo, la sala vuelve a empezar sin errores.",
-        "Las armaduras, escudos y artefactos ya no cuentan como armas para las maestrías.",
-        "Los eventos que hace tiempo no salen tienen más probabilidad, así aparecen todos (grietas, asedios, cofres del cielo...)."
-      ]
-    },
-    {
-      "v": "0.98.0",
-      "date": "13-12-2026",
-      "title": "Subir cuesta de nuevo",
-      "changes": [
-        "El renacer multiplica la experiencia hasta x8 y no más. Quienes estaban por encima de x8 vuelven a x2.",
-        "Renacer pide además una cripta completada desde el último renacer, 30 de oro por cada renacimiento y 48 horas de espera entre uno y otro.",
-        "Los monstruos se miden con tu poder real: cada renacimiento cuenta como 15 niveles más.",
-        "Del nivel 30 al 50 cada nivel cuesta más, hasta el doble.",
-        "Los jefes y los monstruos de las criptas dan bastante menos experiencia, y ninguna muerte, cofre o recompensa da más de medio nivel de una vez.",
-        "Los pergaminos, tomos y la recompensa de las criptas ya no se multiplican por el renacer.",
-        "Matar el mismo monstruo una y otra vez en el mismo lugar da cada vez menos experiencia.",
-        "Cofres de las criptas más moderados (menos tiradas, menos pergaminos de experiencia y menos diamantes) y el botín del jefe se reparte entre el grupo en vez de copiarse para cada uno.",
-        "Para los admins: el panel permite bajar la experiencia hasta 25 % (el servidor queda en 50 %) y muestra de dónde sale la experiencia de cada jugador."
-      ]
-    },
-    {
-      "v": "0.97.1",
-      "date": "12-12-2026",
-      "title": "Spawn protegido y cinemática de cerca",
-      "changes": [
-        "El spawn y su obra están protegidos: no se rompen ni se queman, no nacen ni entran monstruos y a sus NPC no se les puede hacer daño.",
-        "La obra queda centrada sobre el terreno aplanado.",
-        "Al terminar, el terreno aplanado de alrededor desaparece y la tierra se adapta a la forma del spawn, sin borde ni escalón.",
-        "El suelo del spawn sale tal cual se guardó: sin tierra encima y sin NPC enterrados.",
-        "La cinemática de construcción es más corta y se ve de cerca, con música y sonidos de obra; la cámara sube sola por encima de árboles y cerros.",
-        "Para los admins: /hub pulir arregla un spawn ya construido."
-      ]
-    },
-    {
-      "v": "0.97.0",
-      "date": "12-12-2026",
-      "title": "Criptas con intentos y entrada sin congelones",
-      "changes": [
-        "Criptas con 3 intentos por jugador: si caes no mueres, quedas como fantasma hasta que tu grupo gane la sala; si cae todo el grupo, esa sala vuelve a empezar (los cofres no se rellenan).",
-        "Al quedarte sin intentos sales a la entrada de la cripta con todo tu inventario y la armadura puesta (solo pierdes la vida).",
-        "Los minijefes de las criptas (Kobolediator, Wadjet, Golem del End y otros) ya no salen dormidos: se mueven, pegan y reciben daño.",
-        "El guardián de la llave ya no se aleja de su sitio y el marcador lo sigue; los marcadores de meteoritos y jefes errantes apuntan justo al centro.",
-        "Al renacer conservas lo de tus clases anteriores: un ex ingeniero sigue manejando mechas y fabricando su equipo, y las armas de clase siguen siendo tuyas.",
-        "Entrar al servidor congela mucho menos (las recetas de JEI de Iron's Spells se recortaron) y el servidor ya no echa a quien tarda en cargar.",
-        "Las criptas se construyen sin trabar el servidor y varios errores que podían botarlo ahora solo se anotan.",
-        "El spawn se construye en trozos grandes entre humo, la cinemática se ve completa y se asienta al nivel del suelo."
-      ]
-    },
-    {
-      "v": "0.96.0",
-      "date": "12-12-2026",
-      "title": "Caja del casino y spawn con vida",
-      "changes": [
-        "El cajero del casino tiene su propia caja: arma tu pedido de fichas con un clic (o los botones rápidos) y paga con la bolsa o la bóveda.",
-        "En la caja también cobras tus fichas a la bolsa o directo a la bóveda, cambias una ficha grande por chicas o las agrupas en las más grandes.",
-        "El spawn se llena de efectos: luciérnagas, auroras, anillos de runas, haces de luz, pétalos, nieve, fuegos artificiales y más.",
-        "Para los admins: /npc para poner comerciantes con una galería y editar sus tradeos en el juego, editor visual de hologramas (/holo) y de efectos (/efecto)."
-      ]
-    },
-    {
-      "v": "0.95.2",
-      "date": "12-12-2026",
-      "title": "Más tienda en el spawn",
-      "changes": [
-        "El Rey vende tótems y objetos de vidas; la Encantadora, pergaminos y experiencia; el Alquimista, hechizos.",
-        "El Herrero y el Armero venden materiales y telas de Project Babylon; el Buhonero, utilidades y hasta élitros."
-      ]
-    },
-    {
-      "v": "0.95.1",
-      "date": "12-12-2026",
-      "title": "Comerciantes del spawn",
-      "changes": [
-        "15 comerciantes nuevos para el spawn, cada uno con su modelo y su tienda: herrero, armero, arquera, minero, leñador, granjera, encantadora, alquimista, tabernero, cocinero, cazador, polvorista, buhonero, bufón y rey.",
-        "Suben de nivel con cada intercambio y reponen cada mañana; algunas cosas cambian al reponer."
-      ]
-    },
-    {
-      "v": "0.95.0",
-      "date": "12-12-2026",
-      "title": "El spawn de todos",
-      "changes": [
-        "Se viene el spawn del servidor: una obra cercada que los jugadores terminan aportando materiales (clic derecho desde el borde).",
-        "Cerca del borde aparece el recuadro de materiales faltantes; cada aporte suma y se ve volar a la obra.",
-        "Cuando se completa, la obra se desarma y el spawn se levanta por partes, con cinemática; quienes aportaron reciben recompensas.",
-        "/spawn te lleva a la obra (y al spawn cuando esté terminado). Aparece en la brújula al terminarse.",
-        "Hologramas animados para el servidor, y al entrar a un parche nuevo te llegan sus novedades por el chat."
-      ]
-    },
-    {
-      "v": "0.94.1",
-      "date": "12-12-2026",
-      "title": "Cajero del casino",
-      "changes": [
-        "El cajero del casino ahora tiene su propio aspecto: crupier de traje."
-      ]
-    },
-    {
-      "v": "0.94.0",
-      "date": "12-12-2026",
-      "title": "Casino MineVegas",
-      "changes": [
-        "El casino ahora es MineVegas Casino: ruleta, tragamonedas, blackjack, póker, bacará, rueda de la fortuna, Plinko y carrera de patos.",
-        "Las fichas ahora son items (de 1, 5, 25, 100, 500 y 1000) y se apuestan en todas sus máquinas. Si tenías fichas, al entrar te llegan al inventario.",
-        "El cajero del casino (un NPC) cambia monedas por fichas y fichas por monedas: 1 ficha = 1 moneda de plata.",
-        "Las pantallas de MineVegas vienen en rojo y dorado, como el casino de T'O EPK (se puede apagar en Ajustes > Apuestas).",
-        "Se quitó el casino anterior con sus máquinas y decoraciones; las que estaban puestas desaparecen solas.",
-        "Nueva mod Easy NPC, para los NPCs del servidor."
-      ]
-    },
-    {
-      "v": "0.93.4",
-      "date": "11-12-2026",
-      "title": "Casino pulido",
-      "changes": [
-        "Sonidos del casino rehechos: fichas, cartas, dados y botones con un clic más nítido.",
-        "Tragamonedas: suenan los rodillos al girar, cada rodillo al frenar, la tensión del último y un sonido distinto al ganar o perder.",
-        "Ya te puedes sentar en las sillas, butacas y sofás del casino (clic derecho; agáchate para levantarte).",
-        "Si cierras un juego con una apuesta en curso, el chat te dice el resultado: la ronda ya se jugó y el premio se paga igual.",
-        "La Triple 7 ya no tiene huecos en blanco en los rodillos.",
-        "Arreglados el título repetido de la caja y los iconos gigantes del inventario creativo.",
-        "Quitadas la ruleta pequeña y la mesita con mantel (queda la mesa de ruleta grande)."
-      ]
-    },
-    {
-      "v": "0.93.3",
-      "date": "11-12-2026",
-      "title": "Estabilidad",
-      "changes": [
-        "Si un monstruo, jefe o bloque da un error al actualizarse, el servidor lo anota y sigue en vez de cerrarse.",
-        "Arreglados varios fallos que podían cerrar el servidor: al terminar portales y eventos, con el sangrado de las mascotas y con la jaula del mago."
-      ]
-    },
-    {
-      "v": "0.93.2",
-      "date": "11-12-2026",
-      "title": "Arreglo",
-      "changes": [
-        "Arreglado el cierre del servidor al matar al Señor de la Escarcha con espinas o daño reflejado mientras salían sus ondas de hielo."
-      ]
-    },
-    {
-      "v": "0.93.1",
-      "date": "11-12-2026",
-      "title": "Armas de clase",
-      "changes": [
-        "El arma de tu clase (Katana del Trueno, Mandoble Brutal, Arco del Vendaval...) se puede usar desde el nivel 1.",
-        "Las demás clases no pueden usarla: el candado y la descripción lo indican."
-      ]
-    },
-    {
-      "v": "0.93.0",
-      "date": "11-12-2026",
-      "title": "Casino",
-      "changes": [
-        "Llega el casino: mesas de ruleta, blackjack y dados, bacará, rueda de la fortuna y 7 tragamonedas distintas.",
-        "Clic derecho en una máquina o mesa para jugar. Cada juego tiene su botón «?» con las reglas y los pagos.",
-        "Las fichas se compran y se cobran en la Caja con tus monedas (1 ficha = 1 plata).",
-        "Las piezas del casino solo las puede quitar un admin."
-      ]
-    },
-    {
-      "v": "0.92.1",
-      "date": "11-12-2026",
-      "title": "Memoria",
-      "changes": [
-        "Si tu PC tiene RAM de sobra pero el juego usa poca, el menú te avisa cómo darle más (evita los congelones cada tantos segundos).",
-        "La interfaz dibuja sus círculos con menos trabajo."
-      ]
-    },
-    {
-      "v": "0.92.0",
-      "date": "11-12-2026",
-      "title": "Definitivas a la vista",
-      "changes": [
-        "El buscador de recetas ahora es JEI (antes EMI).",
-        "Al usar tu definitiva en primera persona, la cámara se aleja para que veas su animación y luego vuelve.",
-        "Se corrigieron dos animaciones del Mago que no se veían.",
-        "Las chispas amarillas de la absorción ya no te tapan la pantalla.",
-        "El menú multijugador muestra cuánto falta para que el servidor se apague si no hay nadie.",
-        "El servidor se apaga a los 10 minutos sin jugadores.",
-        "La barra de la araña mecánica solo aparece cuando estás cerca de ella.",
-        "El aviso de dormir y los anuncios ya no tapan la brújula."
-      ]
-    },
-    {
-      "v": "0.91.0",
-      "date": "11-12-2026",
-      "title": "Marca de muerte, cuerpos perdidos y más",
-      "changes": [
-        "Una calavera en la brújula te lleva al lugar donde moriste; se va cuando llegas.",
-        "Si tu cuerpo se pierde (vacío, lava o un error), el chat te deja recuperarlo con monedas o avisar a un admin.",
-        "Los demás jugadores se ven en el minimapa.",
-        "La bóveda se abre con clic derecho teniéndola en la mano.",
-        "El pergamino de volver a la cama ya no te tira al vacío.",
-        "Los días de evento, el mundo avisa que algo extraño podría ocurrir.",
-        "Anuncios de los admins más vistosos, y estas notas en el menú."
-      ]
-    },
-    {
-      "v": "0.90.0",
-      "date": "11-12-2026",
-      "title": "Medallas",
-      "changes": [
-        "30 medallas por jefes, horas jugadas, oro, pesca, exploración y más.",
-        "Hasta 3 se ven junto a tu nombre en el chat; pasa el cursor para ver de qué son.",
-        "Usa /medallas para verlas y elegir cuáles mostrar."
-      ]
-    },
-    {
-      "v": "0.89.5",
-      "date": "11-12-2026",
-      "title": "Entradas y salidas",
-      "changes": [
-        "Mensajes nuevos cuando alguien entra o sale del servidor, con los jugadores en línea.",
-        "La primera vez que alguien entra, todos le dan la bienvenida."
-      ]
-    },
-    {
-      "v": "0.89.3",
-      "date": "10-12-2026",
-      "title": "Jefes más justos",
-      "changes": [
-        "Todos los que pelean contra un jefe reciben su bolsa de clase.",
-        "La experiencia del jefe se reparte según el daño que hizo cada uno.",
-        "El daño de tus mascotas, mechas y flechas cuenta como tuyo."
-      ]
-    },
-    {
-      "v": "0.89.2",
-      "date": "10-12-2026",
-      "title": "Música épica",
-      "changes": [
-        "En los menús suena el tema de Aquamirae."
-      ]
-    },
-    {
-      "v": "0.89.0",
-      "date": "10-12-2026",
-      "title": "Gráfica dedicada",
-      "changes": [
-        "En Windows, si el juego usa la gráfica integrada y tienes una dedicada, se configura solo y te pide reiniciar."
-      ]
-    },
-    {
-      "v": "0.88.9",
-      "date": "10-12-2026",
-      "title": "Menú multijugador",
-      "changes": [
-        "El menú del servidor es más fluido y más claro.",
-        "Puedes encender el servidor desde el juego si está apagado."
-      ]
-    },
-    {
-      "v": "0.88.8",
-      "date": "10-12-2026",
-      "title": "Botín por clase",
-      "changes": [
-        "Las bolsas de clase traen materiales útiles de tu clase, sin armas ni armaduras.",
-        "Los mobs con rango sueltan bolsas de tu clase.",
-        "Subir de nivel es un poco más lento."
-      ]
-    }
-  ]
+ "latest": "1.0.24",
+ "versions": [
+  {
+   "v": "1.0.24",
+   "date": "17-12-2026",
+   "title": "Siete sets legendarios y monstruos que se adaptan a tu equipo",
+   "changes": [
+    "Siete sets nuevos de armas, herramientas y armaduras: Acero Sombrío, Azur, Protocolo, Llama Azul, Cazador de Sombras, Filo Demoníaco y Necros (tier VI y VII). Con texturas animadas, movimientos de Epic Fight según el tipo de arma, casco 3D y alas en la espalda con el set completo.",
+    "Cada set tiene un bonus con 2 piezas y un poder propio con las 4 (olas, escudo de energía, llama azul, esquiva de sombras, ira demoníaca, cosecha de almas…). Con el set completo, sus armas pegan un 15 % más.",
+    "Se fabrican con el sello de su set (materiales de jefes; los de tier VII llevan estrella del Nether). Mira las recetas en JEI.",
+    "Los monstruos y todos los jefes ahora miran el equipo de quien tienen cerca: más armadura = pegan más fuerte; más daño = más vida. También son algo más rápidos y firmes. Los jefes escalan más y crecen si llegan jugadores más fuertes.",
+    "Al levantarte del suelo tienes 5 segundos de inmunidad para reaccionar.",
+    "Los jefes ya no muestran el texto «se enfurece»: solo se oye.",
+    "Como mucho 5 castigos de la ruleta a la vez.",
+    "El plinko del casino paga menos (x8, x2, x1,25, x0,5 y x0,25) y ya no paga doble en los días de casino."
+   ]
+  },
+  {
+   "v": "1.0.23",
+   "date": "17-12-2026",
+   "title": "Armas de clase más fuertes y con movimientos nuevos",
+   "changes": [
+    "Las armas de clase pegan más fuerte (alrededor de un 35 % más; los arcos y los bastones también suben).",
+    "El arma de clase se entrega una sola vez al llegar al nivel 5 y sube de grado sola al nivel 20 y al 40 (o antes, con los rangos de tus técnicas).",
+    "Está ligada a ti: vuelve contigo al morir, el fuego, la lava y las explosiones no la destruyen y si cae al vacío regresa a tus manos. Si aun así la pierdes, recupérala en Técnicas: gratis una vez al día (la copia vieja se deshace).",
+    "Movimientos nuevos de Epic Fight: Mandoble con el gran espadón de Nightfall, Katana Llameante con Bloodlust, Katana del Trueno con Kusabimaru, Martillo Sagrado con Torment (WoM), Bastón Arcano con el bastón de WoM, Hoja del Crepúsculo con la daga ritual nocturna, Maza del Alba con Gloria y Bastón del Bosque con el bastón de batalla (Dawnday), Carta Mística con la hoja corta de Nightfall.",
+    "Fuera de verdad los destellos dorados que quedaban pegados a la cámara (solo se iban con F11)."
+   ]
+  },
+  {
+   "v": "1.0.22",
+   "date": "17-12-2026",
+   "title": "La luz del Wither de la grieta",
+   "changes": [
+    "Cuando un Wither sale de una grieta antes del evento final ya no oscurece el cielo: sobre la niebla morada eso hacía parpadear la luz y partía la pantalla en una mitad iluminada y otra normal.",
+    "Los rayos y ataduras de los jefes (y los cristales) se desvanecen junto a tu cámara en vez de taparte la pantalla."
+   ]
+  },
+  {
+   "v": "1.0.21",
+   "date": "17-12-2026",
+   "title": "Sin destellos dorados ni luz morada en la cara",
+   "changes": [
+    "Fuera los destellos dorados que giraban alrededor de quien lleva la armadura de oro bendito (Dungeons and Combat): llenaban la pantalla y bajaban los FPS.",
+    "Evento final: las luces de las grietas, los corazones y los rayos que unen todo con la Tormenta ya no tapan la pantalla de morado cuando pasan por tu cámara; se desvanecen al acercarse."
+   ]
+  },
+  {
+   "v": "1.0.20",
+   "date": "17-12-2026",
+   "title": "Mascotas que te levantan y menos destellos",
+   "changes": [
+    "La mascota a nivel 25 (Lazo eterno) ya te levanta cuando quedas derribado: antes desaparecía en cuanto caías.",
+    "Fuera los destellos y anillos de los efectos de poción alrededor de los jugadores (con la pasiva del Berserker no se iban nunca y bajaban los FPS).",
+    "Los sonidos de la grieta del vacío suenan bastante más bajo y no se escuchan desde tan lejos.",
+    "La luz que recorre los carteles holográficos ya no se sale del cartel.",
+    "El juego ya no se cierra si alguien tiene EMI instalado junto a JEI."
+   ]
+  },
+  {
+   "v": "1.0.19",
+   "date": "17-12-2026",
+   "title": "Menos lag en PCs modestos",
+   "changes": [
+    "El juego ya no llena el registro con miles de líneas por segundo cuando hay una tecla de Epic Fight sin asignar, ni con los mensajes de diagnóstico de los combos (ahora vienen apagados). En PCs lentos esto quitaba FPS, sobre todo al usar habilidades."
+   ]
+  },
+  {
+   "v": "1.0.18",
+   "date": "16-12-2026",
+   "title": "Más FPS con las habilidades",
+   "changes": [
+    "Los efectos de las técnicas de clase se dibujan mucho más livianos: solo los que ves (no los de atrás ni los lejanos), los más cercanos primero con un tope por cuadro, y agrupados para que la tarjeta gráfica trabaje menos.",
+    "Menos partículas a la vez en todas las instancias (límite más bajo), para que el juego no se trabe en peleas grandes.",
+    "Nuevo: Forgematica (Litematica para Forge) en todas las instancias, para planos de construcciones."
+   ]
+  },
+  {
+   "v": "1.0.17",
+   "date": "16-12-2026",
+   "title": "Torres en la superficie y ascensores",
+   "changes": [
+    "Torre maldita: el terreno se aplana antes de que salga (ya no queda enterrada) y busca lugares más planos.",
+    "Torre maldita: los monstruos aparecen solo en el piso al que llegas, siempre brillan y no se caen ni bajan de piso; se taparon huecos inalcanzables y las entradas de las escaleras.",
+    "Torre maldita: los círculos son ascensores: salta para subir y agáchate para bajar. Tras ganar, bajas piso a piso y sales desde el primero.",
+    "Mecha: ahora se puede cambiar la vista (detrás, cabina, de frente) mientras lo manejas.",
+    "Botín: las demás clases ya no reciben piezas de Create en las criptas ni de las criaturas de relojería; el ingeniero encuentra balas, cohetes y proyectiles para su mecha.",
+    "Ruleta del castigo: sonidos nuevos (música, clics, redoble, golpe final) y ya no suena girando cuando terminó."
+   ]
+  },
+  {
+   "v": "1.0.16",
+   "date": "16-12-2026",
+   "title": "Mascotas con camino y criptas por oleadas",
+   "changes": [
+    "Criptas: los enemigos llegan en oleadas de 2-3 hasta completar la sala (ya no se amontonan). El guardián de la llave brilla.",
+    "Criptas: estando en el suelo nada te hace daño; el intento solo se pierde cuando de verdad mueres.",
+    "Técnicas de clase (asesino y todas): mucho menos lag con muchos monstruos; los golpes ya no mandan decenas de efectos y sonidos a la vez.",
+    "Mascotas: niveles del 1 al 25 con un camino de etapas en el menú (más daño, vida y recarga), y al nivel 25 te levantan si caes.",
+    "Mascotas: botones de comportamiento y un interruptor para que recojan objetos o no, en el menú.",
+    "Hologramas: las letras ya no se ven rotas ni parpadean de lejos. La fuente avisa con un mensaje corto."
+   ]
+  },
+  {
+   "v": "1.0.15",
+   "date": "16-12-2026",
+   "title": "Volver a la cripta",
+   "changes": [
+    "Si alguien se desconecta dentro de una cripta y lo vuelven a traer (con /tp), regresa a la partida en vez de desaparecer.",
+    "Comando de admin /crypt traer <jugador>: trae a un jugador a tu lado dentro de la partida de cripta en la que estás."
+   ]
+  },
+  {
+   "v": "1.0.14",
+   "date": "15-12-2026",
+   "title": "La torre se alza y la ruleta suena",
+   "changes": [
+    "Torre maldita: ahora sí aparece (antes nunca llegaba a alzarse) y sale de la tierra animada como el monumento de las criptas; al ganar o perder se hunde igual.",
+    "Torre maldita: pisos sin agujeros, luz en todas las salas y no nacen monstruos dentro (los creepers ya no la rompen). Al vencer al Rey Esqueleto, los círculos verdes de cada piso te sacan de la torre.",
+    "Ya no quedan decoraciones flotando cuando la torre se hunde.",
+    "Ruleta del castigo: música propia que se frena y se apaga con la ruleta, clics, redoble y golpe final; luces, brillo y una tarjeta del resultado. Mensajes del chat y panel de castigos más bonitos.",
+    "Comandos de admin: /castigos ruleta, detener, activar, tiempo, pausa, reanudar, descanso e historial (/castigos ayuda).",
+    "El cuchillo infundido de sangre (y otras armas de Epic Fight Dawnday) ya no se dibuja lejos del cuerpo en la segunda mano."
+   ]
+  },
+  {
+   "v": "1.0.13",
+   "date": "15-12-2026",
+   "title": "La ruleta del castigo",
+   "changes": [
+    "Cada muerte hace girar la ruleta del castigo en la pantalla de todos: hordas, monstruos feroces, grietas, menos botín, exp a la mitad, corazones rotos, precios abusivos y más, durante 24 horas reales. /castigos muestra los activos.",
+    "Torre maldita: ahora sale a unos 500 bloques, nunca cerca del spawn ni de estructuras o construcciones; no se puede romper; flechas brillantes marcan la entrada y los círculos para subir; oleadas mucho más variadas y cofres de común a legendario.",
+    "Fuente de los deseos más grande, sin texto flotante en el medio y con un holograma que explica cómo usarla."
+   ]
+  },
+  {
+   "v": "1.0.12",
+   "date": "15-12-2026",
+   "title": "Arreglo del botón de actualizar",
+   "changes": [
+    "El botón del menú que busca actualizaciones ya no cierra el juego al pulsarlo."
+   ]
+  },
+  {
+   "v": "1.0.11",
+   "date": "15-12-2026",
+   "title": "La fuente ya no siempre cumple",
+   "changes": [
+    "Fuente de los deseos: la mayoría de los deseos no da nada; la moneda se hunde y la fuente se la queda.",
+    "Se cumple 1 de cada 4 deseos con cobre, 1 de cada 3 con plata y 1 de cada 2 con oro. Los premios siguen siendo los mismos.",
+    "El pozo se puede ganar igual que antes, aunque el deseo no se cumpla."
+   ]
+  },
+  {
+   "v": "1.0.10",
+   "date": "15-12-2026",
+   "title": "Deseos nuevos y botón de actualizar",
+   "changes": [
+    "Fuente de los deseos: una sola moneda por deseo (cobre, plata u oro) y luego descansa 30 minutos para ti.",
+    "Cada deseo siempre da algo: un efecto bueno por 30 minutos (prisa minera, fuerza, visión nocturna, velocidad, resistencia…), minerales, diamantes o una runa de T'O EPK. Con oro, mejores premios.",
+    "Lo que ganaste sale en el chat y en una tarjeta en pantalla.",
+    "Menú principal: al pulsar «Actualizado» busca actualizaciones al momento, con animación, y te dice si estás al día o si hay una versión nueva. El botón ya no se queda marcado."
+   ]
+  },
+  {
+   "v": "1.0.9",
+   "date": "15-12-2026",
+   "title": "La fuente de los deseos",
+   "changes": [
+    "La fuente grande del spawn es una fuente de los deseos: clic derecho con una moneda en la mano (Mayús: hasta 10) o tírala al agua.",
+    "Cada moneda es un deseo: una bendición de unos minutos (velocidad, suerte, fuerza…), monedas de vuelta x2 o x5, fichas del casino, experiencia o, muy rara vez, una llave de cofre. Mientras más vale la moneda, mejor la suerte.",
+    "Todas las monedas van al pozo de la fuente, y un deseo con suerte se lo lleva entero (se anuncia a todos).",
+    "20 deseos por día. Con /deseos ves el pozo, tus deseos de hoy y los más generosos."
+   ]
+  },
+  {
+   "v": "1.0.8",
+   "date": "15-12-2026",
+   "title": "Fuente grande",
+   "changes": [
+    "Nueva decoración: una fuente grande con agua animada (toepk:deco_fountain_6), para el spawn.",
+    "Mantiene todo lo de la 1.0.7: hologramas, precios iguales en el spawn, ofertas nuevas, taco prestado y apuestas."
+   ]
+  },
+  {
+   "v": "1.0.7",
+   "date": "15-12-2026",
+   "title": "Hologramas, comerciantes y apuestas",
+   "changes": [
+    "Editor de hologramas renovado: rueda de color con código hex, degradés de 2 a 4 colores sin saber códigos, iconos, subrayado y tachado, plantillas listas y 6 estilos de panel (oscuro, cristal, pergamino, neón, cinta o sin panel) con color de borde y de fondo a elección.",
+    "Los carteles de los comerciantes del spawn se ven limpios (sin la franja clara de arriba) y el herrero vuelve a tener el suyo.",
+    "Los tooltips de los menús de comerciantes ya no se salen de la pantalla.",
+    "Un mismo objeto cuesta lo mismo en todos los comerciantes del spawn.",
+    "Editor de comerciantes: elige qué cambia cada mañana (equipo, libros, hechizos, discos, tintes o tu propia lista de objetos), existencias sin límite y ordenar ofertas.",
+    "Las ofertas del día llegan con un recuadro nuevo en el chat y una tarjeta animada en pantalla.",
+    "Si eres nuevo en el servidor, apareces en el spawn al entrar. La marca del spawn en la brújula desaparece cuando ya lo visitaste.",
+    "Billar: al sentarte te prestan un taco, y se devuelve solo al dejar la mesa.",
+    "Apuestas en billar y Mino++: si te alejas de la mesa en plena partida tienes 20 segundos para volver; si no, pierdes lo apostado y lo gana el otro jugador."
+   ]
+  },
+  {
+   "v": "1.0.6",
+   "date": "15-12-2026",
+   "title": "Actualizar desde el juego",
+   "changes": [
+    "En el menú principal hay un botón que dice si tu juego está actualizado. Cuando sale una versión nueva dice «1 actualización · Actualizar».",
+    "Al pulsarlo, el juego se cierra, Prism lo actualiza y lo vuelve a abrir solo; si el servidor ya tiene la versión nueva, entras directo.",
+    "Si el servidor te rechaza por versión vieja, aparece «Actualizar y entrar».",
+    "Funciona en la instancia para amigos de Prism, en Windows."
+   ]
+  },
+  {
+   "v": "1.0.5",
+   "date": "15-12-2026",
+   "title": "Hogares, ofertas y un spawn con borde",
+   "changes": [
+    "Hogares: /sethome [nombre], /home [nombre], /homes y /delhome. Hasta 3 por jugador; ponerlos y viajar cuesta plata de la bóveda.",
+    "Días de ofertas: algunos días comerciantes del spawn venden con rebaja (20-50 %) y otros días las máquinas del casino pagan x2. Se anuncia en el chat y en pantalla; /promos muestra las de hoy.",
+    "El spawn tiene un borde rojo bajito: al cruzarlo te avisa dónde termina la zona protegida (afuera puedes romper y los mobs te atacan).",
+    "Billar: si te alejas de la mesa o te desconectas, te levantas solo para que otros jueguen (a mitad de partida cuenta como rendirse).",
+    "Quien no vio levantarse el spawn ve su cinemática al entrar al servidor, esté donde esté. Si se corta al salir, la ve la próxima vez.",
+    "Las notas de cada versión ya no salen en el chat al entrar: están en Novedades del menú.",
+    "Técnicas: si el servidor no deja subir un rango, ahora dice por qué en el mismo menú, y el precio y la bóveda que muestra son los del servidor."
+   ]
+  },
+  {
+   "v": "1.0.4",
+   "date": "15-12-2026",
+   "title": "Arreglos de las criptas",
+   "changes": [
+    "Los cofres con llave (raros, épicos y legendarios) vuelven a aparecer en las criptas: cada expedición sortea los suyos. Antes solo los tenía la primera vez que se armaba la cripta, pero sus llaves seguían saliendo.",
+    "En las criptas los cofres con llave salen un poco más seguido.",
+    "El monumento siempre se levanta al acercarte a la marca del mapa: si no hay suelo seco y llano cerca, busca más lejos y, si aun así no hay, sale frente a ti. Si ya hay uno levantado ahí, se usa ese."
+   ]
+  },
+  {
+   "v": "1.0.3",
+   "date": "15-12-2026",
+   "title": "Adiós al estudio de hechizos",
+   "changes": [
+    "Se quitó Unraveling the Spells: ya no hay que estudiar hechizos en el Atril mágico ni juntar pergaminos cifrados.",
+    "Todos los hechizos vuelven a estar aprendidos desde el principio: con el pergamino y la mesa de inscripción los pones en tu libro.",
+    "Se quitaron de la wiki las guías del estudio de hechizos y los pergaminos cifrados del mercader, las bolsas y los cofres."
+   ]
+  },
+  {
+   "v": "1.0.2",
+   "date": "14-12-2026",
+   "title": "Runas con tope y criptas con mejor botín",
+   "changes": [
+    "Runas: como máximo 3 de robo de vida y 6 de cada una de las demás por pieza. Las armas y armaduras que tenían más se ajustan solas.",
+    "Las runas de un objeto ahora se leen como texto con su icono: «Robo de vida: +10.8%», «Daño: +4.1», etc., con puntitos de cuántas lleva.",
+    "Los cofres de las criptas son mucho más variados: materiales (también de Project Babylon, Dungeons and Combat y Create), pergaminos de hechizos y tintas, artefactos y reliquias, tótems, experiencia y piezas de Create (los ingenieros encuentran más).",
+    "En las criptas de Abismo y Obsidiana salen materiales de Nightfall.",
+    "Muy de vez en cuando, un arma de Dungeons and Combat, Project Babylon, Simply Swords o Weapons of Miracles, encantada y con runas puestas.",
+    "La armadura de clase ya no sale en cada cofre, y se acabaron los cofres con el botín del fuerte (las mismas armaduras de hierro).",
+    "Las armas de Project Babylon ya no muestran la descripción fuera de la ventana del objeto."
+   ]
+  },
+  {
+   "v": "1.0.1",
+   "date": "14-12-2026",
+   "title": "Tres torres malditas",
+   "changes": [
+    "La Torre maldita ahora es una de tres torres, al azar: la Torre Arcana, la Torre Gótica y la Torre del Reloj Astral. Son mucho más grandes, con salas amplias para pelear.",
+    "Se entra por el círculo de fuego azul de la puerta. En cada piso despejado, el círculo de obsidiana te sube al siguiente (agachado, bajas).",
+    "El Rey Esqueleto ahora espera en la cima con su guardia.",
+    "Página de la wiki actualizada: Torre maldita."
+   ]
+  },
+  {
+   "v": "1.0.0",
+   "date": "14-12-2026",
+   "title": "Nuevo evento: la Torre maldita",
+   "changes": [
+    "Nuevo evento de día: una torre maldita surge de la tierra cerca de un jugador.",
+    "Cinco pisos con su propia oleada y un capitán brillante; cada piso despejado deja un cofre para cada uno.",
+    "El círculo del centro de un piso despejado te sube al siguiente; agachado sobre él bajas.",
+    "En la cima espera el Rey Esqueleto. Si un compañero muere, la maldición arrastra al grupo un piso abajo.",
+    "Tras la victoria la torre se derrumba a los 2 minutos y la tierra queda como estaba.",
+    "Página nueva en la wiki: Torre maldita."
+   ]
+  },
+  {
+   "v": "0.99.9",
+   "date": "13-12-2026",
+   "title": "Grieta del Vacío más justa",
+   "changes": [
+    "Salen menos criaturas de la Grieta del Vacío: como máximo 6 a la vez si estás solo (8 con dos jugadores, hasta 12) y nunca más de 6 por oleada.",
+    "Las oleadas llegan más espaciadas (cada 20 a 35 segundos) y romper un ancla ya no suelta una oleada extra encima de las que hay.",
+    "Sus criaturas pegan cerca de un tercio menos y tienen algo menos de vida; las potenciadas son menos frecuentes y un poco más débiles.",
+    "Mientras pelea el Señor de la Grieta solo lo acompañan hasta 3 criaturas.",
+    "Ya no siguen saliendo criaturas cuando algunas se alejan de la grieta."
+   ]
+  },
+  {
+   "v": "0.99.8",
+   "date": "13-12-2026",
+   "title": "Armas de Cataclysm: combos en el servidor",
+   "changes": [
+    "Arreglado: en el servidor las armas de Cataclysm (y otras con combos de teclas) daban uno o dos golpes y después dejaban de atacar. Tu juego perdía la cuenta de en qué parte del combo ibas, porque el servidor y tu juego numeraban distinto los pasos de cada combo."
+   ]
+  },
+  {
+   "v": "0.99.7",
+   "date": "13-12-2026",
+   "title": "Diagnóstico de las armas de Cataclysm",
+   "changes": [
+    "Tu juego anota en su registro qué combos manda al servidor, para encontrar por qué las armas de Cataclysm no golpean."
+   ]
+  },
+  {
+   "v": "0.99.6",
+   "date": "13-12-2026",
+   "title": "Fichas del casino en 3D",
+   "changes": [
+    "Las fichas del casino (1, 5, 25, 100, 500 y 1000) ahora son modelos 3D, con su valor en la cara.",
+    "Cuando juntas varias fichas del mismo valor se ven como una pila."
+   ]
+  },
+  {
+   "v": "0.99.5",
+   "date": "13-12-2026",
+   "title": "Armas de Cataclysm en el servidor",
+   "changes": [
+    "Arreglado: las armas de Cataclysm (y otros combos de teclas) no golpeaban en el servidor. El servidor y tu juego numeraban distinto las teclas del combo, así que el servidor no entendía qué tecla apretabas.",
+    "Las peticiones de combo vacías ya no llenan el registro del servidor de errores."
+   ]
+  },
+  {
+   "v": "0.99.4",
+   "date": "13-12-2026",
+   "title": "Desarmar mechas con la llave inglesa",
+   "changes": [
+    "La llave inglesa de Create desarma tu mecha: cada clic derecho saca una pieza y, al final, recoges el chasis.",
+    "Shift + clic derecho con la llave inglesa lo desarma entero de una vez.",
+    "El chasis guarda el mecha para transportarlo: mejoras, vapor, munición, integridad y su llave de arranque.",
+    "Al volver a montarle las piezas queda tal como estaba, y tu llave de siempre sigue sirviendo.",
+    "Desarmarlo con la llave de arranque (Shift + clic derecho) también guarda todo en el chasis."
+   ]
+  },
+  {
+   "v": "0.99.3",
+   "date": "13-12-2026",
+   "title": "Íconos limpios en las descripciones",
+   "changes": [
+    "Los íconos de las descripciones ya no tienen el cuadro de fondo ni el borde gris: solo el dibujo, del mismo tamaño.",
+    "Las teclas CTRL, ALT y SHIFT de la tarjeta ya no tienen fondo: solo su contorno.",
+    "Nuevo aviso SHIFT «Más» en los objetos que muestran más información con Mayús.",
+    "Arreglado: salían dos separadores seguidos en objetos sin descripción.",
+    "Diagnóstico más preciso para las armas de Cataclysm que no golpean en el servidor."
+   ]
+  },
+  {
+   "v": "0.99.2",
+   "date": "13-12-2026",
+   "title": "Descripciones nuevas, vanish que dura y cofre de admins",
+   "changes": [
+    "Descripciones de objetos rehechas al estilo Simply Tooltips: tarjeta con marco del color del tier, el objeto en un rombo, etiquetas de tier y tipo, y separadores.",
+    "Todos los iconos son del pack de íconos del servidor y del mismo tamaño; durabilidad, maestría y comida van en barras, y las runas en 8 puntitos.",
+    "Teclas dibujadas para la tarjeta: Ctrl con la lupa abre la descripción completa, Alt muestra lo avanzado, y las tarjetas largas se bajan con la rueda del ratón.",
+    "Arreglado: los atributos de armaduras y accesorios salían sin número.",
+    "El vanish se mantiene al salir y entrar, y desde la consola se puede poner vanish a alguien antes de que entre (/vanish <nombre>).",
+    "Nuevo /cofreadmin: un cofre compartido de admins con 6 páginas que se guarda con el mundo.",
+    "Los jefes de los eventos del mundo tienen un poco más de vida (+25 %) y daño (+15 %)."
+   ]
+  },
+  {
+   "v": "0.99.1",
+   "date": "13-12-2026",
+   "title": "Criptas con PlayerRevive",
+   "changes": [
+    "Caer en una cripta ahora funciona igual que en el mundo normal: te desangras con PlayerRevive y un compañero te revive con los controles de siempre.",
+    "Solo si nadie te revive (o te rindes) pierdes el intento y quedas como fantasma.",
+    "Mientras te desangras en una cripta, los monstruos te dejan en paz y la lava o el vacío no te rematan.",
+    "Si todo el grupo queda en el suelo, a los 5 segundos se desangran todos y la sala vuelve a empezar.",
+    "Ganar la sala o matar al jefe revive también a los que se estaban desangrando."
+   ]
+  },
+  {
+   "v": "0.99.0",
+   "date": "13-12-2026",
+   "title": "Runas sin límite, descripciones nuevas y caídos en las criptas",
+   "changes": [
+    "Hasta 8 runas de cada tipo por pieza: cada una cuesta más experiencia en el yunque y suma un poco menos que la anterior.",
+    "Descripciones de objetos rehechas: atributos en dos columnas con iconos, durabilidad en barra, runas con su icono y cantidad, encantamientos juntos y la descripción tras Shift.",
+    "En las criptas ya no te vuelves espectador al instante: quedas tirado en el suelo y un compañero agachado a tu lado te levanta. Si nadie llega (o te rindes con Mayús), pierdes el intento.",
+    "Si todo el grupo queda en el suelo, la sala vuelve a empezar sin errores.",
+    "Las armaduras, escudos y artefactos ya no cuentan como armas para las maestrías.",
+    "Los eventos que hace tiempo no salen tienen más probabilidad, así aparecen todos (grietas, asedios, cofres del cielo...)."
+   ]
+  },
+  {
+   "v": "0.98.0",
+   "date": "13-12-2026",
+   "title": "Subir cuesta de nuevo",
+   "changes": [
+    "El renacer multiplica la experiencia hasta x8 y no más. Quienes estaban por encima de x8 vuelven a x2.",
+    "Renacer pide además una cripta completada desde el último renacer, 30 de oro por cada renacimiento y 48 horas de espera entre uno y otro.",
+    "Los monstruos se miden con tu poder real: cada renacimiento cuenta como 15 niveles más.",
+    "Del nivel 30 al 50 cada nivel cuesta más, hasta el doble.",
+    "Los jefes y los monstruos de las criptas dan bastante menos experiencia, y ninguna muerte, cofre o recompensa da más de medio nivel de una vez.",
+    "Los pergaminos, tomos y la recompensa de las criptas ya no se multiplican por el renacer.",
+    "Matar el mismo monstruo una y otra vez en el mismo lugar da cada vez menos experiencia.",
+    "Cofres de las criptas más moderados (menos tiradas, menos pergaminos de experiencia y menos diamantes) y el botín del jefe se reparte entre el grupo en vez de copiarse para cada uno.",
+    "Para los admins: el panel permite bajar la experiencia hasta 25 % (el servidor queda en 50 %) y muestra de dónde sale la experiencia de cada jugador."
+   ]
+  },
+  {
+   "v": "0.97.1",
+   "date": "12-12-2026",
+   "title": "Spawn protegido y cinemática de cerca",
+   "changes": [
+    "El spawn y su obra están protegidos: no se rompen ni se queman, no nacen ni entran monstruos y a sus NPC no se les puede hacer daño.",
+    "La obra queda centrada sobre el terreno aplanado.",
+    "Al terminar, el terreno aplanado de alrededor desaparece y la tierra se adapta a la forma del spawn, sin borde ni escalón.",
+    "El suelo del spawn sale tal cual se guardó: sin tierra encima y sin NPC enterrados.",
+    "La cinemática de construcción es más corta y se ve de cerca, con música y sonidos de obra; la cámara sube sola por encima de árboles y cerros.",
+    "Para los admins: /hub pulir arregla un spawn ya construido."
+   ]
+  },
+  {
+   "v": "0.97.0",
+   "date": "12-12-2026",
+   "title": "Criptas con intentos y entrada sin congelones",
+   "changes": [
+    "Criptas con 3 intentos por jugador: si caes no mueres, quedas como fantasma hasta que tu grupo gane la sala; si cae todo el grupo, esa sala vuelve a empezar (los cofres no se rellenan).",
+    "Al quedarte sin intentos sales a la entrada de la cripta con todo tu inventario y la armadura puesta (solo pierdes la vida).",
+    "Los minijefes de las criptas (Kobolediator, Wadjet, Golem del End y otros) ya no salen dormidos: se mueven, pegan y reciben daño.",
+    "El guardián de la llave ya no se aleja de su sitio y el marcador lo sigue; los marcadores de meteoritos y jefes errantes apuntan justo al centro.",
+    "Al renacer conservas lo de tus clases anteriores: un ex ingeniero sigue manejando mechas y fabricando su equipo, y las armas de clase siguen siendo tuyas.",
+    "Entrar al servidor congela mucho menos (las recetas de JEI de Iron's Spells se recortaron) y el servidor ya no echa a quien tarda en cargar.",
+    "Las criptas se construyen sin trabar el servidor y varios errores que podían botarlo ahora solo se anotan.",
+    "El spawn se construye en trozos grandes entre humo, la cinemática se ve completa y se asienta al nivel del suelo."
+   ]
+  },
+  {
+   "v": "0.96.0",
+   "date": "12-12-2026",
+   "title": "Caja del casino y spawn con vida",
+   "changes": [
+    "El cajero del casino tiene su propia caja: arma tu pedido de fichas con un clic (o los botones rápidos) y paga con la bolsa o la bóveda.",
+    "En la caja también cobras tus fichas a la bolsa o directo a la bóveda, cambias una ficha grande por chicas o las agrupas en las más grandes.",
+    "El spawn se llena de efectos: luciérnagas, auroras, anillos de runas, haces de luz, pétalos, nieve, fuegos artificiales y más.",
+    "Para los admins: /npc para poner comerciantes con una galería y editar sus tradeos en el juego, editor visual de hologramas (/holo) y de efectos (/efecto)."
+   ]
+  },
+  {
+   "v": "0.95.2",
+   "date": "12-12-2026",
+   "title": "Más tienda en el spawn",
+   "changes": [
+    "El Rey vende tótems y objetos de vidas; la Encantadora, pergaminos y experiencia; el Alquimista, hechizos.",
+    "El Herrero y el Armero venden materiales y telas de Project Babylon; el Buhonero, utilidades y hasta élitros."
+   ]
+  },
+  {
+   "v": "0.95.1",
+   "date": "12-12-2026",
+   "title": "Comerciantes del spawn",
+   "changes": [
+    "15 comerciantes nuevos para el spawn, cada uno con su modelo y su tienda: herrero, armero, arquera, minero, leñador, granjera, encantadora, alquimista, tabernero, cocinero, cazador, polvorista, buhonero, bufón y rey.",
+    "Suben de nivel con cada intercambio y reponen cada mañana; algunas cosas cambian al reponer."
+   ]
+  },
+  {
+   "v": "0.95.0",
+   "date": "12-12-2026",
+   "title": "El spawn de todos",
+   "changes": [
+    "Se viene el spawn del servidor: una obra cercada que los jugadores terminan aportando materiales (clic derecho desde el borde).",
+    "Cerca del borde aparece el recuadro de materiales faltantes; cada aporte suma y se ve volar a la obra.",
+    "Cuando se completa, la obra se desarma y el spawn se levanta por partes, con cinemática; quienes aportaron reciben recompensas.",
+    "/spawn te lleva a la obra (y al spawn cuando esté terminado). Aparece en la brújula al terminarse.",
+    "Hologramas animados para el servidor, y al entrar a un parche nuevo te llegan sus novedades por el chat."
+   ]
+  },
+  {
+   "v": "0.94.1",
+   "date": "12-12-2026",
+   "title": "Cajero del casino",
+   "changes": [
+    "El cajero del casino ahora tiene su propio aspecto: crupier de traje."
+   ]
+  },
+  {
+   "v": "0.94.0",
+   "date": "12-12-2026",
+   "title": "Casino MineVegas",
+   "changes": [
+    "El casino ahora es MineVegas Casino: ruleta, tragamonedas, blackjack, póker, bacará, rueda de la fortuna, Plinko y carrera de patos.",
+    "Las fichas ahora son items (de 1, 5, 25, 100, 500 y 1000) y se apuestan en todas sus máquinas. Si tenías fichas, al entrar te llegan al inventario.",
+    "El cajero del casino (un NPC) cambia monedas por fichas y fichas por monedas: 1 ficha = 1 moneda de plata.",
+    "Las pantallas de MineVegas vienen en rojo y dorado, como el casino de T'O EPK (se puede apagar en Ajustes > Apuestas).",
+    "Se quitó el casino anterior con sus máquinas y decoraciones; las que estaban puestas desaparecen solas.",
+    "Nueva mod Easy NPC, para los NPCs del servidor."
+   ]
+  },
+  {
+   "v": "0.93.4",
+   "date": "11-12-2026",
+   "title": "Casino pulido",
+   "changes": [
+    "Sonidos del casino rehechos: fichas, cartas, dados y botones con un clic más nítido.",
+    "Tragamonedas: suenan los rodillos al girar, cada rodillo al frenar, la tensión del último y un sonido distinto al ganar o perder.",
+    "Ya te puedes sentar en las sillas, butacas y sofás del casino (clic derecho; agáchate para levantarte).",
+    "Si cierras un juego con una apuesta en curso, el chat te dice el resultado: la ronda ya se jugó y el premio se paga igual.",
+    "La Triple 7 ya no tiene huecos en blanco en los rodillos.",
+    "Arreglados el título repetido de la caja y los iconos gigantes del inventario creativo.",
+    "Quitadas la ruleta pequeña y la mesita con mantel (queda la mesa de ruleta grande)."
+   ]
+  },
+  {
+   "v": "0.93.3",
+   "date": "11-12-2026",
+   "title": "Estabilidad",
+   "changes": [
+    "Si un monstruo, jefe o bloque da un error al actualizarse, el servidor lo anota y sigue en vez de cerrarse.",
+    "Arreglados varios fallos que podían cerrar el servidor: al terminar portales y eventos, con el sangrado de las mascotas y con la jaula del mago."
+   ]
+  },
+  {
+   "v": "0.93.2",
+   "date": "11-12-2026",
+   "title": "Arreglo",
+   "changes": [
+    "Arreglado el cierre del servidor al matar al Señor de la Escarcha con espinas o daño reflejado mientras salían sus ondas de hielo."
+   ]
+  },
+  {
+   "v": "0.93.1",
+   "date": "11-12-2026",
+   "title": "Armas de clase",
+   "changes": [
+    "El arma de tu clase (Katana del Trueno, Mandoble Brutal, Arco del Vendaval...) se puede usar desde el nivel 1.",
+    "Las demás clases no pueden usarla: el candado y la descripción lo indican."
+   ]
+  },
+  {
+   "v": "0.93.0",
+   "date": "11-12-2026",
+   "title": "Casino",
+   "changes": [
+    "Llega el casino: mesas de ruleta, blackjack y dados, bacará, rueda de la fortuna y 7 tragamonedas distintas.",
+    "Clic derecho en una máquina o mesa para jugar. Cada juego tiene su botón «?» con las reglas y los pagos.",
+    "Las fichas se compran y se cobran en la Caja con tus monedas (1 ficha = 1 plata).",
+    "Las piezas del casino solo las puede quitar un admin."
+   ]
+  },
+  {
+   "v": "0.92.1",
+   "date": "11-12-2026",
+   "title": "Memoria",
+   "changes": [
+    "Si tu PC tiene RAM de sobra pero el juego usa poca, el menú te avisa cómo darle más (evita los congelones cada tantos segundos).",
+    "La interfaz dibuja sus círculos con menos trabajo."
+   ]
+  },
+  {
+   "v": "0.92.0",
+   "date": "11-12-2026",
+   "title": "Definitivas a la vista",
+   "changes": [
+    "El buscador de recetas ahora es JEI (antes EMI).",
+    "Al usar tu definitiva en primera persona, la cámara se aleja para que veas su animación y luego vuelve.",
+    "Se corrigieron dos animaciones del Mago que no se veían.",
+    "Las chispas amarillas de la absorción ya no te tapan la pantalla.",
+    "El menú multijugador muestra cuánto falta para que el servidor se apague si no hay nadie.",
+    "El servidor se apaga a los 10 minutos sin jugadores.",
+    "La barra de la araña mecánica solo aparece cuando estás cerca de ella.",
+    "El aviso de dormir y los anuncios ya no tapan la brújula."
+   ]
+  },
+  {
+   "v": "0.91.0",
+   "date": "11-12-2026",
+   "title": "Marca de muerte, cuerpos perdidos y más",
+   "changes": [
+    "Una calavera en la brújula te lleva al lugar donde moriste; se va cuando llegas.",
+    "Si tu cuerpo se pierde (vacío, lava o un error), el chat te deja recuperarlo con monedas o avisar a un admin.",
+    "Los demás jugadores se ven en el minimapa.",
+    "La bóveda se abre con clic derecho teniéndola en la mano.",
+    "El pergamino de volver a la cama ya no te tira al vacío.",
+    "Los días de evento, el mundo avisa que algo extraño podría ocurrir.",
+    "Anuncios de los admins más vistosos, y estas notas en el menú."
+   ]
+  },
+  {
+   "v": "0.90.0",
+   "date": "11-12-2026",
+   "title": "Medallas",
+   "changes": [
+    "30 medallas por jefes, horas jugadas, oro, pesca, exploración y más.",
+    "Hasta 3 se ven junto a tu nombre en el chat; pasa el cursor para ver de qué son.",
+    "Usa /medallas para verlas y elegir cuáles mostrar."
+   ]
+  },
+  {
+   "v": "0.89.5",
+   "date": "11-12-2026",
+   "title": "Entradas y salidas",
+   "changes": [
+    "Mensajes nuevos cuando alguien entra o sale del servidor, con los jugadores en línea.",
+    "La primera vez que alguien entra, todos le dan la bienvenida."
+   ]
+  },
+  {
+   "v": "0.89.3",
+   "date": "10-12-2026",
+   "title": "Jefes más justos",
+   "changes": [
+    "Todos los que pelean contra un jefe reciben su bolsa de clase.",
+    "La experiencia del jefe se reparte según el daño que hizo cada uno.",
+    "El daño de tus mascotas, mechas y flechas cuenta como tuyo."
+   ]
+  },
+  {
+   "v": "0.89.2",
+   "date": "10-12-2026",
+   "title": "Música épica",
+   "changes": [
+    "En los menús suena el tema de Aquamirae."
+   ]
+  },
+  {
+   "v": "0.89.0",
+   "date": "10-12-2026",
+   "title": "Gráfica dedicada",
+   "changes": [
+    "En Windows, si el juego usa la gráfica integrada y tienes una dedicada, se configura solo y te pide reiniciar."
+   ]
+  },
+  {
+   "v": "0.88.9",
+   "date": "10-12-2026",
+   "title": "Menú multijugador",
+   "changes": [
+    "El menú del servidor es más fluido y más claro.",
+    "Puedes encender el servidor desde el juego si está apagado."
+   ]
+  },
+  {
+   "v": "0.88.8",
+   "date": "10-12-2026",
+   "title": "Botín por clase",
+   "changes": [
+    "Las bolsas de clase traen materiales útiles de tu clase, sin armas ni armaduras.",
+    "Los mobs con rango sueltan bolsas de tu clase.",
+    "Subir de nivel es un poco más lento."
+   ]
+  }
+ ]
 }
