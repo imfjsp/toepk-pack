@@ -1,6 +1,15 @@
 {
-  "latest": "1.0.21",
+  "latest": "1.0.22",
   "versions": [
+    {
+      "v": "1.0.22",
+      "date": "17-12-2026",
+      "title": "La luz del Wither de la grieta",
+      "changes": [
+        "Cuando un Wither sale de una grieta antes del evento final ya no oscurece el cielo: sobre la niebla morada eso hacía parpadear la luz y partía la pantalla en una mitad iluminada y otra normal.",
+        "Los rayos y ataduras de los jefes (y los cristales) se desvanecen junto a tu cámara en vez de taparte la pantalla."
+      ]
+    },
     {
       "v": "1.0.21",
       "date": "17-12-2026",
