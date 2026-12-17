@@ -68,14 +68,14 @@ enabled = true
 	#Maximum animation pose FPS outside the full animation distance.
 	#Lower values improve CPU performance but make distant animations less smooth.
 	#Range: 5 ~ 240
-	distantAnimationFps = 15
+	distantAnimationFps = 12
 
 [effects]
 	#Do not create Epic Fight weapon swing trails beyond the configured distance.
 	limitSwingTrails = true
 	#Maximum distance for weapon swing trails. Set to 0 to disable non-player swing trails.
 	#Range: 0.0 ~ 256.0
-	swingTrailDistance = 24.0
+	swingTrailDistance = 16.0
 	#Do not create Epic Fight projectile trails beyond the configured distance.
 	limitProjectileTrails = true
 	#Maximum distance for projectile trails. Set to 0 to disable them.

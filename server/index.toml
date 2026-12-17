@@ -454,7 +454,7 @@ hash = "8c3161f4749a84947aae2746c5f21465508667bca7b6952b73a2ce00534d11be"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
-hash = "7510a5ffb71dcede8c0b5260f8c070e8a4a14ea294105efc069c53de46ac0fa2"
+hash = "e5aae8ffa454398f0bbe05f36c1382a10e8b41581373b10f42770699f04bfaee"
 
 [[files]]
 file = "config/attributefix.json"
@@ -867,7 +867,7 @@ hash = "6b5630157b6eb8988597f8094ebbed65745afe64a9349566dfb825819dc3b305"
 
 [[files]]
 file = "config/epicfightoptimizer-client.toml"
-hash = "100e7ede124bb40e8330f64bfdc60fb4af191a4dfcd07ae4a799dd21216de76e"
+hash = "fcacf9321b4ae4a3a192a5bda577c2dcbccad132b0332e102773188683d4dcdf"
 
 [[files]]
 file = "config/expanded_ecosphere/config.json5"
@@ -1436,7 +1436,7 @@ hash = "ac1a4e660c8a567b4c945962d063eeced1a0040615214ea4aebb947ff6af7d33"
 
 [[files]]
 file = "config/smart_particles/config.json"
-hash = "e2da8ade593705f5a4f85fc6cf42be91801c7f33921565c7f306f2c24baaaad3"
+hash = "7abb5f786cf2cac10d2243e16c59fe3488d560afc610cce0c538bf9de3fb8f50"
 
 [[files]]
 file = "config/snappy_blocks.json"
@@ -2963,8 +2963,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.17.jar"
-hash = "bb434d72ffdfdd92e4c10f0e91f238ad17fbb143192056156ea6d29b368b2ec9"
+file = "mods/toepk-1.0.18.jar"
+hash = "fa4bf8acf879f31a5d5e6c6c7a254d8b8cc90bca86857ef4e9e5c622f12d4689"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"

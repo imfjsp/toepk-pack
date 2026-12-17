@@ -1,7 +1,7 @@
 {
   "version": 2,
   "particle": {
-    "particleLimit": 16384,
+    "particleLimit": 6000,
     "cleanupStrategy": "PARALLEL_WITH_TICK",
     "parallelQueueRemoval": false,
     "parallelQueueEviction": false,

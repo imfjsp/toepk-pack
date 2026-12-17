@@ -1,6 +1,16 @@
 {
-  "latest": "1.0.17",
+  "latest": "1.0.18",
   "versions": [
+    {
+      "v": "1.0.18",
+      "date": "16-12-2026",
+      "title": "Más FPS con las habilidades",
+      "changes": [
+        "Los efectos de las técnicas de clase se dibujan mucho más livianos: solo los que ves (no los de atrás ni los lejanos), los más cercanos primero con un tope por cuadro, y agrupados para que la tarjeta gráfica trabaje menos.",
+        "Menos partículas a la vez en todas las instancias (límite más bajo), para que el juego no se trabe en peleas grandes.",
+        "Nuevo: Forgematica (Litematica para Forge) en todas las instancias, para planos de construcciones."
+      ]
+    },
     {
       "v": "1.0.17",
       "date": "16-12-2026",
