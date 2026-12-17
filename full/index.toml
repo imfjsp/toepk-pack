@@ -1106,6 +1106,18 @@ file = "config/forge-client.toml"
 hash = "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc"
 
 [[files]]
+file = "config/forgematica.json"
+hash = "05c114fde1ed1b8266d4208a106acc677da056ef1c530644409cdccb8d1f4b5f"
+
+[[files]]
+file = "config/forgematica/forgematica_34.176.132.83.json"
+hash = "12174fd2e7b7105aa4aa98a486df7baa470fd770ff30a731cf314c4fd571701a"
+
+[[files]]
+file = "config/forgematica/forgematica_34.176.132.83_dim_minecraft_overworld.json"
+hash = "4a6809e2e3fd89774626b695a48533eaeee73131af4f27333f09af1807eae2bf"
+
+[[files]]
 file = "config/frierenvoid-client.toml"
 hash = "bfb53209bba84183b633b60d12fbd21cf041e2daf3148dc41486602acdea91dc"
 
@@ -1340,6 +1352,10 @@ hash = "4e37c085446f2a5be3a3cc4765ffc9657e71473245574c3e398c64fef07615a0"
 [[files]]
 file = "config/lootr-common.toml"
 hash = "8608b427ee774c20c04cdcd9044269bacd87d74c28497ca6c784a25286d4200f"
+
+[[files]]
+file = "config/mafglib.json"
+hash = "a4976d6a5206a02939ee0ad164b06eb0bd0530dc5ffff42c9372327d1f5e5b64"
 
 [[files]]
 file = "config/mezz_config/client/default/settings.ini"
@@ -3372,8 +3388,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.19.jar"
-hash = "dc8e7afb876bbea84d02aa44e1997cb32ac1f043583d994a7cc43c0397ff2e50"
+file = "mods/toepk-1.0.20.jar"
+hash = "9e30e63ef4117de4220f60fb21d0f0a1346ada745dcec6154dd20a5677ebee04"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
@@ -3499,7 +3515,7 @@ hash = "b9319db9492a829b1c072fc993a578bd67bfe227ced50237f43e142fb6160975"
 
 [[files]]
 file = "options.txt"
-hash = "17dd09289241e881cdc4e6819ad702fcaf24104a733ca54c1fd8a806cb591b5f"
+hash = "cb18cf0f3949535433be5f14befac30f0dfab1895968f54c6cdd49c493ae0349"
 preserve = true
 
 [[files]]

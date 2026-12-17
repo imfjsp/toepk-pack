@@ -1,6 +1,18 @@
 {
-  "latest": "1.0.19",
+  "latest": "1.0.20",
   "versions": [
+    {
+      "v": "1.0.20",
+      "date": "17-12-2026",
+      "title": "Mascotas que te levantan y menos destellos",
+      "changes": [
+        "La mascota a nivel 25 (Lazo eterno) ya te levanta cuando quedas derribado: antes desaparecía en cuanto caías.",
+        "Fuera los destellos y anillos de los efectos de poción alrededor de los jugadores (con la pasiva del Berserker no se iban nunca y bajaban los FPS).",
+        "Los sonidos de la grieta del vacío suenan bastante más bajo y no se escuchan desde tan lejos.",
+        "La luz que recorre los carteles holográficos ya no se sale del cartel.",
+        "El juego ya no se cierra si alguien tiene EMI instalado junto a JEI."
+      ]
+    },
     {
       "v": "1.0.19",
       "date": "17-12-2026",
