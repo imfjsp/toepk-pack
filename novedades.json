@@ -1,6 +1,15 @@
 {
-  "latest": "1.0.20",
+  "latest": "1.0.21",
   "versions": [
+    {
+      "v": "1.0.21",
+      "date": "17-12-2026",
+      "title": "Sin destellos dorados ni luz morada en la cara",
+      "changes": [
+        "Fuera los destellos dorados que giraban alrededor de quien lleva la armadura de oro bendito (Dungeons and Combat): llenaban la pantalla y bajaban los FPS.",
+        "Evento final: las luces de las grietas, los corazones y los rayos que unen todo con la Tormenta ya no tapan la pantalla de morado cuando pasan por tu cámara; se desvanecen al acercarse."
+      ]
+    },
     {
       "v": "1.0.20",
       "date": "17-12-2026",
