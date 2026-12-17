@@ -1,6 +1,14 @@
 {
-  "latest": "1.0.18",
+  "latest": "1.0.19",
   "versions": [
+    {
+      "v": "1.0.19",
+      "date": "17-12-2026",
+      "title": "Menos lag en PCs modestos",
+      "changes": [
+        "El juego ya no llena el registro con miles de líneas por segundo cuando hay una tecla de Epic Fight sin asignar, ni con los mensajes de diagnóstico de los combos (ahora vienen apagados). En PCs lentos esto quitaba FPS, sobre todo al usar habilidades."
+      ]
+    },
     {
       "v": "1.0.18",
       "date": "16-12-2026",
