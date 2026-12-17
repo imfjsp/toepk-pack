@@ -1,6 +1,18 @@
 {
-  "latest": "1.0.22",
+  "latest": "1.0.23",
   "versions": [
+    {
+      "v": "1.0.23",
+      "date": "17-12-2026",
+      "title": "Armas de clase más fuertes y con movimientos nuevos",
+      "changes": [
+        "Las armas de clase pegan más fuerte (alrededor de un 35 % más; los arcos y los bastones también suben).",
+        "El arma de clase se entrega una sola vez al llegar al nivel 5 y sube de grado sola al nivel 20 y al 40 (o antes, con los rangos de tus técnicas).",
+        "Está ligada a ti: vuelve contigo al morir, el fuego, la lava y las explosiones no la destruyen y si cae al vacío regresa a tus manos. Si aun así la pierdes, recupérala en Técnicas: gratis una vez al día (la copia vieja se deshace).",
+        "Movimientos nuevos de Epic Fight: Mandoble con el gran espadón de Nightfall, Katana Llameante con Bloodlust, Katana del Trueno con Kusabimaru, Martillo Sagrado con Torment (WoM), Bastón Arcano con el bastón de WoM, Hoja del Crepúsculo con la daga ritual nocturna, Maza del Alba con Gloria y Bastón del Bosque con el bastón de batalla (Dawnday), Carta Mística con la hoja corta de Nightfall.",
+        "Fuera de verdad los destellos dorados que quedaban pegados a la cámara (solo se iban con F11)."
+      ]
+    },
     {
       "v": "1.0.22",
       "date": "17-12-2026",
