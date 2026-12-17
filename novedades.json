@@ -1,6 +1,19 @@
 {
- "latest": "1.0.24",
+ "latest": "1.0.25",
  "versions": [
+  {
+   "v": "1.0.25",
+   "date": "17-12-2026",
+   "title": "Cinco sets legendarios nuevos",
+   "changes": [
+    "Se quitan los siete sets de la 1.0.24 y llegan cinco nuevos, cada uno mejor que el anterior: Oni, Águila Ascendente (tier VI), Aurion, Bahamut y Drakegoat Imperial (tier VII). Texturas animadas, armas más grandes en la mano y movimientos de Epic Fight según su tipo. Sin ballestas, escudos ni cañas.",
+    "Cada set se forja con su piedra o esencia, que solo suelta su jefe: Ignis, Scylla, el Remanente Antiguo, el Dragón del End y Maledictus. Las recetas están en JEI.",
+    "Con el set completo: efectos de poción permanentes, un poder propio (tajo carmesí, rayo dorado, égida celestial, fuego de dragón, ascensión imperial), alas, un aura 3D animada y +15 % de daño con sus armas.",
+    "Armaduras más fuertes que todas las del pack (hasta 44 de armadura y 10 de dureza en el set completo).",
+    "Descripción propia de cada pieza: los colores del set, sus piezas puestas, sus poderes con iconos y las clases para las que es ideal.",
+    "La ruleta del castigo girada por comando ya no dice que alguien murió: gira por azar."
+   ]
+  },
   {
    "v": "1.0.24",
    "date": "17-12-2026",
