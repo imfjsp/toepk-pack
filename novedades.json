@@ -1,6 +1,14 @@
 {
- "latest": "1.0.30",
+ "latest": "1.0.31",
  "versions": [
+  {
+   "v": "1.0.31",
+   "date": "18-12-2026",
+   "title": "Piedras y esencias redibujadas",
+   "changes": [
+    "La Gema del Duelista, la Esencia del Corazón Llameante y la Piedra de Sangre del Rey Demonio tienen dibujos nuevos, hechos a mano en el estilo de los ítems del juego (vistas en 3/4, con volumen y brillo): una gema tallada violeta, un frasco en forma de corazón lleno de fuego vivo y cristales de sangre sobre roca negra con garras de hueso. Siguen animadas."
+   ]
+  },
   {
    "v": "1.0.30",
    "date": "18-12-2026",
