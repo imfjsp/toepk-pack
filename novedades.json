@@ -1,6 +1,14 @@
 {
- "latest": "1.0.32",
+ "latest": "1.0.33",
  "versions": [
+  {
+   "v": "1.0.33",
+   "date": "18-12-2026",
+   "title": "Arreglo: el juego no abría",
+   "changes": [
+    "Arreglado el cierre al iniciar el juego que provocaban las armaduras de los sets nuevos."
+   ]
+  },
   {
    "v": "1.0.32",
    "date": "18-12-2026",
