@@ -1,6 +1,17 @@
 {
- "latest": "1.0.33",
+ "latest": "1.0.34",
  "versions": [
+  {
+   "v": "1.0.34",
+   "date": "18-12-2026",
+   "title": "Equipo carmesí y pestaña ordenada",
+   "changes": [
+    "El equipo carmesí de Dungeons and Combat (armadura Monarca, Soberano carmesí y Tejesangre carmesí) ya no es solo del creativo: lo sueltan los jefes de Dungeons and Combat, sale en los cofres de sus estructuras (sobre todo en el Culto de los Débiles), en los cofres más ricos y en las criptas Abisal y de Obsidiana.",
+    "La armadura del Duelista tiene íconos nuevos en el inventario (puesta sigue siendo la misma en 3D).",
+    "La lista de clases \"Ideal para\" ya no se sale de la descripción.",
+    "La pestaña de T'O EPK en el creativo está ordenada por secciones: monedas, botín y llaves, sets, armas únicas, progreso, mascotas, mechas, bloques y huevos."
+   ]
+  },
   {
    "v": "1.0.33",
    "date": "18-12-2026",
