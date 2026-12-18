@@ -1,6 +1,19 @@
 {
- "latest": "1.0.29",
+ "latest": "1.0.30",
  "versions": [
+  {
+   "v": "1.0.30",
+   "date": "18-12-2026",
+   "title": "Tres sets nuevos: Duelista, Corazón Llameante y Rey Demonio",
+   "changes": [
+    "Fuera los cinco sets anteriores (Oni, Águila Ascendente, Aurion, Bahamut y Drakegoat Imperial). Entran tres: Duelista (tier VI), Corazón Llameante y Rey Demonio (tier VII), cada uno mejor que el anterior.",
+    "La armadura del Duelista es un modelo 3D completo (sombrero, casaca, calzas y botas) que se mueve con el cuerpo, también con Epic Fight; en el inventario se ve en 3D. Su arma a distancia es un revólver: 6 balas y recarga.",
+    "El Corazón Llameante lleva corona y alas de llama que planean como élitros; el Rey Demonio, yelmo de hueso y tentáculos a la espalda.",
+    "Armas más grandes en la mano, con movimientos de Epic Fight según su tipo.",
+    "Piedras y esencias nuevas: Gema del Duelista (la suelta la Capitana Cornelia), Esencia del Corazón Llameante (Ignis) y Piedra de Sangre del Rey Demonio (Maledictus).",
+    "Cada set con sus efectos, su poder, su aura propia, la estela y su arma recomendada para cada clase. Míralo en la guía: Sets de equipo."
+   ]
+  },
   {
    "v": "1.0.29",
    "date": "18-12-2026",
