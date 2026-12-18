@@ -1,6 +1,24 @@
 {
- "latest": "1.0.27",
+ "latest": "1.0.29",
  "versions": [
+  {
+   "v": "1.0.29",
+   "date": "18-12-2026",
+   "title": "Estela, alas que vuelan y aura más limpia",
+   "changes": [
+    "Los sets de equipo ya no dibujan el círculo bajo los pies ni los pilares de luz (los rectángulos que se veían, por ejemplo, con el Drakegoat Imperial).",
+    "Con un set de armadura completo dejas una estela de luz con los colores del set al moverte.",
+    "Las alas del set Águila Ascendente vuelan como élitros: salta, pulsa Espacio en el aire y planea; los cohetes te impulsan."
+   ]
+  },
+  {
+   "v": "1.0.28",
+   "date": "18-12-2026",
+   "title": "Cabezal ancho para el excavador",
+   "changes": [
+    "Nueva mejora del mecha excavador: Cabezal ancho (3 niveles). Agranda lo que arranca el taladro: la cara pasa de 3×4 a 5×4, 7×5 y 9×6, y la capa mirando al suelo de 3×3 a 5×5, 7×7 y 9×9. Se compra en la pestaña Mejoras con pistones."
+   ]
+  },
   {
    "v": "1.0.27",
    "date": "18-12-2026",
