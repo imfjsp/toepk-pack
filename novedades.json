@@ -1,6 +1,14 @@
 {
- "latest": "1.0.26",
+ "latest": "1.0.27",
  "versions": [
+  {
+   "v": "1.0.27",
+   "date": "18-12-2026",
+   "title": "Piedras y esencias como antes",
+   "changes": [
+    "Las piedras y esencias de los sets vuelven a su dibujo anterior."
+   ]
+  },
   {
    "v": "1.0.26",
    "date": "18-12-2026",
