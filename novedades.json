@@ -1,6 +1,14 @@
 {
- "latest": "1.0.31",
+ "latest": "1.0.32",
  "versions": [
+  {
+   "v": "1.0.32",
+   "date": "18-12-2026",
+   "title": "Piedras y esencias que brillan",
+   "changes": [
+    "La Gema del Duelista, la Esencia del Corazón Llameante y la Piedra de Sangre del Rey Demonio tienen dibujos nuevos y ahora resplandecen: un halo de su color que respira y brilla en la oscuridad (en la mano y en el suelo), y se mueven: flotan, a la gema le cruza un destello y titilan estrellas, el fuego tiembla y suelta brasas, y una luz sube por los cristales."
+   ]
+  },
   {
    "v": "1.0.31",
    "date": "18-12-2026",
