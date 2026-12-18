@@ -1,6 +1,14 @@
 {
- "latest": "1.0.25",
+ "latest": "1.0.26",
  "versions": [
+  {
+   "v": "1.0.26",
+   "date": "18-12-2026",
+   "title": "Piedras y esencias rediseñadas",
+   "changes": [
+    "Las piedras y esencias de los sets tienen dibujos nuevos: Piedra Oni (cristal carmesí), Esencia del Águila (frasco de luz dorada), Piedra Áurea (diamante celeste engastado en oro), Esencia de Bahamut (orbe con ojo de dragón) y Piedra Imperial (cristal con corona de oro)."
+   ]
+  },
   {
    "v": "1.0.25",
    "date": "17-12-2026",
