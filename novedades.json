@@ -1,6 +1,14 @@
 {
- "latest": "1.0.34",
+ "latest": "1.0.35",
  "versions": [
+  {
+   "v": "1.0.35",
+   "date": "19-12-2026",
+   "title": "Íconos del Duelista",
+   "changes": [
+    "Las piezas del Duelista vuelven a los íconos sacados de su armadura 3D."
+   ]
+  },
   {
    "v": "1.0.34",
    "date": "18-12-2026",
