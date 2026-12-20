@@ -1,6 +1,15 @@
 {
- "latest": "1.0.38",
+ "latest": "1.0.39",
  "versions": [
+  {
+   "v": "1.0.39",
+   "date": "20-12-2026",
+   "title": "Criptas: revives al caer",
+   "changes": [
+    "En las criptas, si caes y te quedan intentos, pierdes uno y vuelves al momento a la entrada de la sala o de la arena del jefe (ya no quedas de espectador).",
+    "Solo al quedarte sin intentos miras como espectador hasta que termine la cripta; si todo el grupo se queda sin intentos, la cripta os vence y volvéis a la entrada con vuestras cosas."
+   ]
+  },
   {
    "v": "1.0.38",
    "date": "20-12-2026",
