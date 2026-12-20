@@ -1,6 +1,15 @@
 {
- "latest": "1.0.35",
+ "latest": "1.0.36",
  "versions": [
+  {
+   "v": "1.0.36",
+   "date": "19-12-2026",
+   "title": "Mobs más justos con tu armadura",
+   "changes": [
+    "Los monstruos que se adaptan a tu equipo ya no atraviesan la armadura ni la rompen rápido: el daño extra se suma a lo que pasa por la armadura, que se gasta como siempre.",
+    "Ese daño extra es menor: hasta x2,5 en monstruos y x3,5 en jefes (antes x4 y x6)."
+   ]
+  },
   {
    "v": "1.0.35",
    "date": "19-12-2026",
