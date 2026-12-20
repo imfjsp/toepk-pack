@@ -1,6 +1,23 @@
 {
- "latest": "1.0.36",
+ "latest": "1.0.37",
  "versions": [
+  {
+   "v": "1.0.37",
+   "date": "20-12-2026",
+   "title": "Maestría, botín por clase y más arreglos",
+   "changes": [
+    "Árbol de habilidades: con el árbol completo se abre la Maestría, cinco habilidades de 10 rangos para gastar los puntos que sobran (vitalidad, poder, energía, guardia y fortuna).",
+    "Las clases que pagan sus técnicas con estamina (guerrero, berserker, ronin, asesino, arquero e ingeniero) ganan bastante más estamina de Epic Fight y su recuperación en sus árboles.",
+    "Los cofres de las criptas dan botín de tu clase: los magos muchos más hechizos, runas, orbes y anillos; los guerreros libros, pociones y armas de su estilo; los arqueros flechas con efecto.",
+    "Los tótems de T'O EPK funcionan también en la segunda mano y saltan antes de que caigas desangrándote.",
+    "Si mueres en la sala del jefe final de una cripta ya no te quedas en espectador para siempre.",
+    "Los anillos dorados de partículas que se quedaban girando (y solo se iban con F11) ya no aparecen.",
+    "Los monstruos que se adaptan a tu equipo también tienen menos vida extra: hasta x3 (jefes x5).",
+    "Las bolsas de clase van a tu mochila si tienes el inventario lleno.",
+    "Panel del servidor: en Mundo → Monstruos se ajusta en vivo cuánto pegan y aguantan los monstruos por el equipo.",
+    "Los castigos de la ruleta corren con la hora real aunque el servidor haya estado apagado."
+   ]
+  },
   {
    "v": "1.0.36",
    "date": "19-12-2026",

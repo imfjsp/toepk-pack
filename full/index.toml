@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "8afbe068873ea050f65d15ba25f7b2404dfdaefde8c83cbd2cdb1a45a5d3002a"
+hash = "fdea24521b401151c8eb7f8cf6d14959c7c315a5b16200e4897d9d53253bc191"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -1035,7 +1035,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "b075f8f31737a1aacbce7e5f913ce6d1142b301448a1aa945281bd9fd85dc9f0"
+hash = "b42db0795a06c320292c92d5e1d3321a7fcad178c07a5fa7c6cbc1609dad7b91"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1114,6 +1114,10 @@ file = "config/forgematica/forgematica_34.176.132.83.json"
 hash = "12174fd2e7b7105aa4aa98a486df7baa470fd770ff30a731cf314c4fd571701a"
 
 [[files]]
+file = "config/forgematica/forgematica_34.176.132.83_dim_irons_spellbooks_pocket_dimension.json"
+hash = "4a6809e2e3fd89774626b695a48533eaeee73131af4f27333f09af1807eae2bf"
+
+[[files]]
 file = "config/forgematica/forgematica_34.176.132.83_dim_minecraft_overworld.json"
 hash = "4a6809e2e3fd89774626b695a48533eaeee73131af4f27333f09af1807eae2bf"
 
@@ -1167,7 +1171,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "cf7809f11993ac414bfcf6892b1e25131fa272cd8fab2b1bf9ead075d91afb31"
+hash = "861189c21aab07c60d16555cc4dd7198ec4c7bcda76223ba916c8583c7a05ed1"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1740,7 +1744,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "b9518d45c5f77f53c32b181d5b7974a4565f7e5e0200bd4181ba91f1c3c5839d"
+hash = "bba3df725eaa4c5fb5ebcb550b671109f52e9710f0f5215e8344c18b9bb2cdad"
 preserve = true
 
 [[files]]
@@ -3392,8 +3396,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.36.jar"
-hash = "a51b137dcc4f5f78e0f90eb7171b2bc790f80f66742beb780b9b3d228c0fd9c8"
+file = "mods/toepk-1.0.37.jar"
+hash = "52e1ab3b0f33459c06cfa2dd430c7edf5cdf9d9324c1006ede2feff2f8053bca"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
@@ -3519,7 +3523,7 @@ hash = "b9319db9492a829b1c072fc993a578bd67bfe227ced50237f43e142fb6160975"
 
 [[files]]
 file = "options.txt"
-hash = "aa6b88fd5f4afeff58386f1479fc7e6c4b8f8c0db3222ed3fc7ef4084209d794"
+hash = "efb73754127856abee9f994f12ec8c02b1b5ba5f18e62e4e717f7223c0fa456e"
 preserve = true
 
 [[files]]
