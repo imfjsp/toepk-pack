@@ -1,6 +1,14 @@
 {
- "latest": "1.0.37",
+ "latest": "1.0.38",
  "versions": [
+  {
+   "v": "1.0.38",
+   "date": "20-12-2026",
+   "title": "El día vuelve a correr",
+   "changes": [
+    "Después de quitar el evento final el día podía quedarse detenido: no se podía dormir, no se hacía de noche y el calendario de eventos no avanzaba. Ahora el tiempo vuelve a correr (también en los mundos donde ya había pasado) y el evento final siempre lo deja andando al terminar o cancelarse."
+   ]
+  },
   {
    "v": "1.0.37",
    "date": "20-12-2026",
