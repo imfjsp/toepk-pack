@@ -1,6 +1,15 @@
 {
- "latest": "1.0.39",
+ "latest": "1.0.40",
  "versions": [
+  {
+   "v": "1.0.40",
+   "date": "20-12-2026",
+   "title": "Invocaciones amigas y armadura que dura",
+   "changes": [
+    "Lo que invocas con magia (un koboldiator, esqueletos, vexes...) y tus mascotas ya no atacan ni persiguen a otros jugadores, haya PvP o no.",
+    "La armadura dura bastante más: los golpes fuertes de los monstruos de nivel alto la gastan mucho menos (los golpes pequeños, igual que siempre)."
+   ]
+  },
   {
    "v": "1.0.39",
    "date": "20-12-2026",
