@@ -2384,6 +2384,10 @@ tier,kind,item
 7,ARMOR,toepk:heartflame_chestplate
 7,ARMOR,toepk:heartflame_helmet
 7,ARMOR,toepk:heartflame_leggings
+7,ARMOR,toepk:sculk_boots
+7,ARMOR,toepk:sculk_chestplate
+7,ARMOR,toepk:sculk_helmet
+7,ARMOR,toepk:sculk_leggings
 7,ARMOR,traveloptics:cursed_wraithguard_boots
 7,ARMOR,traveloptics:cursed_wraithguard_chestplate
 7,ARMOR,traveloptics:cursed_wraithguard_crown
@@ -2415,6 +2419,9 @@ tier,kind,item
 7,TOOL,toepk:heartflame_hoe
 7,TOOL,toepk:heartflame_pickaxe
 7,TOOL,toepk:heartflame_shovel
+7,TOOL,toepk:sculk_hoe
+7,TOOL,toepk:sculk_pickaxe
+7,TOOL,toepk:sculk_shovel
 7,WEAPON,cataclysm_spellbooks:murasama_blade
 7,WEAPON,cataclysm_spellbooks:soul_brazier
 7,WEAPON,cataclysm_spellbooks:the_berserker
@@ -2457,6 +2464,13 @@ tier,kind,item
 7,WEAPON,toepk:heartflame_katana
 7,WEAPON,toepk:heartflame_scythe
 7,WEAPON,toepk:heartflame_sword
+7,WEAPON,toepk:sculk_axe
+7,WEAPON,toepk:sculk_big_sword
+7,WEAPON,toepk:sculk_club
+7,WEAPON,toepk:sculk_dagger
+7,WEAPON,toepk:sculk_glaive
+7,WEAPON,toepk:sculk_macuahuitl
+7,WEAPON,toepk:sculk_slayer
 7,WEAPON,toepk:void_blade
 7,WEAPON,traveloptics:abyssal_tidecaller
 7,WEAPON,traveloptics:abyssal_tidecaller_level_one
