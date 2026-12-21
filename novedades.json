@@ -1,6 +1,18 @@
 {
- "latest": "1.0.40",
+ "latest": "1.0.41",
  "versions": [
+  {
+   "v": "1.0.41",
+   "date": "21-12-2026",
+   "title": "La Corrupción Sculk y el Mega Warden",
+   "changes": [
+    "Nuevo evento nocturno: la Corrupción Sculk. El suelo se vuelve sculk alrededor de un corazón que late y de la tierra trepan oleadas de criaturas: cangrejos, crustáceos, chillones, centinelas, portadores de almas y veladores del eco.",
+    "Vence las oleadas y despierta su amo, el Mega Warden: zarpazos, golpes que rompen el suelo, su estallido sónico y ataques desde debajo de la tierra. Si sale de la tierra sin atrapar a nadie queda aturdido un momento.",
+    "Al vencerlo la corrupción se retira y el terreno vuelve a quedar como estaba. Hay cofre de recompensa para quienes pelearon.",
+    "Nuevo set de Sculk, un poco por debajo del Corazón Llameante: daga, guja, macuahuitl, maza de púas, mandoble, Matawardens, hacha y herramientas, con vetas que brillan en la oscuridad, y su armadura.",
+    "El set se forja con los materiales que sueltan las criaturas del evento y con el Corazón del Mega Warden. Con las 4 piezas tus golpes sueltan la onda sónica del Warden y la Oscuridad no te afecta."
+   ]
+  },
   {
    "v": "1.0.40",
    "date": "20-12-2026",
