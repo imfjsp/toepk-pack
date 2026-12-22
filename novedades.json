@@ -1,6 +1,18 @@
 {
- "latest": "1.0.47",
+ "latest": "1.0.48",
  "versions": [
+  {
+   "v": "1.0.48",
+   "date": "22-12-2026",
+   "title": "Arreglos de la invasión goblin y la guía de jefes",
+   "changes": [
+    "Invasión goblin arreglada: las oleadas ya no se daban por ganadas solas (el Toro llegaba de una y «caía» sin que nadie lo tocara). Los goblins vuelven a verse remarcados en dorado.",
+    "Barras de jefe y de eventos: una sola barra que baja segundo a segundo (antes aparecía una nueva cada segundo); igual en el asedio de saqueadores.",
+    "Guía de jefes de Cedric: ya no parpadea. Dice qué estructura encontró, su centro, alturas, tamaño y si está bajo tierra, bajo el agua o en el aire, con una flecha y la distancia. Busca cada vez más lejos hasta encontrarla y se puede cancelar.",
+    "Cedric, Mizzlewick, Quindle y Bromnar ahora son altos (2,5 a 3 bloques).",
+    "Los tentáculos del Rey Demonio quedan siempre a la vista en la espalda."
+   ]
+  },
   {
    "v": "1.0.47",
    "date": "22-12-2026",
