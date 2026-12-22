@@ -1,6 +1,19 @@
 {
- "latest": "1.0.45",
+ "latest": "1.0.46",
  "versions": [
+  {
+   "v": "1.0.46",
+   "date": "22-12-2026",
+   "title": "Goblins más fluidos y tentáculos vivos",
+   "changes": [
+    "Menos lag con muchos jefes y goblins en pantalla: los modelos se dibujan sin generar basura de memoria y solo los que ves; los goblins ya no brillan (se dibujaban dos veces).",
+    "Las oleadas goblin llegan corriendo desde un lado (el aviso dice por dónde), en columna y con los helicópteros detrás; pelean al acercarte o al llegar a la aldea.",
+    "Helicóptero goblin: las hélices giran siempre, se inclina al avanzar y al girar, y su vuelo es más suave.",
+    "Transiciones más suaves entre animaciones de goblins, mechas y el Toro; los mechas ya no se ponen rojos con cada golpe.",
+    "Armadura del Rey Demonio: la espalda ya no se ve negra (tiene placa con columna de hueso).",
+    "Tentáculos del Rey Demonio con física: se doblan en cada articulación, se arrastran al correr, se quedan atrás al girar, se mecen al caminar y latiguean al atacar."
+   ]
+  },
   {
    "v": "1.0.45",
    "date": "22-12-2026",
