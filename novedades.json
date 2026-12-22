@@ -1,6 +1,20 @@
 {
- "latest": "1.0.46",
+ "latest": "1.0.47",
  "versions": [
+  {
+   "v": "1.0.47",
+   "date": "22-12-2026",
+   "title": "Cedric y su guía de jefes",
+   "changes": [
+    "Cuatro comerciantes nuevos con modelos propios: Cedric Coincloak (banquero), Mizzlewick (ingeniero), Quindle (mago) y Bromnar (forjador).",
+    "Cedric tiene una guía de 89 jefes de los mods del pack: cómo se encuentra o invoca cada uno, qué necesitas, qué suelta y consejos. Por dinero te dice dónde está la guarida más cercana (solo cobra si la encuentra).",
+    "La guarida comprada queda en tu brújula y te llega un punto de ruta para el minimapa. Nueva categoría «Jefes del mundo» en la wiki.",
+    "Mizzlewick vende piezas de Create, redstone, celdas de vapor, kits de reparación y munición de mecha; compra núcleos goblin.",
+    "Quindle vende tintas, amatista, esencia arcana, orbes, runas, libros y pergaminos de hechizos.",
+    "Bromnar compra el botín de los jefes (lingotes, corazones de dragón, estrellas del Nether…) y vende herrería fina.",
+    "Los administradores pueden editar el cartel sobre la cabeza de cualquier comerciante: línea bajo el nombre, línea al acercarse, icono, color, tamaño y si se ve."
+   ]
+  },
   {
    "v": "1.0.46",
    "date": "22-12-2026",
