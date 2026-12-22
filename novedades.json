@@ -1,6 +1,14 @@
 {
-  "latest": "1.0.42",
+  "latest": "1.0.43",
   "versions": [
+    {
+      "v": "1.0.43",
+      "date": "21-12-2026",
+      "title": "Arreglo: crash de partículas",
+      "changes": [
+        "Arreglado el crash «Ticking Particle» (y el aviso de AsyncParticles en el chat) que aparecía cerca de las almas glitcheadas de More Relics y otras partículas animadas."
+      ]
+    },
     {
       "v": "1.0.42",
       "date": "21-12-2026",
