@@ -1,6 +1,17 @@
 {
- "latest": "1.0.48",
+ "latest": "1.0.49",
  "versions": [
+  {
+   "v": "1.0.49",
+   "date": "22-12-2026",
+   "title": "Retoques de la guía de Cedric",
+   "changes": [
+    "Guía de jefes: los retratos se miden solos y caben enteros en su recuadro (antes algunos jefes enormes no se veían).",
+    "La flecha de «Dónde está» ahora es una aguja de brújula que apunta hacia la guarida según hacia dónde miras.",
+    "Los textos de la barra de compra ya no se montan sobre los botones.",
+    "Cedric, Mizzlewick, Quindle y Bromnar, más altos todavía."
+   ]
+  },
   {
    "v": "1.0.48",
    "date": "22-12-2026",
