@@ -1,6 +1,18 @@
 {
-  "latest": "1.0.43",
+  "latest": "1.0.44",
   "versions": [
+    {
+      "v": "1.0.44",
+      "date": "21-12-2026",
+      "title": "Artefactos de sculk",
+      "changes": [
+        "Tres artefactos nuevos para Curios, hechos con el Corazón del Mega Warden y los ojos, almas y gargantas de la corrupción. Se ven en 3D en tu personaje y el ojo de Curios los oculta.",
+        "Capucha Resonante (cabeza): críticos más fáciles y fuertes; esquivar con Epic Fight hace crítico tu siguiente golpe y devuelve estamina; 4 críticos cargan una onda sónica.",
+        "Mochila del Eco (espalda): combos más largos y fuertes; cada 10 pasos recarga tus técnicas; con x20 la siguiente técnica es gratis; encadenar dos técnicas potencia la segunda.",
+        "Arnés de Almas (espalda, para magos): poder mágico y maná; las almas hacen gratis y más fuerte tu siguiente hechizo o técnica; alternar técnica y hechizo da Armonía.",
+        "Hay un hueco de espalda más en Curios, para que tu mochila siga cabiendo junto a la de sculk. Los Shattered ahora también sueltan gargantas."
+      ]
+    },
     {
       "v": "1.0.43",
       "date": "21-12-2026",
