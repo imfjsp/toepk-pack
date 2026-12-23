@@ -1,6 +1,20 @@
 {
- "latest": "1.0.53",
+ "latest": "1.0.54",
  "versions": [
+  {
+   "v": "1.0.54",
+   "date": "23-12-2026",
+   "title": "Mejoras de estaciones y castigos nuevos",
+   "changes": [
+    "Mejoras de estaciones: una pestaña ★ al costado de la mesa de crafteo, el horno, el alto horno y el ahumador. Se compran con monedas, son tuyas y sirven en todas las estaciones de ese tipo.",
+    "Mesa portátil: clic derecho con una mesa de crafteo en la mano (apuntando al aire) abre su cuadrícula donde estés.",
+    "Horno, alto horno y ahumador: más velocidad (3 niveles, hasta 60 % menos tiempo) y combustible que dura más (hasta el doble).",
+    "Fundición total (alto horno) y Cocina total (ahumador): cocinan todo lo que cocina un horno —piedra, arena, troncos…— a doble velocidad. Pon el bloque arriba a mano.",
+    "Sazón del chef (ahumador): al ahumar comida, a veces sale una porción de más (15 % / 30 %).",
+    "Castigos nuevos en la ruleta: Muerte doble (al morir se pierden 2 vidas) y Castigos eternos (los castigos activos duran 12 horas más y los nuevos un 50 % más).",
+    "Jefes: su daño vuelve a como estaba antes de la 1.0.50, y ningún golpe de un jefe (ni de sus disparos o invocaciones) te quita más del 35 % de tu vida: ya no matan de un golpe."
+   ]
+  },
   {
    "v": "1.0.53",
    "date": "23-12-2026",
