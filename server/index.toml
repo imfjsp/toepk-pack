@@ -887,7 +887,7 @@ hash = "2cd017af6632239398b694fadf8191d6073cf39585549876cc682843f521ecb3"
 
 [[files]]
 file = "config/fancy_trail-client.toml"
-hash = "1d2886828d7f47b27ea77b56bd5837fd9f1b60bdbe71db99ad8eee376020f346"
+hash = "67c5afc0681da412dde302f861257c388351c1fc6b721a4352b5dfe5749f361e"
 
 [[files]]
 file = "config/fantasy_armor-client.toml"
@@ -2963,8 +2963,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.49.jar"
-hash = "3db5c895d3cfdf9547a7de1fa0fabc70e231cac1adfdddd3b3c0b50ae2ad5926"
+file = "mods/toepk-1.0.50.jar"
+hash = "755762965891dd4cb14c0b3cb709c75aecd2314901aee3b670a8470f1abb0563"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"

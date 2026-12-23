@@ -1,6 +1,20 @@
 {
- "latest": "1.0.49",
+ "latest": "1.0.50",
  "versions": [
+  {
+   "v": "1.0.50",
+   "date": "23-12-2026",
+   "title": "Mechas blindados, magia amistosa y monstruos más duros",
+   "changes": [
+    "La Maza del Alba del clérigo ya no cuenta como puños: pelea como un arma de una mano (hacha de Epic Fight).",
+    "Grieta del Vacío: se abre en el sitio más plano de la zona y sobre el terreno más alto, sin quedar hundida entre bloques. Sus luces (halos, columna, grietas del suelo) y los rayos largos se apagan al pasar cerca de tu cámara: ya no tapan media pantalla.",
+    "Destellos de colores en peleas: se bajaron los efectos de Fancy Trail (aberración cromática, distorsión del aire y fantasmas del arma), que salían en pantalla al atacar.",
+    "Mechas: los jugadores ya no pueden dañarlos, ni con golpes, flechas, hechizos ni invocaciones. Tienen blindaje: la mitad del daño de los monstruos, y ningún golpe les quita más del 8 % de su integridad.",
+    "Mechas que «desaparecían»: si te desconectas dentro de uno, ahora te bajas antes y el mecha se queda. La llave dice dónde está tu mecha (otra dimensión, lejos, o destruido) y si está cerca en una zona sin cargar, la despierta y lo llama.",
+    "Hechizos de otros jugadores (y sus invocaciones) ya no te dejan efectos dañinos como Marchitez o veneno con el PvP apagado.",
+    "Monstruos y jefes más duros: más vida y daño por nivel y por equipo, y los renacimientos ahora suben a los monstruos hasta el nivel 125."
+   ]
+  },
   {
    "v": "1.0.49",
    "date": "22-12-2026",

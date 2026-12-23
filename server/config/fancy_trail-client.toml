@@ -27,7 +27,7 @@
 	#0.0 = No effect, 1.0 = Maximum effect
 	#Default: 0.3
 	#Range: 0.0 ~ 3.4028234663852886E38
-	chromaticEffect = 2.4
+	chromaticEffect = 0.0
 
 [additional_particles]
 	#The speed multiplier for additional particles (0.0 - ...)
@@ -55,12 +55,12 @@
 
 [common_air_trail]
 	#enable common air trail
-	isOpenAir = true
+	isOpenAir = false
 
 [weapon_afterimage]
 	#Enable weapon 3D model ghost afterimages during attacks
 	#Default: true
-	enabled = true
+	enabled = false
 	#Number of ghost copies trailing behind the weapon
 	#Higher values = longer trail but more GPU work
 	#Range: 1 - 16
