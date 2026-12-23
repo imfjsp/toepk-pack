@@ -1,6 +1,17 @@
 {
- "latest": "1.0.51",
+ "latest": "1.0.52",
  "versions": [
+  {
+   "v": "1.0.52",
+   "date": "23-12-2026",
+   "title": "Botín de jefes repartido",
+   "changes": [
+    "El botín de los jefes va directo a los inventarios de quienes pelearon, repartido parejo: lo que se puede dividir se divide y lo único va a quien lleva menos (contando la rareza). Si estabas muerto, tu parte te llega al reaparecer.",
+    "Esencias y cristales de sets (como los del Rey Demonio de Maledictus): ahora los recibe todo el que peleó, aunque haya hecho poco daño o haya muerto antes del final.",
+    "Misiones de jefes: cuentan para todos los que pelearon, no solo para el que dio el último golpe.",
+    "Guía de Cedric: Arachne, Leónidas, Proteus y el Wraithon ya no figuran en las criptas. Su ficha explica que viven en su propia dimensión y cómo se llega con su objeto. Cedric vende el Arpa dorada, el Yelmo perdido y la Invitación del Mímico."
+   ]
+  },
   {
    "v": "1.0.51",
    "date": "23-12-2026",
