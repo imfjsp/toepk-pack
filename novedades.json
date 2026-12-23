@@ -1,6 +1,14 @@
 {
- "latest": "1.0.61",
+ "latest": "1.0.62",
  "versions": [
+  {
+   "v": "1.0.62",
+   "date": "23-12-2026",
+   "title": "Animaciones más seguras",
+   "changes": [
+    "Arreglado: algunas animaciones de Weapons of Miracles (como la Ascensión de la subclase No Muerto) fallaban en el servidor si tenías otra arma en la mano. La protección de la 1.0.59 evitó que te sacara, pero cortaba la animación; ahora solo se salta ese detalle y la animación sigue."
+   ]
+  },
   {
    "v": "1.0.61",
    "date": "23-12-2026",
