@@ -1,6 +1,20 @@
 {
- "latest": "1.0.57",
+ "latest": "1.0.58",
  "versions": [
+  {
+   "v": "1.0.58",
+   "date": "23-12-2026",
+   "title": "Subclases",
+   "changes": [
+    "Subclases: desde el nivel 80 puedes sumar una de 11 subclases a tu clase: Viento, Sangre, Jack, Domador de Bestias, Ninja, No Muerto, Agua, Artes Marciales, Espiritista, Fénix y Pistolero.",
+    "Cada una trae su pasiva, sus activas y su definitiva, con los modelos, efectos, animaciones de Epic Fight y sonidos de su pack.",
+    "Se eligen en Habilidades → Técnicas de clase → botón Subclase. La primera es gratis; cambiar cuesta monedas y lo aprendido en cada una se guarda.",
+    "Tecla K (cambiable): pasa tus cuatro teclas de técnica a la subclase y de vuelta. La barra cambia al color de la subclase y te dice cuál está activa.",
+    "Las técnicas de subclase suben a rango 5 como las de clase y se pagan con el maná o la estamina de tu clase.",
+    "Optimización: los ajustes del pack se leen una sola vez (antes se volvían a leer en cada golpe y en cada cuadro), y los efectos de técnicas calculan menos cosas por cuadro.",
+    "La tienda de Bruno muestra sus bloques al momento al bajar por la lista (antes los de abajo tardaban segundos en aparecer)."
+   ]
+  },
   {
    "v": "1.0.57",
    "date": "23-12-2026",
