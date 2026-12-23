@@ -1,6 +1,17 @@
 {
- "latest": "1.0.58",
+ "latest": "1.0.59",
  "versions": [
+  {
+   "v": "1.0.59",
+   "date": "23-12-2026",
+   "title": "Subclases sin desconexiones",
+   "changes": [
+    "Arreglado: usar técnicas del Domador de Bestias desconectaba del servidor («Internal server error»). Algunas animaciones de otros addons (las garras de Nightfall, la de EF Awaken y la de Dawn Day) están hechas para sus propias armas y fallaban en el servidor si tenías otra cosa en la mano.",
+    "Las técnicas ya no usan esas animaciones: el Domador, Agua, Artes Marciales y Sangre usan las de Epic Fight en su lugar. Si algún addon trae otra de ese tipo, se salta sola.",
+    "Revisadas las 11 subclases: cualquier error en una técnica, proyectil, zona, pasiva o golpe queda en el registro del servidor y ya no te saca ni cae el servidor.",
+    "Red de seguridad general: si algo falla mientras el servidor actualiza a un jugador (de cualquier mod), queda en el registro y el jugador sigue conectado."
+   ]
+  },
   {
    "v": "1.0.58",
    "date": "23-12-2026",
