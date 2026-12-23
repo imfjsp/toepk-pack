@@ -1,6 +1,18 @@
 {
- "latest": "1.0.62",
+ "latest": "1.0.63",
  "versions": [
+  {
+   "v": "1.0.63",
+   "date": "23-12-2026",
+   "title": "Los efectos de las técnicas se ven",
+   "changes": [
+    "Arreglado: los efectos pegados a un jugador (espíritus del Espiritista, alas del Fénix, caballo de la ulti, alas y anillos del Paladín, ángel del Clérigo, cartas del Brujo, auras y más) solo se enviaban a quien estuviera cerca del centro del mundo, así que casi nadie los veía. Ahora se envían a quien esté cerca del jugador.",
+    "Arreglado: esos efectos además salían girados al doble; ahora miran hacia donde mira el jugador.",
+    "Espiritista: el gólem ya no desaparece al aparecer (su cúpula ahora es un efecto aparte). La serpiente, la garra y el tigre caminan a tu lado cuando te mueves y se lanzan hasta el enemigo al morder o saltar.",
+    "Fénix: las alas de la ulti ahora salen en tu espalda (antes quedaban a la altura de los pies) y brillan.",
+    "Ronin: la ulti ahora sí muestra el dragón de rayos a tu espalda que promete la descripción."
+   ]
+  },
   {
    "v": "1.0.62",
    "date": "23-12-2026",
