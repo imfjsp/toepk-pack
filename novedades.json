@@ -1,6 +1,15 @@
 {
- "latest": "1.0.59",
+ "latest": "1.0.60",
  "versions": [
+  {
+   "v": "1.0.60",
+   "date": "23-12-2026",
+   "title": "Menos cierres del juego",
+   "changes": [
+    "Arreglado: el juego se cerraba al hacer clic derecho sobre un Atlatitan invocado (T.O Magic 'n Extras) cuando su invocador no estaba cargado.",
+    "Arreglado: cierres al dibujar efectos de Photon (hechizos y armas con partículas) y las estelas de Olympus (arpías, almas) mientras AsyncParticles los movía en paralelo. Ahora esas partículas se mueven en orden y, si aun así cambian a mitad de un cuadro, se salta ese cuadro en vez de cerrar el juego."
+   ]
+  },
   {
    "v": "1.0.59",
    "date": "23-12-2026",

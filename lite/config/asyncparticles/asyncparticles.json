@@ -1,44 +1,49 @@
 {
- "version": 2,
- "particle": {
-  "particleLimit": 6000,
-  "cleanupStrategy": "PARALLEL_WITH_TICK",
-  "parallelQueueRemoval": false,
-  "parallelQueueEviction": false,
-  "particleLightCache": true,
-  "cullUnderwaterParticleType": true
- },
- "tick": {
-  "animationTickMode": true,
-  "particleAsyncMode": "SEQUENTIAL",
-  "gpuOnlyAsyncParticleTick": false,
-  "tickWeatherAsync": true,
-  "deferredTextureTick": true,
-  "failPerSecLimit": 5,
-  "failBehavior": "MARK_AS_SYNC",
-  "suppressCME": false,
-  "syncAnimationClasses": [],
-  "syncParticleClasses": [
-   "pigcart.particlerain.particle.BlockDisplayParticle"
-  ]
- },
- "rendering": {
-  "particleCulling": "SPHERE",
-  "gpuAcceleration": false,
-  "appendNewParticlesToRenderer": true,
-  "computeExecutionStage": "LEVEL_RENDERING",
-  "tickRendererOnMainThread": false,
-  "cullWeathers": true
- },
- "valkyrienSkies": {
-  "rainEffect": "STATIONARY",
-  "fixParticleLights": true
- },
- "create": {
-  "rainEffect": "ALWAYS",
-  "tickRainBlockingRange": 16
- },
- "mobile": {
-  "multiDrawWorkaround": true
- }
+  "version": 2,
+  "particle": {
+    "particleLimit": 6000,
+    "cleanupStrategy": "PARALLEL_WITH_TICK",
+    "parallelQueueRemoval": false,
+    "parallelQueueEviction": false,
+    "particleLightCache": true,
+    "cullUnderwaterParticleType": true
+  },
+  "tick": {
+    "animationTickMode": true,
+    "particleAsyncMode": "SEQUENTIAL",
+    "gpuOnlyAsyncParticleTick": false,
+    "tickWeatherAsync": true,
+    "deferredTextureTick": true,
+    "failPerSecLimit": 5,
+    "failBehavior": "MARK_AS_SYNC",
+    "suppressCME": false,
+    "syncAnimationClasses": [],
+    "syncParticleClasses": [
+      "pigcart.particlerain.particle.BlockDisplayParticle",
+      "com.lowdragmc.photon.client.gameobject.emitter.particle.ParticleEmitter",
+      "com.lowdragmc.photon.client.gameobject.emitter.trail.TrailEmitter",
+      "com.lowdragmc.photon.client.gameobject.emitter.beam.BeamEmitter",
+      "dev.xylonity.olympus.client.particle.SoulTrailParticle",
+      "dev.xylonity.olympus.client.particle.HarpyProjectileTrailParticle"
+    ]
+  },
+  "rendering": {
+    "particleCulling": "SPHERE",
+    "gpuAcceleration": false,
+    "appendNewParticlesToRenderer": true,
+    "computeExecutionStage": "LEVEL_RENDERING",
+    "tickRendererOnMainThread": false,
+    "cullWeathers": true
+  },
+  "valkyrienSkies": {
+    "rainEffect": "STATIONARY",
+    "fixParticleLights": true
+  },
+  "create": {
+    "rainEffect": "ALWAYS",
+    "tickRainBlockingRange": 16
+  },
+  "mobile": {
+    "multiDrawWorkaround": true
+  }
 }
