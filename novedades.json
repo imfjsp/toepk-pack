@@ -1,6 +1,15 @@
 {
- "latest": "1.0.56",
+ "latest": "1.0.57",
  "versions": [
+  {
+   "v": "1.0.57",
+   "date": "23-12-2026",
+   "title": "Bloques sin límite",
+   "changes": [
+    "Los bloques de Bruno, el Constructor ya no se agotan: se pueden comprar todas las veces que quieras.",
+    "Con Shift + clic compras 10 de una vez (320 bloques)."
+   ]
+  },
   {
    "v": "1.0.56",
    "date": "23-12-2026",
