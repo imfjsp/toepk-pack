@@ -14,7 +14,14 @@
   "entityWhitelist": [
     "botania:mana_burst",
     "drg_flares:drg_flares",
-    "quark:soul_bead"
+    "quark:soul_bead",
+    "toepk:void_rift",
+    "toepk:rift_anchor",
+    "toepk:final_rift",
+    "toepk:final_core",
+    "toepk:final_storm",
+    "toepk:storm_soul",
+    "toepk:supply_drop"
   ],
   "tracingDistance": 112,
   "debugMode": false,
@@ -67,7 +74,14 @@
     "minecraft:pale_oak_chest_boat",
     "minecraft:bamboo_chest_raft",
     "minecraft:mangrove_chest_boat",
-    "voidscape:corrupted_pawn"
+    "voidscape:corrupted_pawn",
+    "toepk:void_rift",
+    "toepk:rift_anchor",
+    "toepk:final_rift",
+    "toepk:final_core",
+    "toepk:final_storm",
+    "toepk:storm_soul",
+    "toepk:supply_drop"
   ],
   "disableF3": false,
   "skipEntityCulling": false,
