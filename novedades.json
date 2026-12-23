@@ -1,12 +1,20 @@
 {
- "latest": "1.0.55",
+ "latest": "1.0.56",
  "versions": [
+  {
+   "v": "1.0.56",
+   "date": "23-12-2026",
+   "title": "Bruno a tu altura",
+   "changes": [
+    "Bruno, el Constructor ahora mide lo mismo que un jugador (antes era de 3 bloques)."
+   ]
+  },
   {
    "v": "1.0.55",
    "date": "23-12-2026",
    "title": "Bruno, el Constructor",
    "changes": [
-    "Comerciante nuevo con su propio modelo: Bruno, el Constructor (alto, como los de Khan).",
+    "Comerciante nuevo con su propio modelo: Bruno, el Constructor.",
     "Vende más de 220 bloques de construcción de Minecraft y de los mods: piedras, ladrillos, maderas, vidrios, concreto, terracota, cuarzo, prismarina, tejas, cobre encerado y las piedras talladas de Create, Quark, Regions Unexplored, Alex's Caves, Deeper Darker, Better End, Better Nether, Cataclysm, Supplementaries, Ice and Fire y Dungeons and Combat.",
     "Todo en montones de 32 a precio bajo: de 6 a 40 cobres. Los bloques comunes están desde el nivel Novato; los de los mods y los luminosos se abren al subirle de nivel.",
     "Se pone con /toepk npc constructor."
