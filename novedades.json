@@ -1,6 +1,15 @@
 {
- "latest": "1.0.60",
+ "latest": "1.0.61",
  "versions": [
+  {
+   "v": "1.0.61",
+   "date": "23-12-2026",
+   "title": "Grietas que se ven bien",
+   "changes": [
+    "Arreglado: las Grietas del Vacío podían verse invisibles o convertirse en una pared enorme de estrellas del End que tapaba la pantalla. Pasaba sobre todo a quien llegaba cuando la grieta ya estaba abierta: su juego calculaba mal el tiempo de la grieta.",
+    "Lo mismo arreglado en las grietas del evento final, el golpe a los anclajes y al núcleo del Wither, y los envíos del cielo."
+   ]
+  },
   {
    "v": "1.0.60",
    "date": "23-12-2026",

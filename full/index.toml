@@ -1748,7 +1748,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "65ef7e1d565526d6d1727d08d55344857772a4cd1598624c772ff5c6168b7390"
+hash = "a85fddaea5503e3f63888ad699722d3ade72ab066db2d989488762898154689e"
 preserve = true
 
 [[files]]
@@ -1862,7 +1862,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "57f7b8b66035a7f0513b4135e1d1664cecdf1f31ed4baace399e554997750eb2"
+hash = "174f766b28006ea1d88c4d3d8e6f95fd20ae2da9947f8d36ca89550775f70c42"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -3400,8 +3400,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.60.jar"
-hash = "c546c6125ba313881739f18fff6de666831b6b7ab2797baf1740e7470c03d5f5"
+file = "mods/toepk-1.0.61.jar"
+hash = "cdf41c09fb4c750cc690f4d211d3974d8f7c98318907a417006d20b39723369f"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
