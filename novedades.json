@@ -1,6 +1,19 @@
 {
- "latest": "1.0.63",
+ "latest": "1.0.64",
  "versions": [
+  {
+   "v": "1.0.64",
+   "date": "23-12-2026",
+   "title": "Más efectos de los packs",
+   "changes": [
+    "No Muerto: los sellos malditos se ven sobre la cabeza de los enemigos (una marca por carga, como en el pack), y al ejecutar aparece la cruz de la Sentencia. Los golpes muestran el destello del pack.",
+    "No Muerto: las Cadenas Espectrales ahora salen de tu mano y se quedan enganchadas a cada enemigo mientras lo arrastras (antes eran cadenas fijas, cortas y que quedaban atrás). Lo mismo con la cadena del tercer Golpe Mortal.",
+    "No Muerto: Carga Fantasma y Sentencia de Muerte con la nube de chispas que se juntan a tu alrededor, la zona marcada brillante, la estela al caer en picado, la hoja de almas a la altura del cuerpo y la barrera ya no queda medio enterrada.",
+    "Jack: en Pesadilla se ven los chorros rojos de vida que salen de los enemigos hacia ti, y las calaveras de calabaza giran alrededor de su cuerpo (antes quedaban a 4 bloques de altura).",
+    "Agua, Artes Marciales, Espiritista y Pistolero: sus golpes muestran el destello de impacto de su pack.",
+    "Efectos que salían medio enterrados ahora quedan a la altura del cuerpo: dragón de agua del Samurái de Agua, embestida y plumas del Fénix, transformación, dagas y guadaña de Sangre, sobrecalentamiento del Pistolero, golpe ágil de Artes Marciales y la sombra del Ninja."
+   ]
+  },
   {
    "v": "1.0.63",
    "date": "23-12-2026",
