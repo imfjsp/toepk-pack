@@ -1,6 +1,19 @@
 {
- "latest": "1.0.50",
+ "latest": "1.0.51",
  "versions": [
+  {
+   "v": "1.0.51",
+   "date": "23-12-2026",
+   "title": "Nivel 250 y Ascensión",
+   "changes": [
+    "El nivel de aventurero sube hasta 250. Pasado el 100 cada nivel cuesta bastante más (hasta 7 veces lo que costaba el 100). Los tiers de equipo se abren en los mismos niveles de siempre.",
+    "Árboles de habilidad más grandes: la Ascensión. Bajo la habilidad suprema, cada rama sigue con 4 habilidades más (niveles 120, 145, 175 y 205) que se juntan en una segunda habilidad suprema en el 240.",
+    "Maestría (los puntos que sobran): sigue abriéndose con el árbol completo hasta el nivel 100 y ahora tiene 20 rangos por habilidad. Cuando aprendes todo, ya no se entregan más puntos.",
+    "Monstruos hasta el nivel 300, y nacen 1 o 2 niveles por encima de los jugadores cercanos.",
+    "La vida de los monstruos vuelve a como estaba antes de la 1.0.50 y deja de crecer pasado el nivel 100: desde ahí solo sube su daño.",
+    "Pasado el 100, un corazón extra cada 20 niveles."
+   ]
+  },
   {
    "v": "1.0.50",
    "date": "23-12-2026",
