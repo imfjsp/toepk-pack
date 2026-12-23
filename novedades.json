@@ -1,6 +1,18 @@
 {
- "latest": "1.0.52",
+ "latest": "1.0.53",
  "versions": [
+  {
+   "v": "1.0.53",
+   "date": "23-12-2026",
+   "title": "Teclado de controles",
+   "changes": [
+    "Nuevo Teclado de controles (F6, o el botón «Teclado visual» en Opciones → Controles): un teclado latinoamericano con numpad y un mouse donde cada tecla muestra qué hace, con el color de su mod. Las que chocan brillan en rojo; las compartidas a propósito (como Epic Fight sobre el ataque) tienen un borde ámbar.",
+    "Pasa el mouse por una tecla y ves todo lo que hace, de qué mod es, cuándo funciona y con qué choca. Hay capas para ver las combinaciones con Shift, Ctrl y Alt.",
+    "Para cambiar una tecla: elige la acción en la lista (con buscador y filtros: con choque, sin tecla, cambiadas, por mod) y haz clic en la tecla del dibujo o presiónala. Antes de soltarla te avisa si chocaría.",
+    "Deshacer ↶ y rehacer ↷ cualquier cambio. Nada llega al juego hasta que pulses Guardar.",
+    "Reorganizar (con aviso antes): deja lo de Minecraft en su lugar (Q soltar, F5 cámara, E inventario…), las acciones importantes solas y ninguna tecla chocando. La primera técnica de clase pasa a la V."
+   ]
+  },
   {
    "v": "1.0.52",
    "date": "23-12-2026",
