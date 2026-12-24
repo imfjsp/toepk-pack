@@ -1,6 +1,19 @@
 {
- "latest": "1.0.65",
+ "latest": "1.0.66",
  "versions": [
+  {
+   "v": "1.0.66",
+   "date": "24-12-2026",
+   "title": "Monstruos armados y armas legendarias",
+   "changes": [
+    "Zombis, esqueletos, piglins y saqueadores salen con sets de armadura completos de los mods del pack y con armas de Epic Fight, Nightfall, Weapons of Miracles, Simply Swords y más. Según su nivel mejoran el tier, los encantamientos (pasado el nivel 100 superan el máximo normal) y desde el nivel 20 sus armas pueden traer runas. Nada de ese equipo se suelta nunca.",
+    "Armas de Weapons of Miracles y Nightfall: más daño, efectos propios de cada una (sangrado, rayos en cadena, quemar, robo de vida, remates, cortes que se repiten...) y su daño crece con tu nivel (hasta +60 %). Sus movimientos y habilidades siguen iguales.",
+    "Armas únicas de Simply Swords: cada una tiene su tier (de III a VII), más daño según el tier y efectos nuevos. Algunas se usan desde temprano y otras son de fin de juego.",
+    "Las armas de Simply Swords y Weapons of Miracles aparecen más en los cofres, de los tiers que puedes usar según tu nivel.",
+    "Árbol de habilidades: los rangos de las habilidades de Maestría (las de los puntos que sobran) ahora se ven como cuadritos separados, en vez de una línea.",
+    "Mod nuevo para todos: Draconic Impulse."
+   ]
+  },
   {
    "v": "1.0.65",
    "date": "24-12-2026",

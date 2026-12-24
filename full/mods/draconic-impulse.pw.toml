@@ -1,0 +1,12 @@
+name = "Draconic Impulse: Ice and Fire + Iron's Spells"
+filename = "draconicimpulse-3.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4db9de507d4df41d6e577bc5e841d49f81fd0647"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10538796
+project-id = 1831655

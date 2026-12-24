@@ -2198,6 +2198,11 @@ hash = "a20978bb13893998e496eac4103a2beaa524bea7a0f11f5e2a95da215f63c4c6"
 metafile = true
 
 [[files]]
+file = "mods/draconic-impulse.pw.toml"
+hash = "4d91df30ed6ee29beae303ece79dc963b3733f7ba275e0d16baa9e18ea725422"
+metafile = true
+
+[[files]]
 file = "mods/dungeoncrawl.pw.toml"
 hash = "7dd71d5bc8e7544f7ae5ff76e65aa7ad62fd0f57a93501550d9942164ad36778"
 metafile = true
@@ -3081,8 +3086,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.65.jar"
-hash = "64bd5d089c4622075235ea5f9d0e1409dddfe1dd20c47229551de24e085e5dd3"
+file = "mods/toepk-1.0.66.jar"
+hash = "f2d649d1c027e1af637f91c84049326fa20f2af625fb4430340e8fa302ccbad7"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"
