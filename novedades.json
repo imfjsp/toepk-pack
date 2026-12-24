@@ -1,6 +1,14 @@
 {
- "latest": "1.0.66",
+ "latest": "1.0.67",
  "versions": [
+  {
+   "v": "1.0.67",
+   "date": "24-12-2026",
+   "title": "Menú principal más limpio",
+   "changes": [
+    "Se quitó el recuadro de Novedades del menú principal. El aviso y el botón para actualizar siguen funcionando."
+   ]
+  },
   {
    "v": "1.0.66",
    "date": "24-12-2026",
