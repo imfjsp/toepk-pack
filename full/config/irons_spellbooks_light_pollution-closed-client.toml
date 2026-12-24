@@ -1,0 +1,24 @@
+
+#Closed-domain appearance only. Enemy obscuration is gameplay and cannot be disabled here.
+[closedDomains]
+	#0 low, 1 medium, 2 high. All settings retain complete shells, four gears and four chains.
+	#Default: 2; unit: dimensionless / selector.
+	#Allowed: [0, 2].
+	quality = 2
+	#Density of galaxy stars; the continuous galactic shell is always present.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.25, 1.5].
+	starDensity = 1.0
+	#Additional flowing veins and ripples on terrain-conforming dark mud.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	mudDetail = true
+	#Gear distortion, 0 disables it. The centre, crosshair and camera angles never move.
+	#Default: 0.4; unit: dimensionless / selector.
+	#Allowed: [0.0, 1.0].
+	edgeDistortion = 0.4
+	#Domain ambience volume multiplier.
+	#Default: 0.65; unit: dimensionless / selector.
+	#Allowed: [0.0, 1.0].
+	volume = 0.65
+

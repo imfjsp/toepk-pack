@@ -1,0 +1,21 @@
+#Black-hole rendering path: AUTO selects a supported path; HIGH, LOW or PARTICLES explicitly select quality/fallback.
+#Default: "AUTO"; unit: dimensionless / selector.
+#Allowed: AUTO, HIGH, LOW, PARTICLES.
+bhMode = "AUTO"
+#Black-hole diagnostic view: 0 final image, 1 normals, 2 steps/deflection, 3 depth/support, 4 calibration grid or two-dimensional reference.
+#Default: 0; unit: dimensionless / selector.
+#Allowed: [0, 4].
+bhDebugMode = 0
+#Exposure multiplier of the shared black-hole compositor; affects brightness, not server damage.
+#Default: 0.85; unit: dimensionless / selector.
+#Allowed: [0.1, 3.0].
+bhExposure = 0.85
+#Approaching/receding disk asymmetry multiplier for the shared black-hole renderer.
+#Default: 1.0; unit: dimensionless / selector.
+#Allowed: [0.0, 2.0].
+bhDopplerStrength = 1.0
+#Maximum simultaneously rendered black-hole instances; extra instances still exist and affect gameplay.
+#Default: 3; unit: count.
+#Allowed: [1, 6].
+bhMaxVisible = 3
+

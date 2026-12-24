@@ -1518,6 +1518,17 @@
         "value": 8
       }
     },
+    "createnuclear:generic.irradiated_resistance": {
+      "enabled": false,
+      "min": {
+        "default": 0,
+        "value": 0
+      },
+      "max": {
+        "default": 1,
+        "value": 1
+      }
+    },
     "gtbcs_spell_lib:summon_health": {
       "enabled": false,
       "min": {

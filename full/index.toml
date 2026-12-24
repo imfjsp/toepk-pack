@@ -450,7 +450,7 @@ hash = "491fde1946719183368b2543c9d9702d5c6bae100192b0c1c7aed36ac26253b1"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles-mixin.properties"
-hash = "678c14cf27d3b282e4d0544e92c701ec4131e58886860e3671f6a7e84f2510c6"
+hash = "acd001725690f8ede87649b5745a5e55ccebe2547a55fb42af2d8052f589b9ec"
 
 [[files]]
 file = "config/asyncparticles/asyncparticles.json"
@@ -458,7 +458,7 @@ hash = "51cbaf3903227f347d35849200c19026f9ee56f4003fdf1ef5d1cbbb9a63afee"
 
 [[files]]
 file = "config/attributefix.json"
-hash = "0d37bbf277bb7689fe494ecf62616278da4ccdaa988484062ddc76f485994e87"
+hash = "80549f82c7e88e7cd508baf4f4415365d1c14336e13965f338eb1f3ff5b48ee6"
 
 [[files]]
 file = "config/azurelib.json"
@@ -665,8 +665,32 @@ file = "config/create-common.toml"
 hash = "36a4d9f5da68f6801b83ce0c4a1a8805fbeffb0dd997f2d405465d7774522296"
 
 [[files]]
+file = "config/create-stuff-additions.toml"
+hash = "8ed87c8d5f1b178160590380b2e1a41513fa624f2b8a834dcf9a20ccfd01b0ff"
+
+[[files]]
+file = "config/create_hypertube-client.toml"
+hash = "6e4091ab7676deda3c37cc04da40e69d95bb771fc8ca37c5681465b566939e6e"
+
+[[files]]
+file = "config/create_jetpack-client.toml"
+hash = "3ef10cf780e735b417be86d1ef29bb72fc9257250a4d5224bf9168d4978e93c9"
+
+[[files]]
+file = "config/create_jetpack-common.toml"
+hash = "7137572d1cd7562933ae555cfe3c973eb30f4e6600171e996b202d56df0076b8"
+
+[[files]]
 file = "config/create_kart-client.toml"
 hash = "fc75491b2864f6ff612d086e1f1e1c224623a707baca863058eb39dfd0aa8c80"
+
+[[files]]
+file = "config/create_new_age-client.toml"
+hash = "6c43ef83a82c7bfb82f3f5fc39bcdd9fe1cf56c76ca035971cc067f99153fbad"
+
+[[files]]
+file = "config/create_new_age-common.toml"
+hash = "09ec101ccce748742e3067ec1fffe6e6017c4b2ad31ca8749ffb4ecfb7549fd3"
 
 [[files]]
 file = "config/createaddition-common.toml"
@@ -679,6 +703,14 @@ hash = "517f456eab2ca28cfcd471b2fefb23641301a3bbf49fc5c4a9111914166aea93"
 [[files]]
 file = "config/createdieselgenerators-common.toml"
 hash = "3c9ccf9ddb67bbb16a6e59ee8bee9531dca9c07dd58bf12f5dde6d482a577dc6"
+
+[[files]]
+file = "config/createnuclear-client.toml"
+hash = "364e3d270c67519018d26f69608936ef7400d6e5a147c4e0d5bef286dca5f56d"
+
+[[files]]
+file = "config/createnuclear-common.toml"
+hash = "a9ca24686f840b53ec8632034a79608daae54a4c515f7d212ce78f4c3b44c0af"
 
 [[files]]
 file = "config/cristellib/minecraftED.json5"
@@ -1019,7 +1051,7 @@ hash = "f6f0fce8eb2a3fd086add6549e86a5b0c9867a5e0a6feeb78291e0db0416abc8"
 
 [[files]]
 file = "config/epicfight_skill_extraslots-common.toml"
-hash = "6b5630157b6eb8988597f8094ebbed65745afe64a9349566dfb825819dc3b305"
+hash = "2659837e51c9e43240bb8e0abe36d8be00adbf498d903761d7730b723cd71d5a"
 
 [[files]]
 file = "config/epicfightoptimizer-client.toml"
@@ -1035,7 +1067,7 @@ hash = "d26f38c0b743644dcc7191b54563abb3b73500b8e542bc32d71a5eea7904f7ca"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "153dbc07db336c3be473d092a3580fb299d7c8093f6d3885491333c7bea24289"
+hash = "f1d0e930a93458445dc5346949d291e8d7cdc8c67b5732543ed46448da123185"
 
 [[files]]
 file = "config/fallingleaves-client.toml"
@@ -1107,11 +1139,15 @@ hash = "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc"
 
 [[files]]
 file = "config/forgematica.json"
-hash = "05c114fde1ed1b8266d4208a106acc677da056ef1c530644409cdccb8d1f4b5f"
+hash = "c6116d25341f73176040caf0f13bcab421a9715d3d214c07614642006bf36958"
 
 [[files]]
 file = "config/forgematica/forgematica_34.176.132.83.json"
-hash = "12174fd2e7b7105aa4aa98a486df7baa470fd770ff30a731cf314c4fd571701a"
+hash = "c5084e511824ed9f2f38764243b970bd4c7d1047c5fa450b4f4e1c6a2cf9622e"
+
+[[files]]
+file = "config/forgematica/forgematica_34.176.132.83_dim_iceandfire_dread_land.json"
+hash = "35da719d2271a6df70e1ef21417cf6542913a228c3f333f4d900bad8b6dfd951"
 
 [[files]]
 file = "config/forgematica/forgematica_34.176.132.83_dim_irons_spellbooks_pocket_dimension.json"
@@ -1119,7 +1155,7 @@ hash = "4a6809e2e3fd89774626b695a48533eaeee73131af4f27333f09af1807eae2bf"
 
 [[files]]
 file = "config/forgematica/forgematica_34.176.132.83_dim_minecraft_overworld.json"
-hash = "4a6809e2e3fd89774626b695a48533eaeee73131af4f27333f09af1807eae2bf"
+hash = "5143fee7c39ab81e267674134a0be7dd6940dee72cc45e504962b6e44aa7958b"
 
 [[files]]
 file = "config/forgematica/forgematica_34.176.132.83_dim_minecraft_the_nether.json"
@@ -1127,6 +1163,14 @@ hash = "4a6809e2e3fd89774626b695a48533eaeee73131af4f27333f09af1807eae2bf"
 
 [[files]]
 file = "config/forgematica/forgematica_34.176.132.83_dim_toepk_crypts.json"
+hash = "4a6809e2e3fd89774626b695a48533eaeee73131af4f27333f09af1807eae2bf"
+
+[[files]]
+file = "config/forgematica/forgematica_mundo_nuevo.json"
+hash = "12174fd2e7b7105aa4aa98a486df7baa470fd770ff30a731cf314c4fd571701a"
+
+[[files]]
+file = "config/forgematica/forgematica_mundo_nuevo_dim_minecraft_overworld.json"
 hash = "4a6809e2e3fd89774626b695a48533eaeee73131af4f27333f09af1807eae2bf"
 
 [[files]]
@@ -1175,7 +1219,7 @@ hash = "fdcd5d191ac90b9a9c5080c8d82d7d3022de6b51caa11b02b7bf8ceeeef3d90b"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "d3a00f4c7e2ccefeff5210f41cbfbee853ec9147333c218c96f21d8b726fd047"
+hash = "0f2146a7396871fe4736111da35bcbdfd5d973d37df8d91b6791009a714066bb"
 
 [[files]]
 file = "config/havingablast.json"
@@ -1198,6 +1242,14 @@ file = "config/icys-better-horses.json"
 hash = "78169be0d0a9d334c454ba6403b817f2bdd754350b52c822c99c93ea03625821"
 
 [[files]]
+file = "config/illageandspillage-client.toml"
+hash = "b88e48939ed588a0d11d6abb022abdc65356ba20fe1f481989e51d9eb40d76a6"
+
+[[files]]
+file = "config/illageandspillage-common.toml"
+hash = "77588a6b3aab912ed43f5434d48596754b239ce61db4bce53e6efbbfbce0fba9"
+
+[[files]]
 file = "config/immediatelyfast.json"
 hash = "15a8746e77637ebcd5c78b5c2062b966e97d7a8a3e586a10d6081c766228a0e8"
 
@@ -1216,6 +1268,42 @@ hash = "bdf1fa9794b8675d150137f761ddc0343428cf631c367ec9174477ff288790ec"
 [[files]]
 file = "config/irons_spellbooks-client.toml"
 hash = "a6f6212b23b1e40aeade2dfea0ead6dc0d88a427a4f8e12f650dd2aeb5628001"
+
+[[files]]
+file = "config/irons_spellbooks_light_pollution-black-holes.toml"
+hash = "7351cb05b0bccd08eeda15087d8517641d0bef14f5dd8d95edcb2fb53355e898"
+
+[[files]]
+file = "config/irons_spellbooks_light_pollution-boreal-common.toml"
+hash = "fc73e40e9fcc096815b0d1c58b9881e480ba2bd8144c47368f8c382d0bb6238a"
+
+[[files]]
+file = "config/irons_spellbooks_light_pollution-client.toml"
+hash = "251ced711e8a5d47610a667d6c123b4f6f549e9037f92cc6b9193fd405a83e35"
+
+[[files]]
+file = "config/irons_spellbooks_light_pollution-closed-client.toml"
+hash = "0936618da64bd6d543787ad5ca7cc20d08c47603d3a74364144edaddf05405a2"
+
+[[files]]
+file = "config/irons_spellbooks_light_pollution-impact-client.toml"
+hash = "df9656bf83fd07bb0eb82e59f7ac6073ce00029857f65afbec31de645cd26cda"
+
+[[files]]
+file = "config/irons_spellbooks_light_pollution-localization.toml"
+hash = "9a03dc7647ee6032d62e43a341da5328234dcf99fd0a63e5303a755d63e2203d"
+
+[[files]]
+file = "config/irons_spellbooks_light_pollution-performance.toml"
+hash = "14da85ef80e25d3e1c72f235f606ed60cd065625516c8343d6d0b0a44185fb48"
+
+[[files]]
+file = "config/irons_spellbooks_light_pollution-text.toml"
+hash = "9b0eb6cf98f932c38b3960ecd1f6adb3cc0601bfb81e252b9e46324c039618a5"
+
+[[files]]
+file = "config/irons_spellbooks_light_pollution-wings-client.toml"
+hash = "be635bd8027e314998aaab30b87cbcdd350e8bfb7442bef78653b22589cb1401"
 
 [[files]]
 file = "config/irons_spellbooks_spell_config/global_config.json"
@@ -1271,7 +1359,7 @@ hash = "91a43d72f693d46e22f08986fe23a810e4998b3b4c9cb97f3b9474e019d3d32f"
 
 [[files]]
 file = "config/jei/client/ingredient-list-mod-sort-order.ini"
-hash = "c471ed384b3c53eb75bf66147c7ec005b70e5acb7066cacb690908150af34290"
+hash = "290b0d37ed6898760fb28539280eaa6a08196059981b0e4c3530eccb2293f26f"
 
 [[files]]
 file = "config/jei/client/ingredient-list-type-sort-order.ini"
@@ -1279,11 +1367,11 @@ hash = "359bee5c7a36ba751976b3f8e47d2a3fdf9b3a8fd40d0efdb6fe94e1a007b995"
 
 [[files]]
 file = "config/jei/client/jei-client.ini"
-hash = "527d99d34b94eadc110ce627385f3ba5ebd923061cd510b848724852025ea1fb"
+hash = "4cbcf281a65fb211e7430c33734943fcd54b38dd7681fa733fb27cf3dc2a12ce"
 
 [[files]]
 file = "config/jei/client/recipe-category-sort-order.ini"
-hash = "821f0c110ff3a1f8f615be84f1140f1db7bc6de3b6647ed73f74bb661817959d"
+hash = "0914cdd85cf126bce2f1666369b5a627b1055a2ed30bd600f8fe63af542d5374"
 
 [[files]]
 file = "config/jei/server/world/default/jei-server.ini"
@@ -1436,6 +1524,14 @@ hash = "96e331c093e4802b9ef8a879cefeebc4d202bb038534913830c7d6f0bc065c00"
 [[files]]
 file = "config/notenoughanimations.json"
 hash = "f72dc2bce12a55066bd33e50c47b1ad33b1bdda65778cb5653d876e1fec3694d"
+
+[[files]]
+file = "config/numismatics-client.toml"
+hash = "9c06830469165145abdd713ddaa6dc242b519c78f11a8c1d1102f9f0127077d1"
+
+[[files]]
+file = "config/numismatics-common.toml"
+hash = "c1e08cdd04e513bf0863cc9c7e938799ab6c69dbf4cc21cfc29774debc6f44ac"
 
 [[files]]
 file = "config/nvidium-config.json"
@@ -1757,15 +1853,15 @@ hash = "15a78e430954530a1aa8dfc9e8ffc54e09ea1687cfc095e26e21b84c52da3973"
 
 [[files]]
 file = "config/toepk/tiers.csv"
-hash = "cd47732e528f8091c18b0cae7bc996e257ffd2852e4f39974148efee88e0180e"
+hash = "e2387a83bc5b785c3edab881c53b3cd8048503758f2e3bce4dfb3ec4c18a16d7"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
-hash = "0e69acd23d1e6b8fc3ca662c69f6ffc847fed9301b031c7bcb02ced0fe130d90"
+hash = "fb4dfde01cbfc11536566ed15a4c260e4d3f0ac248beee84ed7bec49b31d54aa"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.origen.json"
-hash = "3fac1ef8ff4afe65b418e4446ceab1c787fa48e505de6493d98ec086caaeea24"
+hash = "a34a7c96193d2039427fe664e3433a78a8b254635c024c28c8c21abd35e77fd8"
 
 [[files]]
 file = "config/toepk_servidores.json"
@@ -1862,7 +1958,7 @@ hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-client.properties"
-hash = "174f766b28006ea1d88c4d3d8e6f95fd20ae2da9947f8d36ca89550775f70c42"
+hash = "57f7b8b66035a7f0513b4135e1d1664cecdf1f31ed4baace399e554997750eb2"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -2329,8 +2425,28 @@ hash = "33b86f38fe3de23a7949d26017968fcc73998d07370ab2ef29f9edeb4da79872"
 metafile = true
 
 [[files]]
+file = "mods/create-jetpack.pw.toml"
+hash = "888e421931e615b158c1c63890903e7a99f3aac487cc2d0a99478684c87ed6b3"
+metafile = true
+
+[[files]]
+file = "mods/create-misc-and-things.pw.toml"
+hash = "37e2767b7c04a3d3783a66327cdf29d62a7d96a57b570809810fbb58967406c2"
+metafile = true
+
+[[files]]
+file = "mods/create-new-age.pw.toml"
+hash = "296fe811fc41990fc80d2d9ec1ee0cb27f6a9127be6757d3bd5acdf06f97da1b"
+metafile = true
+
+[[files]]
 file = "mods/create-steam-n-rails.pw.toml"
 hash = "7416289959c12ae3f34e266975e76ddb7f97b09a483af35f24dab9f49757c2fc"
+metafile = true
+
+[[files]]
+file = "mods/create-stuff-additions.pw.toml"
+hash = "5469be8abfdbc7a72ab35e1bce0398bae14b917e58cfe151ab620f448874f627"
 metafile = true
 
 [[files]]
@@ -2792,6 +2908,15 @@ hash = "3e0e462adc8a146ebf70cdfffd9debc8f80557449df8738a13e07dc59e91d0d5"
 metafile = true
 
 [[files]]
+file = "mods/hypertube.pw.toml"
+hash = "d088b9beca86dca132e4b2989b8e00d53ae81cad6ca94214e0b3a6d33bc485ed"
+metafile = true
+
+[[files]]
+file = "mods/ias_spellbooks-1.5.0-1.20.1.jar"
+hash = "bbc8b2783be1af6eada6c7202b34711d0bb1b11f9f8ec02ee58ea8471c6aa53c"
+
+[[files]]
 file = "mods/iceandfire-ce.pw.toml"
 hash = "de49b203dce79921d73a82fe823fcac91ea557a1a1f18b1a302d15d50d46e768"
 metafile = true
@@ -2799,6 +2924,10 @@ metafile = true
 [[files]]
 file = "mods/iceandfire-epicfight-armor-compat-1.1.1-mc1.20.1-forge.jar"
 hash = "b951aa38304a3f90ba996a9a2924cded2d4f55353333735f37d0d1f978694904"
+
+[[files]]
+file = "mods/illageandspillagerespillaged-1.2.8.jar"
+hash = "295bdc3948c4ac0cd2621d835324003441ad1ad61fe6e430e3a16419335cc133"
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
@@ -2859,6 +2988,10 @@ metafile = true
 file = "mods/irons-x-epic-comp.pw.toml"
 hash = "7c24d607b7e65a5c9a58338fb787ea2bf50eacbc11d98387b61db40319eeda11"
 metafile = true
+
+[[files]]
+file = "mods/irons_spellbooks_light_pollution-1.7.7-obfuscated.jar"
+hash = "646c634b6ded77804263f40c74c2000cb2962a8493be6e7420759d82f46bc5a1"
 
 [[files]]
 file = "mods/ixeris.pw.toml"
@@ -3057,6 +3190,11 @@ metafile = true
 [[files]]
 file = "mods/notenoughrecipebook.pw.toml"
 hash = "4a26e76b301dafa74a39428811a018111d29acc5eb9c514e87b8747c695c57ab"
+metafile = true
+
+[[files]]
+file = "mods/numismatics.pw.toml"
+hash = "fb49ddcaa6d252df32d79456b05e2c51fe06999dccac3cb546b496bc45b6f01a"
 metafile = true
 
 [[files]]
@@ -3400,8 +3538,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.64.jar"
-hash = "50357988a08731f757fdaae58b45e0b9641c3cc35805a61007a5c55765a27f77"
+file = "mods/toepk-1.0.65.jar"
+hash = "64bd5d089c4622075235ea5f9d0e1409dddfe1dd20c47229551de24e085e5dd3"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"
@@ -3527,7 +3665,7 @@ hash = "b9319db9492a829b1c072fc993a578bd67bfe227ced50237f43e142fb6160975"
 
 [[files]]
 file = "options.txt"
-hash = "fe5cd12aa93b089b2bff353afec19f2f2de95080b9a1a1f28827517bde26481b"
+hash = "9de08c63539610ccb933652aa540a86a126d14a42951605d1f18115a76c056d1"
 preserve = true
 
 [[files]]

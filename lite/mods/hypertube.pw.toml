@@ -1,0 +1,12 @@
+name = "Create: Hypertubes"
+filename = "create_hypertube-0.6.1-FORGE.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "1b0cbc24bd57f02a3c742ad17fca1fd287ff7938f2b6abd2353a5bc68baf02f933490558ae0f4c055ccfefd7a2d55a2d7bc29560cd123eb24eb5dc040cf55347"
+url = "https://cdn.modrinth.com/data/ATDdrG1y/versions/Kk87Hx6x/create_hypertube-0.6.1-FORGE.jar"
+
+[update.modrinth]
+mod-id = "ATDdrG1y"
+version = "Kk87Hx6x"

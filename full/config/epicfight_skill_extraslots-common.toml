@@ -14,7 +14,7 @@
 	extra_passive_slots = 0
 	#Extra mover skill slots after the next game restart, not including Epic Fight's built-in mover slot.
 	#Range: 0 ~ 63
-	extra_mover_slots = 0
+	extra_mover_slots = 8
 	#Extra identity skill slots after the next game restart, not including Epic Fight's built-in identity slot.
 	#Range: 0 ~ 63
 	extra_identity_slots = 0

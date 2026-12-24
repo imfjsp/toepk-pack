@@ -1,0 +1,56 @@
+
+#Final-explosion and heavy-weapon feedback on this client only.
+[impactFeedback]
+	#OFF disables feedback; LIGHT uses weaker grading/stretch without a held frame; STANDARD enables a short visual hold for the caster's effective hits and the owner's axe or Amber Sting impacts.
+	#Default: "STANDARD"; unit: dimensionless / selector.
+	#Allowed: OFF, LIGHT, STANDARD.
+	mode = "STANDARD"
+	#Visual hold baseline in real milliseconds. Full magnetic hits use 4/3 of this value, capped at 70 ms. Zero disables holding. Input, networking and simulation continue.
+	#Default: 45.0; unit: real-time milliseconds.
+	#Allowed: [0.0, 70.0].
+	freezeMillis = 45.0
+	#Strength of the radial-blur, high-contrast black/white impact and its polarity switch. Zero disables this grading pass.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 1.5].
+	contrastStrength = 1.0
+	#Radial screen stretch multiplier; 1 gives approximately two percent at full strength, or three percent for full magnetic hits. Zero disables stretch.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 1.5].
+	stretchStrength = 1.0
+	#Minimum interval between separate bursts in real milliseconds. Overlapping bursts never queue or prolong a held frame.
+	#Default: 500; unit: real-time milliseconds.
+	#Allowed: [280, 2000].
+	cooldownMillis = 500
+	#Maximum visible explosion distance in blocks; feedback fades with distance. Notifications are limited to 64 blocks.
+	#Default: 64.0; unit: blocks.
+	#Allowed: [8.0, 64.0].
+	maxDistance = 64.0
+	#Allow weak feedback for other players' explosions. Observers never receive a held frame.
+	#Default: false; unit: dimensionless / selector.
+	#Allowed: true, false.
+	spectatorFeedback = false
+	#Star-Magnet Bow's final singularity explosion.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	magneticFinale = true
+	#Stargrave Singularity's final collapse.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	stargraveCollapse = true
+	#Funeral Nova's last hypernova only; earlier damage stages are unaffected.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	funeralFinale = true
+	#Thunder Reprisal's nine-bolt finale triggers feedback once; its four rain waves do not trigger feedback.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	thunderFinale = true
+	#Amethyst Riftcleaver's heavy impact triggers black/white feedback, including impacts on empty ground. Boomerang cuts do not trigger it.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	amethystAxeImpact = true
+	#Amber Sting's first thrown impact triggers black/white feedback, including empty ground. The second sting pulse does not trigger another screen flash.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	amberStingImpact = true
+

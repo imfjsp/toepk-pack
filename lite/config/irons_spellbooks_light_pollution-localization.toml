@@ -1,0 +1,5 @@
+#Language of generated TOML descriptions. AUTO follows the client's game language (zh_* and lzh = Chinese, others = English); a dedicated server uses bilingual comments. Explicit choices affect this installation only, never gameplay values.
+#Default: "AUTO"; unit: dimensionless / selector.
+#Allowed: AUTO, EN_US, ZH_CN, BILINGUAL.
+commentLanguage = "AUTO"
+

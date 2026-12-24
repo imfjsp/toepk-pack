@@ -1,0 +1,69 @@
+
+[effects]
+	#Render dynamic text effects; when off, control codes are still removed.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	enabled = true
+	#Enable the &p flowing rainbow gradient.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	rainbowEnabled = true
+	#Hue cycles per second for &p and gradient effects.
+	#Default: 1.35; unit: hue cycles/second.
+	#Allowed: [0.05, 8.0].
+	rainbowSpeed = 1.35
+	#Enable &g flicker and broken afterimages; the main glyphs stay still.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	glitchEnabled = true
+	#Glitch-state update attempts per second for &g, &h, &u and &m.
+	#Default: 16; unit: attempts/second.
+	#Allowed: [1, 60].
+	glitchFrequency = 16
+	#Enable &h cyber glitches, red/cyan separation and pixel afterimages.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	cyberEnabled = true
+	#Enable &q dark-magic purple/cyan glow.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	magicEnabled = true
+	#Enable &y holographic, iridescent metallic highlights.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	holographicEnabled = true
+	#Enable &s translucent cyan energy-bar text.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	energyBarEnabled = true
+	#Enable &t glowing lava/plasma text.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	lavaEnabled = true
+	#Enable &v parchment spellbook gradients and cyan accents.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	parchmentEnabled = true
+	#Enable &u red glow, speed lines, dark stripes and glitches.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	redSpeedNeonEnabled = true
+	#Enable &m cyan/magenta 3D neon, pixel edges, glow and VHS glitches.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	synthwaveNeonEnabled = true
+
+[performance]
+	#Dynamic text animation refresh period; lower values update more often and cost more CPU.
+	#Default: 40; unit: milliseconds.
+	#Allowed: [16, 1000].
+	refreshIntervalMs = 40
+	#Maximum visible characters receiving dynamic effects per text run; the remainder stays static, not truncated.
+	#Default: 512; unit: visible characters.
+	#Allowed: [16, 8192].
+	maxTextLength = 512
+	#Screen-class-name fragments permitting dynamic effects; "*" means all, "hud" means HUD text with no open screen.
+	#Default: ["*"]; unit: list of class-name substrings.
+	#Allowed: list<string>.
+	compatibleScreens = ["*"]
+

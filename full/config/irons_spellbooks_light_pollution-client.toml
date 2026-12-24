@@ -1,0 +1,178 @@
+#Enable this mod's spell light propagation; spell entities and their gameplay remain active.
+#Default: true; unit: dimensionless / selector.
+#Allowed: true, false.
+enabled = true
+#Maximum light emitters submitted to the spell-light pass, also capped by the quality preset and adaptive controller.
+#Default: 64; unit: count.
+#Allowed: [1, 512].
+maxLights = 64
+#Maximum samples along each spell-light shadow ray, also capped by the selected quality level.
+#Default: 32; unit: count.
+#Allowed: [8, 256].
+shadowSteps = 32
+#Static quality ceiling for lights, shadow samples and effect detail: LOW, MEDIUM, HIGH or ULTRA.
+#Default: "HIGH"; unit: dimensionless / selector.
+#Allowed: LOW, MEDIUM, HIGH, ULTRA.
+qualityPreset = "HIGH"
+#Legacy visual-budget policy, active only when effectResolution.enabled is false. FIXED keeps configured detail; AUTO_BALANCED and AUTO_FIDELITY may reduce visual detail without changing server gameplay.
+#Default: "AUTO_BALANCED"; unit: dimensionless / selector.
+#Allowed: FIXED, AUTO_BALANCED, AUTO_FIDELITY.
+adaptiveMode = "AUTO_BALANCED"
+#Frame-rate target for legacy automatic detail reduction, used only when effectResolution.enabled is false; not an FPS limiter.
+#Default: 60; unit: frames/second.
+#Allowed: [20, 240].
+adaptiveTargetFps = 60
+#Lowest legacy automatic detail level, used only when effectResolution.enabled is false; qualityPreset remains the ceiling.
+#Default: "LOW"; unit: dimensionless / selector.
+#Allowed: LOW, MEDIUM, HIGH, ULTRA.
+adaptiveMinimumQuality = "LOW"
+#Treatment of this mod's tooltips: vanilla box, panel, arcane, orbit, astral, ring, sigil or pinwheel. /lightpollution frame changes the runtime selection.
+#Default: "VANILLA"; unit: dimensionless / selector.
+#Allowed: VANILLA, PANEL, ARCANE, ORBIT, ASTRAL, RING, SIGIL, PINWHEEL.
+tooltipStyle = "VANILLA"
+#Draw floating numbers for this mod's damage. Presentation only; /lightpollution damage changes the runtime selection.
+#Default: false; unit: dimensionless / selector.
+#Allowed: true, false.
+floatingDamage = false
+#Strength of local impact glow accents, not a fullscreen flash; zero disables these accents.
+#Default: 0.65; unit: dimensionless / selector.
+#Allowed: [0.0, 1.5].
+cinematicFlashStrength = 0.65
+#Strength of local heat haze and shock refraction; zero disables distortion without hiding spell geometry.
+#Default: 0.75; unit: dimensionless / selector.
+#Allowed: [0.0, 1.5].
+localDistortionStrength = 0.75
+
+#Screen-coverage-based resolution for supported expensive effects. World and UI resolution are unchanged.
+[effectResolution]
+	#Enable effect-only adaptive resolution. Replaces legacy automatic detail reduction while enabled; configured samples, particles and lighting detail are retained.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	enabled = true
+	#Target covered pixels per supported effect pass. Higher values retain more resolution; effect clarity floors may exceed this target. This is not an FPS target.
+	#Default: 600000; unit: covered pixels.
+	#Allowed: [100000, 8000000].
+	pixelBudget = 600000
+	#Minimum effect width/height ratio relative to the display, subject to each effect's stricter clarity floor. An existing configured scale below the floor is retained; 1 prevents further adaptive reduction.
+	#Default: 0.5; unit: width/height ratio.
+	#Allowed: [0.25, 1.0].
+	minimumScale = 0.5
+	#Required stable headroom before restoring a higher effect resolution. Reductions do not wait for this recovery delay.
+	#Default: 1000; unit: milliseconds.
+	#Allowed: [100, 10000].
+	recoveryDelayMs = 1000
+	#Fraction of pixel-budget headroom required before restoring a higher resolution, to prevent repeated switching near a threshold.
+	#Default: 0.15; unit: fraction of pixel budget.
+	#Allowed: [0.0, 0.4].
+	recoveryMargin = 0.15
+
+#Client appearance of Event Horizon; gameplay is in spells.eventHorizon in the server config.
+[eventHorizon]
+	#eventHorizon: Client visual size multiplier; does not change server hit tests, pull or damage radius.
+	#Default: 1.5; unit: dimensionless / selector.
+	#Allowed: [0.5, 3.0].
+	visualScale = 1.5
+	#eventHorizon: Client disk-flow speed multiplier; zero freezes disk flow, not the spell timer.
+	#Default: 3.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 10.0].
+	rotationSpeed = 3.0
+	#eventHorizon: Client disk/photon-ring emission multiplier; zero suppresses emission, not the black core or gameplay.
+	#Default: 1.1; unit: dimensionless / selector.
+	#Allowed: [0.0, 3.0].
+	diskBrightness = 1.1
+
+#Client appearance of Redshift Abyss; gameplay is in spells.redshiftAbyss in the server config.
+[redshiftAbyss]
+	#redshiftAbyss: Client visual size multiplier; does not change server hit tests, pull or damage radius.
+	#Default: 1.25; unit: dimensionless / selector.
+	#Allowed: [0.5, 3.0].
+	visualScale = 1.25
+	#Multiplier applied with sourceTimeRate to both original radial gas drift and inner-cloud rotation. 1 now gives 1.6 times source speed (0.625 restores source speed); zero freezes gas, not spell lifetime.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 10.0].
+	rotationSpeed = 1.0
+	#redshiftAbyss: Client disk/photon-ring emission multiplier; zero suppresses emission, not the black core or gameplay.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 3.0].
+	diskBrightness = 1.0
+	#redshiftAbyss: Client disk-temperature multiplier, shifting amber gas toward white/blue.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.4, 2.5].
+	temperature = 1.0
+	#redshiftAbyss: Client approaching/receding gas colour and brightness asymmetry multiplier.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 2.0].
+	dopplerStrength = 1.0
+	#Original BufferA simulation seconds per game second, multiplied by rotationSpeed; zero freezes gas evolution only.
+	#Default: 30.0; unit: simulation seconds per game second.
+	#Allowed: [0.0, 120.0].
+	sourceTimeRate = 30.0
+	#Black-hole mass in solar masses used to derive the Schwarzschild radius, temperature and gas orbital rate; not entity size or gravity strength.
+	#Default: 1.49E7; unit: solar masses.
+	#Allowed: [1000000.0, 1.0E9].
+	massSolar = 1.49E7
+	#Mass accretion rate as a fraction of the Eddington rate; affects the original thermal emission calculation.
+	#Default: 2.0E-6; unit: fraction of Eddington accretion rate.
+	#Allowed: [1.0E-8, 0.001].
+	accretionRate = 2.0E-6
+	#Accretion disk inner edge in Schwarzschild radii (source: 0.7 times ISCO = 2.1 Rs); does not resize gameplay bounds.
+	#Default: 2.1; unit: Schwarzschild radii (Rs).
+	#Allowed: [1.6, 5.0].
+	innerRadiusRs = 2.1
+	#Accretion disk outer edge in Schwarzschild radii; stays beyond every allowed inner edge.
+	#Default: 12.0; unit: Schwarzschild radii (Rs).
+	#Allowed: [6.0, 24.0].
+	outerRadiusRs = 12.0
+	#Accretion gas half-thickness in Schwarzschild radii (the original Thin parameter).
+	#Default: 0.5; unit: Schwarzschild radii (Rs).
+	#Allowed: [0.05, 2.0].
+	diskThicknessRs = 0.5
+	#Contrast exponent passed to the original multilevel accretion gas noise; higher values sharpen gas clumps.
+	#Default: 80.0; unit: dimensionless / selector.
+	#Allowed: [10.0, 120.0].
+	noiseContrast = 80.0
+	#Upper brightness gain from relativistic blueshift and Doppler shift; does not modify gameplay damage.
+	#Default: 1.25; unit: dimensionless / selector.
+	#Allowed: [1.0, 3.0].
+	shiftMax = 1.25
+	#Weight of the reconstructed multiscale HDR bloom in the original Image pass; zero disables bloom, not gas emission.
+	#Default: 0.08; unit: dimensionless / selector.
+	#Allowed: [0.0, 0.3].
+	bloomStrength = 0.08
+	#Accumulate stable prior frames to reduce stochastic gas sampling noise; history is reset when camera/effect state is incompatible.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	temporalAccumulation = true
+
+[schwarzschildLens]
+	#Accretion gas half-thickness in Schwarzschild radii (Rs); changes the local volume integration, not gameplay collision.
+	#Default: 0.35; unit: Schwarzschild radii (Rs).
+	#Allowed: [0.03, 1.5].
+	diskThickness = 0.35
+	#Contrast of the accretion gas density noise; larger values separate dense filaments from transparent gaps.
+	#Default: 1.4; unit: dimensionless / selector.
+	#Allowed: [0.1, 4.0].
+	noiseContrast = 1.4
+	#Visual gas flow speed multiplier; zero freezes the gas pattern without stopping the spell timer.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 5.0].
+	flowSpeed = 1.0
+	#Accretion gas emission multiplier; zero suppresses disk emission, not the spell entity.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 4.0].
+	diskBrightness = 1.0
+
+[radiantCollapse]
+	#Time multiplier in the original two-dimensional Radiant Collapse formula; zero freezes shader animation only.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 5.0].
+	timeScale = 1.0
+	#World-anchored, camera-facing formula size multiplier. Does NOT change the spherical gameplay hit test or damage radius.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.25, 3.0].
+	visualScale = 1.0
+	#Emission intensity multiplier of the original Radiant Collapse formula; zero hides this emission without disabling damage.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 4.0].
+	intensity = 1.0
+

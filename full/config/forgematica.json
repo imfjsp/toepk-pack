@@ -84,7 +84,7 @@
       "keys": "BUTTON_2"
     },
     "easyPlaceToggle": {
-      "keys": ""
+      "keys": "BUTTON_3"
     },
     "executeOperation": {
       "keys": ""
@@ -102,10 +102,10 @@
       "keys": "M,PAGE_DOWN"
     },
     "layerNext": {
-      "keys": "PAGE_UP"
+      "keys": "BUTTON_5"
     },
     "layerPrevious": {
-      "keys": "PAGE_DOWN"
+      "keys": "BUTTON_4"
     },
     "layerSetHere": {
       "keys": ""
@@ -126,7 +126,7 @@
       "keys": ""
     },
     "openGuiMainMenu": {
-      "keys": "M"
+      "keys": "L"
     },
     "openGuiMaterialList": {
       "keys": "M,L"

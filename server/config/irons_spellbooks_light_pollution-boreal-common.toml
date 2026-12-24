@@ -1,0 +1,72 @@
+
+#Independent Boreal Descent gameplay. COMMON files are local, not Forge-synchronized; the server controls each cast. No setting enables terrain destruction. Astronomical scale, seven impact times and the visual-only finale are fixed.
+[borealDescent]
+	#COMBAT uses compact synchronized landing positions; REFERENCE retains the 1440-block constellation. The seven impact times remain unchanged.
+	#Default: "COMBAT"; unit: dimensionless / selector.
+	#Allowed: COMBAT, REFERENCE.
+	layout = "COMBAT"
+	#Width of the constellation in COMBAT layout, in blocks.
+	#Default: 96.0; unit: blocks.
+	#Allowed: [16.0, 1440.0].
+	combatSpan = 96.0
+	#Spherical damage radius of each COMBAT landing, also sent to clients for impact markers.
+	#Default: 48.0; unit: blocks.
+	#Allowed: [4.0, 120.0].
+	combatImpactRadius = 48.0
+	#Additional HP per star in COMBAT layout before distance falloff and spell-level scaling.
+	#Default: 8.0; unit: health points (2 = 1 heart).
+	#Allowed: [0.0, 10000.0].
+	combatFlatDamage = 8.0
+	#Allow new Boreal Descent casts; disabling does not erase an existing scene.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	enabled = true
+	#Raw mana per cast, independent of Starfall. Apply manaCostMultiplier (default 0.25) and then tier reductions.
+	#Default: 1600; unit: mana points.
+	#Allowed: [0, 100000].
+	manaCost = 1600
+	#Cooldown after casting Boreal Descent, in seconds.
+	#Default: 360; unit: seconds.
+	#Allowed: [0, 86400].
+	cooldownSeconds = 360
+	#Iron's Spells wind-up before the reference scene starts; does not stretch the scene timeline.
+	#Default: 50; unit: game ticks (20 = 1 second).
+	#Allowed: [0, 1200].
+	castTimeTicks = 50
+	#Crosshair targeting reach. Only already loaded chunks may be read; no chunk loading is requested.
+	#Default: 320.0; unit: blocks.
+	#Allowed: [1.0, 512.0].
+	targetRange = 320.0
+	#Horizontal fallback distance when looking upward; only loaded terrain can supply landing heights.
+	#Default: 400.0; unit: blocks.
+	#Allowed: [1.0, 1024.0].
+	skyAimDistance = 400.0
+	#Peak maximum-health fraction per star through ordinary hurt; linear 3D falloff within the selected layout radius. Set this and combatFlatDamage to zero to disable combat impacts.
+	#Default: 0.037; unit: fraction of maximum health (0.01 = 1%).
+	#Allowed: [0.0, 1.0].
+	impactDamageFraction = 0.037
+	#Deprecated compatibility key; ignored. Links never deal damage, including with nonzero legacy values.
+	#Default: 0.0; unit: fraction of maximum health (0.01 = 1%).
+	#Allowed: [0.0, 1.0].
+	linkDamageFraction = 0.0
+	#Deprecated compatibility key; ignored. REFERENCE uses a 120-block sphere; COMBAT uses combatImpactRadius.
+	#Default: 1.0; unit: dimensionless / selector.
+	#Allowed: [0.0, 4.0].
+	impactRadiusScale = 1.0
+	#Deprecated compatibility key; ignored. There is no gameplay link corridor.
+	#Default: 28.0; unit: blocks.
+	#Allowed: [0.0, 112.0].
+	linkHalfWidth = 28.0
+	#Maximum attempted positive-damage targets per impact, including cancelled hurt attempts. Links use no budget.
+	#Default: 32; unit: count.
+	#Allowed: [1, 256].
+	maxTargetsPerWave = 32
+	#Maximum simultaneous 560-tick main sequences per dimension; one active main sequence per caster is always enforced.
+	#Default: 4; unit: count.
+	#Allowed: [1, 16].
+	maxActiveCastsPerDimension = 4
+	#Maximum retained scenes including afterglow through tick 1340; when full, new casts are rejected rather than evicting old scenes.
+	#Default: 16; unit: count.
+	#Allowed: [1, 64].
+	maxRetainedScenesPerDimension = 16
+

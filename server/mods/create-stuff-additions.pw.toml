@@ -1,0 +1,12 @@
+name = "Create Stuff 'N Additions"
+filename = "create-stuff-additions_forge-1.20.1_v2.1.5a.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "f58993d93333c549b28e481c0da0bc93d51060db2808a87ef18982bc0b00b297bc93c4f41e9a497be24aa4971e8d1acf227ed06bce8d4df0b00b76c0803958cb"
+url = "https://cdn.modrinth.com/data/aq9qUUQG/versions/OVWuXdC3/create-stuff-additions_forge-1.20.1_v2.1.5a.jar"
+
+[update.modrinth]
+mod-id = "aq9qUUQG"
+version = "OVWuXdC3"

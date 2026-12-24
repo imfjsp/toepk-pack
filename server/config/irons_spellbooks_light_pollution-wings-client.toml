@@ -1,0 +1,36 @@
+
+#Astral Wings presentation.
+[astralWingsVisuals]
+	#Render wings and their particles.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	enabled = true
+	#Emissive edge brightness.
+	#Default: 1.3; unit: dimensionless / selector.
+	#Allowed: [0.0, 1.5].
+	glowBrightness = 1.3
+	#Particle density; also respects video settings.
+	#Default: 1.5; unit: dimensionless / selector.
+	#Allowed: [0.0, 2.0].
+	particleDensity = 1.5
+	#Thin wingtip trails.
+	#Default: true; unit: dimensionless / selector.
+	#Allowed: true, false.
+	trails = true
+	#Local flight wind volume.
+	#Default: 0.25; unit: dimensionless / selector.
+	#Allowed: [0.0, 1.0].
+	windVolume = 0.25
+	#Subtle FOV increase when boosting.
+	#Default: false; unit: dimensionless / selector.
+	#Allowed: true, false.
+	fovBoost = false
+	#Camera bank while turning; disabled by default.
+	#Default: false; unit: dimensionless / selector.
+	#Allowed: true, false.
+	cameraRoll = false
+	#Wing render distance in blocks.
+	#Default: 96; unit: blocks.
+	#Allowed: [16, 192].
+	renderDistance = 96
+

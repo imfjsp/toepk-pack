@@ -1,0 +1,17 @@
+#Adaptively reduce optional server presentation under sustained tick load; never changes damage, targets, attraction, charge counters or spell timing.
+#Default: true; unit: dimensionless / selector.
+#Allowed: true, false.
+adaptiveDecorationBudget = true
+#Maximum decorative projectile-absorption particle broadcasts per server tick when the decoration budget is enabled.
+#Default: 128; unit: optional messages/tick.
+#Allowed: [0, 4096].
+particleBurstsPerTick = 128
+#Maximum floating damage-number broadcasts per server tick when budgeting is enabled; health changes are unaffected.
+#Default: 128; unit: optional messages/tick.
+#Allowed: [0, 4096].
+damageTextsPerTick = 128
+#Maximum optional diagnostic messages per server tick when the decoration budget is enabled.
+#Default: 8; unit: optional messages/tick.
+#Allowed: [0, 256].
+diagnosticsPerTick = 8
+

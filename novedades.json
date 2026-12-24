@@ -1,6 +1,17 @@
 {
- "latest": "1.0.64",
+ "latest": "1.0.65",
  "versions": [
+  {
+   "v": "1.0.65",
+   "date": "24-12-2026",
+   "title": "Armaduras Fantasy, corona de Azazel y mods nuevos",
+   "changes": [
+    "Las armaduras de Fantasy Armor y la Corona Dorada de Cult of Azazel ahora se arman con nuestro adaptador para Epic Fight: quedan en su lugar (antes salían con la pose del primer cuadro en que se dibujaron: cascos flotando, capas torcidas, la corona fuera de la cabeza) y aparecen los faldones de las piernas.",
+    "Mods nuevos para todos (Full y Lite): Illage and Spillage (nuevos saqueadores y jefes en las invasiones), Illage and Spell-age, Iron's Spells: Light Pollution, Create: Numismatics, Create: New Age, Create Stuff 'N Additions, Create Hypertube, Create Jetpack y Create: Things and Misc.",
+    "Guía de jefes de Cedric: el Invocador de espíritus, Freakager y Ragno y el Magispeller, que llegan con las invasiones de aldea.",
+    "Guía de jefes: el Ejecutor Hadeano se invoca tirando un Eco Hadeano sobre el altar (decía que con la llave)."
+   ]
+  },
   {
    "v": "1.0.64",
    "date": "23-12-2026",
