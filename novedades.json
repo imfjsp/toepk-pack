@@ -1,12 +1,12 @@
 {
- "latest": "1.0.109",
+ "latest": "1.0.110",
  "versions": [
   {
-   "v": "1.0.109",
+   "v": "1.0.110",
    "date": "27-12-2026",
    "title": "Arreglo: muerto en vida",
    "changes": [
-    "Un jugador ya no puede quedar con 0 corazones sin morir: ahora muere de verdad y reaparece."
+    "Un jugador ya no puede quedar con 0 corazones sin morir ni trabarse con cada golpe: se corrige solo en un segundo."
    ]
   },
   {
