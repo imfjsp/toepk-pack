@@ -1,6 +1,16 @@
 {
- "latest": "1.0.110",
+ "latest": "1.0.111",
  "versions": [
+  {
+   "v": "1.0.111",
+   "date": "27-12-2026",
+   "title": "Juego limpio entre jugadores",
+   "changes": [
+    "Ningún efecto malo de otro jugador te alcanza a ti ni a tus mascotas; las curaciones y efectos buenos sí.",
+    "Las habilidades de Simply Swords (como la masa del Devorador) solo atrapan enemigos.",
+    "Los comerciantes del spawn ya no se mueven con nada; solo un admin los cambia de lugar con el editor."
+   ]
+  },
   {
    "v": "1.0.110",
    "date": "27-12-2026",
