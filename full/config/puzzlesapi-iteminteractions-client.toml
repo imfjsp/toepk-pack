@@ -5,7 +5,7 @@ colorful_tooltips = true
 #Show a tooltip for the item currently selected in a container item's tooltip next to the main tooltip.
 #Select a modifier key required to be held, otherwise selecting "KEY" serves as a toggle. The key is defined in vanilla's controls menu.
 #Allowed Values: KEY, ALWAYS, SHIFT, CONTROL, ALT
-selected_item_tooltips = "ALWAYS"
+selected_item_tooltips = "SHIFT"
 #Invert scroll wheel direction for extracting / inserting items from a container item in precision mode.
 invert_precision_mode_scrolling = false
 #Expand container item tooltips to reveal their contents.

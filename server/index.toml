@@ -1368,7 +1368,7 @@ hash = "1d67652e6b99ac4bb49e2beeb84e1f5c8ca84a85fa253a6c449a380516c0b46e"
 
 [[files]]
 file = "config/puzzlesapi-iteminteractions-client.toml"
-hash = "a6aaff33ecabcd21bd315e1f8167716faa333d64e5dc166b270a26274c5cbdd0"
+hash = "7b205b20fc9ce57274913a83774e1641932d4fada411153c09cdc6cfc685e941"
 
 [[files]]
 file = "config/puzzlesapi-iteminteractions-server.toml"
@@ -1380,7 +1380,7 @@ hash = "480697ae74306cdcd17eed12a34795b7856f00d183d06ce69fd0fbf046c54c2e"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "9230da8d65ad3cec0de06025c2bc23ce4645a9830f3372d74be1e8a640190e0d"
+hash = "cbb9214c02175686dc140a3c7b9858598448c7f75f38dd221eb20b68632b5b08"
 
 [[files]]
 file = "config/railways-client.toml"
@@ -3090,8 +3090,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.104.jar"
-hash = "f91574f23da1774766c75b4b39c076c33bbc92c11761441e6824a13e39339b2f"
+file = "mods/toepk-1.0.108.jar"
+hash = "53c9c8b0f776d4e4e6510e4cf3159c0b4b753b4185326e2d7d1f997d7a61ba87"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"

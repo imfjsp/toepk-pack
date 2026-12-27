@@ -1,6 +1,27 @@
 {
- "latest": "1.0.104",
+ "latest": "1.0.108",
  "versions": [
+  {
+   "v": "1.0.108",
+   "date": "27-12-2026",
+   "title": "Monstruos más duros y botín más justo",
+   "changes": [
+    "Los monstruos normales tienen cerca de un 50 % más de vida y un 40 % más de daño, y los que tienen rango son todavía más duros. Los jefes siguen igual.",
+    "En los cofres de estructuras y criptas, el equipo que aún no puedes usar se cambia por materiales de tu clase, y el mejor equipo sale menos.",
+    "Menos armas de alto nivel, menos equipo Crimson y menos runas de los monstruos con rango.",
+    "Cedric tacha las guaridas de los jefes que ya murieron y te da la más cercana que siga en pie; «Buscar otra» nunca repite la misma.",
+    "Las cajas de shulker muestran su contenido una sola vez (antes salía repetido)."
+   ]
+  },
+  {
+   "v": "1.0.105",
+   "date": "27-12-2026",
+   "title": "Arreglo de crasheo",
+   "changes": [
+    "Se arregló un crasheo al acercarse a la puerta de la arena del Inframundo de Bosses'Rise y en las cinemáticas de sus jefes.",
+    "Los bloques animados lejanos (colmenas de Netherman, estalactitas de piedra negra...) vuelven a ocultarse a distancia, lo que da más FPS en el Nether."
+   ]
+  },
   {
    "v": "1.0.104",
    "date": "26-12-2026",
