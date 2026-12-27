@@ -367,10 +367,6 @@ tier,kind,item
 2,ARMOR,create_sa:zinc_chestplate
 2,ARMOR,create_sa:zinc_helmet
 2,ARMOR,create_sa:zinc_leggings
-2,ARMOR,createnuclear:default_anti_radiation_boots
-2,ARMOR,createnuclear:default_anti_radiation_chestplate
-2,ARMOR,createnuclear:default_anti_radiation_helmet
-2,ARMOR,createnuclear:default_anti_radiation_leggings
 2,ARMOR,dungeons_and_combat:amethyst_dragon_boots
 2,ARMOR,dungeons_and_combat:amethyst_dragon_chestplate
 2,ARMOR,dungeons_and_combat:amethyst_dragon_helmet
@@ -749,7 +745,6 @@ tier,kind,item
 2,WEAPON,quark:hammer
 2,WEAPON,refm:iron_rapier
 2,WEAPON,rottencreatures:spear
-2,WEAPON,simplyswords:chompolotl
 2,WEAPON,simplyswords:iron_chakram
 2,WEAPON,simplyswords:iron_claymore
 2,WEAPON,simplyswords:iron_cutlass
@@ -766,8 +761,6 @@ tier,kind,item
 2,WEAPON,simplyswords:iron_twinblade
 2,WEAPON,simplyswords:iron_warglaive
 2,WEAPON,simplyswords:sword_on_a_stick
-2,WEAPON,simplyswords:tempest
-2,WEAPON,simplyswords:twisted_blade
 2,WEAPON,wom:iron_greataxe
 3,ARMOR,alexscaves:hood_of_darkness
 3,ARMOR,alexsmobs:centipede_leggings
@@ -1198,6 +1191,7 @@ tier,kind,item
 3,WEAPON,refm:amethyst_rapier_compat
 3,WEAPON,refm:diamond_rapier
 3,WEAPON,refurbished_furniture:knife
+3,WEAPON,simplyswords:chompolotl
 3,WEAPON,simplyswords:diamond_chakram
 3,WEAPON,simplyswords:diamond_claymore
 3,WEAPON,simplyswords:diamond_cutlass
@@ -1214,8 +1208,9 @@ tier,kind,item
 3,WEAPON,simplyswords:diamond_twinblade
 3,WEAPON,simplyswords:diamond_warglaive
 3,WEAPON,simplyswords:emberlash
-3,WEAPON,simplyswords:mjolnir
 3,WEAPON,simplyswords:soulstealer
+3,WEAPON,simplyswords:tempest
+3,WEAPON,simplyswords:twisted_blade
 3,WEAPON,thalassophobia:tooth_dagger
 3,WEAPON,toepk:steamsparks_blade
 3,WEAPON,toepk:steamsparks_halberd
@@ -1567,6 +1562,7 @@ tier,kind,item
 4,WEAPON,simplyswords:flamewind
 4,WEAPON,simplyswords:harbinger
 4,WEAPON,simplyswords:ionbound_stormscale
+4,WEAPON,simplyswords:mjolnir
 4,WEAPON,simplyswords:righteous_relic
 4,WEAPON,simplyswords:runic_chakram
 4,WEAPON,simplyswords:runic_claymore
@@ -2036,14 +2032,11 @@ tier,kind,item
 5,WEAPON,refm:oceanite_rapier
 5,WEAPON,saintsdragons:blood_tempest_katana
 5,WEAPON,simplyswords:arcanethyst
-5,WEAPON,simplyswords:awakened_lichblade
 5,WEAPON,simplyswords:bramblethorn
 5,WEAPON,simplyswords:brimstone_claymore
-5,WEAPON,simplyswords:caelestis
 5,WEAPON,simplyswords:dawnquiver
 5,WEAPON,simplyswords:decaying_relic
 5,WEAPON,simplyswords:dreadwhisper
-5,WEAPON,simplyswords:enigma
 5,WEAPON,simplyswords:frostfall
 5,WEAPON,simplyswords:gloampiercer
 5,WEAPON,simplyswords:hearthflame
@@ -2074,13 +2067,7 @@ tier,kind,item
 5,WEAPON,simplyswords:slumbering_lichblade
 5,WEAPON,simplyswords:soulkeeper
 5,WEAPON,simplyswords:soulpyre
-5,WEAPON,simplyswords:stars_edge
 5,WEAPON,simplyswords:storms_edge
-5,WEAPON,simplyswords:the_devourer
-5,WEAPON,simplyswords:thunderbrand
-5,WEAPON,simplyswords:waking_lichblade
-5,WEAPON,simplyswords:watcher_claymore
-5,WEAPON,simplyswords:watching_warglaive
 5,WEAPON,simplyswords:waxweaver
 5,WEAPON,simplyswords:whisperwind
 5,WEAPON,simplyswords:wickpiercer
@@ -2395,6 +2382,13 @@ tier,kind,item
 6,WEAPON,project_babylon_weapons:ethereal_tachi
 6,WEAPON,refm:witherite_rapier
 6,WEAPON,saintsdragons:dragonlord_sword
+6,WEAPON,simplyswords:caelestis
+6,WEAPON,simplyswords:enigma
+6,WEAPON,simplyswords:stars_edge
+6,WEAPON,simplyswords:thunderbrand
+6,WEAPON,simplyswords:waking_lichblade
+6,WEAPON,simplyswords:watcher_claymore
+6,WEAPON,simplyswords:watching_warglaive
 6,WEAPON,toepk:duelist_rapier_sword
 6,WEAPON,toepk:duelist_short_sword
 6,WEAPON,traveloptics:staff_of_the_storm_empress
@@ -2465,6 +2459,10 @@ tier,kind,item
 7,ARMOR,toepk:sculk_chestplate
 7,ARMOR,toepk:sculk_helmet
 7,ARMOR,toepk:sculk_leggings
+7,ARMOR,toepk:spectre_boots
+7,ARMOR,toepk:spectre_chestplate
+7,ARMOR,toepk:spectre_helmet
+7,ARMOR,toepk:spectre_leggings
 7,ARMOR,traveloptics:cursed_wraithguard_boots
 7,ARMOR,traveloptics:cursed_wraithguard_chestplate
 7,ARMOR,traveloptics:cursed_wraithguard_crown
@@ -2533,6 +2531,8 @@ tier,kind,item
 7,WEAPON,irons_spellbooks_light_pollution:astral_staff
 7,WEAPON,irons_spellbooks_light_pollution:endless_starsea
 7,WEAPON,irons_spellbooks_light_pollution:nocturne_verdict
+7,WEAPON,simplyswords:awakened_lichblade
+7,WEAPON,simplyswords:the_devourer
 7,WEAPON,sword_soaring:vatansever
 7,WEAPON,thalassophobia:alpha_fang
 7,WEAPON,toepk:demonking_axe
@@ -2559,6 +2559,7 @@ tier,kind,item
 7,WEAPON,toepk:sculk_glaive
 7,WEAPON,toepk:sculk_macuahuitl
 7,WEAPON,toepk:sculk_slayer
+7,WEAPON,toepk:spectre_dagger
 7,WEAPON,toepk:void_blade
 7,WEAPON,traveloptics:abyssal_tidecaller
 7,WEAPON,traveloptics:abyssal_tidecaller_level_one

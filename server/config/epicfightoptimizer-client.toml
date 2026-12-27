@@ -7,7 +7,7 @@ enabled = true
 	#Distance in blocks where entities switch to their vanilla renderer.
 	#Lower values improve FPS more. Set the toggle above to false to disable this feature.
 	#Range: 8.0 ~ 256.0
-	vanillaModelDistance = 24.0
+	vanillaModelDistance = 16.0
 	#Use Minecraft's vanilla renderer when an eligible mob is entirely behind the camera.
 	useVanillaModelsBehindCamera = true
 	#Use Minecraft's vanilla renderer when an eligible mob is fully hidden behind opaque blocks.
@@ -64,28 +64,28 @@ enabled = true
 	capDistantAnimationFps = true
 	#Entities inside this distance calculate animation poses at the full game FPS.
 	#Range: 0.0 ~ 256.0
-	fullAnimationDistance = 10.0
+	fullAnimationDistance = 8.0
 	#Maximum animation pose FPS outside the full animation distance.
 	#Lower values improve CPU performance but make distant animations less smooth.
 	#Range: 5 ~ 240
-	distantAnimationFps = 12
+	distantAnimationFps = 8
 
 [effects]
 	#Do not create Epic Fight weapon swing trails beyond the configured distance.
 	limitSwingTrails = true
 	#Maximum distance for weapon swing trails. Set to 0 to disable non-player swing trails.
 	#Range: 0.0 ~ 256.0
-	swingTrailDistance = 16.0
+	swingTrailDistance = 12.0
 	#Do not create Epic Fight projectile trails beyond the configured distance.
 	limitProjectileTrails = true
 	#Maximum distance for projectile trails. Set to 0 to disable them.
 	#Range: 0.0 ~ 256.0
-	projectileTrailDistance = 32.0
+	projectileTrailDistance = 24.0
 	#Do not create Epic Fight afterimage models beyond the configured distance.
 	limitAfterimages = true
 	#Maximum distance for afterimage effects. Set to 0 to disable non-player afterimages.
 	#Range: 0.0 ~ 256.0
-	afterimageDistance = 24.0
+	afterimageDistance = 16.0
 	#Always show swing trails and afterimages created by your own character.
 	alwaysRenderOwnEffects = true
 

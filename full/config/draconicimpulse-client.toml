@@ -1,0 +1,75 @@
+
+#Client settings for Draconic Impulse.
+[flight_and_camera]
+	#Allow full 360-degree loops and inverted flight while riding a dragon.
+	enableFree360Flight = true
+	#First-person riding camera follows the dragon's neck and head.
+	enableFirstPersonHeadFollow = true
+	#Camera roll multiplier during turns, walking, and barrel rolls (0.0 disables).
+	#Range: 0.0 ~ 1.5
+	cameraRollIntensity = 1.0
+	#Enable camera shake on heavy landings, impacts, fast flight, and spells.
+	enableScreenshake = true
+
+[visual_effects]
+	#Show HUD speed lines during fast dives and aerial rescues.
+	enableSpeedLines = true
+	#Render wingtip wind trails and arcs during fast flight and rescues.
+	enableWindTrails = true
+	#Spawn dust, wind rings, and water wakes when dragons fly or hover low.
+	enableDragonDownwash = true
+	#Show shockwave rings, debris, and screen shake on heavy landings.
+	enableHeavyLandingShockwave = true
+	#Spawn elemental breath particles from sleeping dragons.
+	enableSleepingParticles = true
+	#Render a magic circle in front of the dragon's mouth when casting.
+	showDragonMouthMagicCircle = true
+	#Size multiplier for dragon magic circles (default 1.0).
+	#Range: 0.25 ~ 1.5
+	dragonMagicCircleScale = 1.0
+	#Opacity multiplier for dragon magic circles (0.0 hides them).
+	#Range: 0.0 ~ 1.0
+	dragonMagicCircleOpacity = 1.0
+	#Show wind cone around dragons during fast flight and dives.
+	showDragonSpeedHalo = false
+
+[animations]
+	#Dragon wing flap animation speed multiplier (default 0.6).
+	#Range: 0.3 ~ 2.0
+	wingFlapSpeedMultiplier = 0.6
+	#Use custom ground walk animation for dragons (false keeps Ice and Fire default).
+	enableDragonWalkAnimationOverhaul = true
+	#Dragon ground walk animation speed multiplier (default 0.6).
+	#Range: 0.3 ~ 2.0
+	walkAnimationSpeedMultiplier = 0.6
+
+[creatures]
+	#Custom heavy walk and grab-eating animations for Cyclopes.
+	enableCyclopsAnimationOverhaul = true
+	#Custom tail wave, turn banking, and swim animations for Hippocampi.
+	enableHippocampusAnimationOverhaul = true
+	#Custom hover, lean, and wingbeat animations for Pixies.
+	enablePixieAnimationOverhaul = true
+	#Replace default Pixie dust particles with a light ribbon trail.
+	enablePixieCustomTrail = true
+	#Custom wingbeat, body wave, glide, and ground animations for Amphitheres.
+	enableAmphithereAnimationOverhaul = true
+	#Custom flight, glide, dive tuck, and gait animations for Hippogryphs.
+	enableHippogryphAnimationOverhaul = true
+	#Dynamic camera, wingtip trails, downwash, and wakes for Amphitheres and Hippogryphs.
+	enableLightMountFlightEffects = true
+
+[dragon_skill_hud]
+	#Screen anchor for the Dragon Skill HUD.
+	#Allowed Values: BOTTOM_RIGHT, BOTTOM_LEFT, TOP_RIGHT, TOP_LEFT, CENTER_RIGHT, CENTER_LEFT
+	skillHudAnchor = "BOTTOM_RIGHT"
+	#Horizontal pixel offset for the Dragon Skill HUD.
+	#Range: -1000 ~ 1000
+	skillHudOffsetX = 0
+	#Vertical pixel offset for the Dragon Skill HUD.
+	#Range: -1000 ~ 1000
+	skillHudOffsetY = 0
+	#Scale multiplier for the Dragon Skill HUD (default 1.0).
+	#Range: 0.4 ~ 2.0
+	skillHudScale = 1.0
+

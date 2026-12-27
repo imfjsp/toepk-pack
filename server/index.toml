@@ -458,7 +458,7 @@ hash = "51cbaf3903227f347d35849200c19026f9ee56f4003fdf1ef5d1cbbb9a63afee"
 
 [[files]]
 file = "config/attributefix.json"
-hash = "7eedda28aba033268770393e3cef4ca03020da9ad651d45a0b9f04cc96d92961"
+hash = "cdae0b34908c63e3d78ab73d3885e77e40ca27fe173b63a13071216d782847b5"
 
 [[files]]
 file = "config/azurelib.json"
@@ -822,7 +822,7 @@ hash = "09ff183e061d93b79514bc171bf9118497578757e7a5c45946039487656e2619"
 
 [[files]]
 file = "config/embeddium-options.json"
-hash = "6ede177ab34ed0633fd9c7b682fdafc67316719d3a60e80a6cb95f351d8d7ba4"
+hash = "0fec86d815dfebeff7fafe66f3862201f9198237a3f6bcde7f60b9ffa844ac76"
 
 [[files]]
 file = "config/emi.css"
@@ -850,7 +850,7 @@ hash = "e2a69d76f5d0a0000f987e14e613c61c4984c61fbb77dacd6a93cfee9b4d6c7b"
 
 [[files]]
 file = "config/epic_parcool_momentum-common.toml"
-hash = "11e111300f2a77435066e067137edc9716aa7c0482d528f611b47b17eb76d7b7"
+hash = "177a4b4c9501a677f57beb61fcbc1b24c43b5ed6f09fc3edffe0f8b80b285839"
 
 [[files]]
 file = "config/epicawaken_grappling_hook-common.toml"
@@ -887,11 +887,11 @@ hash = "f6f0fce8eb2a3fd086add6549e86a5b0c9867a5e0a6feeb78291e0db0416abc8"
 
 [[files]]
 file = "config/epicfight_skill_extraslots-common.toml"
-hash = "6b5630157b6eb8988597f8094ebbed65745afe64a9349566dfb825819dc3b305"
+hash = "2659837e51c9e43240bb8e0abe36d8be00adbf498d903761d7730b723cd71d5a"
 
 [[files]]
 file = "config/epicfightoptimizer-client.toml"
-hash = "fcacf9321b4ae4a3a192a5bda577c2dcbccad132b0332e102773188683d4dcdf"
+hash = "671025cbf26cef4bed7d0547e2f66ade25663ade90900b3375e7836d15e89ab5"
 
 [[files]]
 file = "config/expanded_ecosphere/config.json5"
@@ -974,6 +974,10 @@ file = "config/forge-client.toml"
 hash = "0b1b3c45343435184c9dde3149b38afcdb97953e287686ecda54385f53ebcddc"
 
 [[files]]
+file = "config/forgematica.json"
+hash = "95061dfcf57e4b49582f7ffaa778b55d999eeab3096c5a404d68bafcfb49e469"
+
+[[files]]
 file = "config/frierenvoid-client.toml"
 hash = "bfb53209bba84183b633b60d12fbd21cf041e2daf3148dc41486602acdea91dc"
 
@@ -1015,7 +1019,7 @@ hash = "0cc88a2ff22512076fad8f9b233d17f17eb81b40af74ea73c16c3e0b887c0eb5"
 
 [[files]]
 file = "config/havingablast.json"
-hash = "6b01beab6fc94cfc8a0224e065aafa6045eb305de50d1bcfc01ba85cc7946feb"
+hash = "618e9485f3e987241ad455785beaff6b3153740d3ad3d560867d74a4035ed141"
 
 [[files]]
 file = "config/ice_and_fire_spellbooks.toml"
@@ -1087,7 +1091,7 @@ hash = "9a03dc7647ee6032d62e43a341da5328234dcf99fd0a63e5303a755d63e2203d"
 
 [[files]]
 file = "config/irons_spellbooks_light_pollution-performance.toml"
-hash = "14da85ef80e25d3e1c72f235f606ed60cd065625516c8343d6d0b0a44185fb48"
+hash = "80515329918632cce1003ace2fe0cc08729d950430d94ceeebdd0151cf737fed"
 
 [[files]]
 file = "config/irons_spellbooks_light_pollution-text.toml"
@@ -1580,7 +1584,7 @@ hash = "1b02632de5c49ad1d79518a886bd3f29305eecb831c283962a1c21091ceed001"
 
 [[files]]
 file = "config/toepk.properties"
-hash = "e4b6a2c0959a53815f2c60d48c0c217f5938a97a15d85b5a36e325ce67bd0e32"
+hash = "0134a1dff6305dd346380e147beebb5e246d32bc6215e4f298eca978e872e680"
 preserve = true
 
 [[files]]
@@ -1589,15 +1593,15 @@ hash = "15a78e430954530a1aa8dfc9e8ffc54e09ea1687cfc095e26e21b84c52da3973"
 
 [[files]]
 file = "config/toepk/tiers.csv"
-hash = "5a5355c8ddaff901058e7c96c60d35a4adc7a80014030de8c8b191c4066a1c67"
+hash = "b0d5695006c1d5ee3ab4b64105455ce063d867599cc93cc901d2d4997badebf8"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.json"
-hash = "159b0e950b7c129cd1a67addc4f72fe4c680a121e5f266ae1fdbbd467ef6b0d5"
+hash = "de3ca6f593debb462dc6592b03d7ffde9e4ac4a6c05265b1f209f649d1e5a529"
 
 [[files]]
 file = "config/toepk/traducciones/es_es.origen.json"
-hash = "ded276a81c3bee7bee55b45af2aad4cfa083f6492bb5813a2305634b096b9f47"
+hash = "d5657ae485e559697362c601bbb0d81b4b85cb0e74e38c2252dba2968b264313"
 
 [[files]]
 file = "config/toepktweaks.properties"
@@ -1801,7 +1805,7 @@ hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
 
 [[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
-hash = "7feb840a7e45f79dc1fdb30408f006a643b9a2cac49d51e745a661db86cab1e6"
+hash = "a057ca11743e5ab84885d3b4a0bdfe8d94428a9c52f034bebd4548beeab77fcf"
 
 [[files]]
 file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
@@ -3086,8 +3090,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.67.jar"
-hash = "4db322fddb0c2f187c81e84cda82fb7b375cc4030fa58b995b94ec47fa50dd55"
+file = "mods/toepk-1.0.104.jar"
+hash = "f91574f23da1774766c75b4b39c076c33bbc92c11761441e6824a13e39339b2f"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"

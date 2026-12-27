@@ -22,7 +22,7 @@
     "debugLogging": false,
     "easyPlaceFirst": true,
     "easyPlaceHoldEnabled": true,
-    "easyPlaceMode": false,
+    "easyPlaceMode": true,
     "easyPlaceSinglePlayerHandling": true,
     "easyPlaceProtocolVersion": "auto",
     "easyPlaceVanillaReach": false,
@@ -292,7 +292,7 @@
     }
   },
   "InfoOverlays": {
-    "blockInfoLinesEnabled": true,
+    "blockInfoLinesEnabled": false,
     "blockInfoOverlayEnabled": true,
     "infoOverlaysTargetFluids": false,
     "statusInfoHud": false,

@@ -15,7 +15,7 @@
     "burst.hold": 1.0,
     "burst.squash": 0.12,
     "burst.shrink": 4.0,
-    "burst.chips": 10.0,
+    "burst.chips": 6.0,
     "burst.chipSize": 2.2,
     "burst.chipSpeed": 1.6,
     "drop.spring": 6.0,

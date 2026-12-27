@@ -44,7 +44,7 @@
 	autoFastRunDash = false
 	#Enables the local FastRun camera speed effect.
 	#The effect combines an additional camera FOV with one shared EPM post-processing pass.
-	fastRunCameraEffectEnabled = true
+	fastRunCameraEffectEnabled = false
 	#Base additional camera FOV, in degrees, while FastRun is moving.
 	#The effect reaches 140% at full speed, follows filtered sustained movement, and ignores startup impulse spikes.
 	#It fades out when FastRun ends.

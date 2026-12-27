@@ -1,6 +1,20 @@
 {
- "latest": "1.0.67",
+ "latest": "1.0.104",
  "versions": [
+  {
+   "v": "1.0.104",
+   "date": "26-12-2026",
+   "title": "La Necrópolis del Eclipse",
+   "changes": [
+    "Nueva cripta para el nivel 90: la Necrópolis del Eclipse. Siete salas hechas a mano bajo la arena, cada una con su tarea (parkour sobre lava, techos que se derrumban, captura de zonas, obeliscos y reliquias) y una guía en pantalla. Al final espera Quindris, Archimago del Eclipse, con fuego, hielo, rayo, barrera y eclipses totales donde solo la luz te salva. El mapa sellado lo vende el Cartógrafo de criptas.",
+    "Set Espectral, la mejor armadura para magos: sombrero, túnica, grebas, botas y daga, con maná, poder mágico y regeneración de maná, y cinco poderes con las 4 piezas (Velo espectral, Filo del espectro, Paso fantasma, Resonancia arcana y Alma inquebrantable). La tela y la esquirla solo salen en los cofres de la Necrópolis.",
+    "Guía con Novedades: un ! rojo junto al ? del menú del aventurero se enciende cuando hay algo nuevo y te lleva directo a leerlo.",
+    "Técnicas con gestos propios de Epic Fight y 11 definitivas con animación hecha a mano. El Espiritista tiene espíritus que cazan solos y un corcel montable.",
+    "Vínculo del portador: las armas de los mods de Epic Fight se hacen más fuertes con tu nivel. Armaduras de Saint's Dragons arregladas para Epic Fight.",
+    "En las criptas, las llaves de cofres solo salen cerca de su cofre y los avisos de cada sala aparecen en recuadros a la derecha.",
+    "Optimización: los modelos de jefes, minions, NPC y cofres se dibujan más rápido, igual que los círculos del HUD y las cadenas de las puertas rúnicas. La Lite viene más liviana (Epic Fight, efectos de hechizos, explosiones y hojas)."
+   ]
+  },
   {
    "v": "1.0.67",
    "date": "24-12-2026",

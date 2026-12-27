@@ -11,7 +11,7 @@
   "maxPendingBlocks": 200000,
   "visuals": true,
   "intensity": 100,
-  "maxDebris": 2000,
+  "maxDebris": 600,
   "pops": true,
   "repairAnimation": true
 }
