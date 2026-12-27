@@ -1,6 +1,14 @@
 {
- "latest": "1.0.108",
+ "latest": "1.0.109",
  "versions": [
+  {
+   "v": "1.0.109",
+   "date": "27-12-2026",
+   "title": "Arreglo: muerto en vida",
+   "changes": [
+    "Un jugador ya no puede quedar con 0 corazones sin morir: ahora muere de verdad y reaparece."
+   ]
+  },
   {
    "v": "1.0.108",
    "date": "27-12-2026",
