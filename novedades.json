@@ -1,6 +1,16 @@
 {
- "latest": "1.0.114",
+ "latest": "1.0.115",
  "versions": [
+  {
+   "v": "1.0.115",
+   "date": "28-12-2026",
+   "title": "Corazones rotos",
+   "changes": [
+    "Algunos monstruos, criaturas de cripta y jefes niegan el robo de vida: mientras estén vivos y cerca, golpear no te cura. Llevan un corazón roto sobre su placa.",
+    "Nunca hay más de 2 juntos. La comida, las pociones y las técnicas que curan siguen funcionando.",
+    "Admins: /mundo monstruos robo, robocripta y robojefe ajustan qué tan seguido salen."
+   ]
+  },
   {
    "v": "1.0.114",
    "date": "28-12-2026",
