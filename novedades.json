@@ -1,6 +1,15 @@
 {
- "latest": "1.0.117",
+ "latest": "1.0.118",
  "versions": [
+  {
+   "v": "1.0.118",
+   "date": "28-12-2026",
+   "title": "Llaves y runas en 3D",
+   "changes": [
+    "Las cinco llaves de las criptas tienen modelo 3D nuevo, cada una con la forma de su cripta. La misma llave entra y gira en el candado de la puerta.",
+    "Las runas ahora son piedras 3D con su propia marca, que brilla en la oscuridad. Lo que hacen no cambia."
+   ]
+  },
   {
    "v": "1.0.117",
    "date": "28-12-2026",
