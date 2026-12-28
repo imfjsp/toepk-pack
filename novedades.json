@@ -1,6 +1,18 @@
 {
- "latest": "1.0.113",
+ "latest": "1.0.114",
  "versions": [
+  {
+   "v": "1.0.114",
+   "date": "28-12-2026",
+   "title": "Peligro real",
+   "changes": [
+    "Los monstruos y los jefes tienen más vida, sobre todo contra jugadores muy fuertes y pasado el nivel 100.",
+    "Cada golpe se mide contra la armadura de quien lo recibe y siempre quita una parte de la barra de vida: cerca de 4-6 % los monstruos y 14-20 % los jefes.",
+    "Un golpe de jefe puede quitar hasta el 60 % de la vida con el mejor equipo; con armadura normal el tope sigue en 35 %.",
+    "La experiencia y el botín no suben por la vida extra.",
+    "Admins: /mundo monstruos golpe, golpejefe y topejefe ajustan esos porcentajes."
+   ]
+  },
   {
    "v": "1.0.113",
    "date": "28-12-2026",
