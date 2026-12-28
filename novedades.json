@@ -1,6 +1,18 @@
 {
- "latest": "1.0.112",
+ "latest": "1.0.113",
  "versions": [
+  {
+   "v": "1.0.113",
+   "date": "28-12-2026",
+   "title": "Mejoras para las armaduras de T.O",
+   "changes": [
+    "Las armaduras de T.O Magic 'n Extras se mejoran con monedas: ponte la pechera y abre la pestaña ★ de un yunque o una mesa de herrería. Cuatro mejoras de cinco niveles: energía, recarga, daño y blindaje.",
+    "La barra de energía del Exoesqueleto (y las de las demás armaduras de T.O) ya no sale doble.",
+    "En el spawn ya no se quema nada: el fuego no prende y el que quedaba se apaga solo.",
+    "Ya no sale en el chat el aviso de los días de evento.",
+    "Admins: /eventos proximo <evento> [días] (o el panel, pestaña Mundo) elige cuál será el próximo evento; /eventos proximo azar lo deja otra vez al azar."
+   ]
+  },
   {
    "v": "1.0.112",
    "date": "27-12-2026",
