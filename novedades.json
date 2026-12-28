@@ -1,6 +1,16 @@
 {
- "latest": "1.0.116",
+ "latest": "1.0.117",
  "versions": [
+  {
+   "v": "1.0.117",
+   "date": "28-12-2026",
+   "title": "El mundo a tu medida",
+   "changes": [
+    "Admins: los comandos de mundo están en /toepk mundo (/mundo sigue como atajo).",
+    "Admins: nueva pestaña Ajustes en /panel, con más de 100 valores que se cambian al momento: vida, daño, velocidad y cantidad de enemigos, jefes, criptas, eventos, botín, experiencia, técnicas, vidas, castigos y reglas del mundo.",
+    "Admins: cada enemigo se puede ajustar por separado (vida, daño y aparición), desde el panel o con /toepk mundo enemigo."
+   ]
+  },
   {
    "v": "1.0.116",
    "date": "28-12-2026",
