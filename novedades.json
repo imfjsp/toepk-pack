@@ -1,6 +1,18 @@
 {
- "latest": "1.0.118",
+ "latest": "1.0.119",
  "versions": [
+  {
+   "v": "1.0.119",
+   "date": "28-12-2026",
+   "title": "Forja de estrellas",
+   "changes": [
+    "Nuevo NPC: Hefir, el Forjador de Estrellas. Sube tus armaduras especiales, del pack y de todos los mods, hasta 5 estrellas.",
+    "Cada estrella mejora la pieza y pide monedas, experiencia, materiales y un encargo que se cumple con la pieza puesta.",
+    "Con todo el set a 3 estrellas despierta un poder propio de ese set; con 4 dejas una estela y con 5 te rodea su aura completa.",
+    "En la forja también pones y quitas runas, pasas encantamientos a libros, reparas, traspasas estrellas y descompones armaduras.",
+    "Las mejoras de las armaduras de T.O ahora son estrellas. Lo que pagaste por las de antes vuelve a tu banco."
+   ]
+  },
   {
    "v": "1.0.118",
    "date": "28-12-2026",
