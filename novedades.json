@@ -1,6 +1,15 @@
 {
- "latest": "1.0.115",
+ "latest": "1.0.116",
  "versions": [
+  {
+   "v": "1.0.116",
+   "date": "28-12-2026",
+   "title": "Corazones rotos por niveles",
+   "changes": [
+    "Los enemigos con corazón roto ya no siempre niegan todo el robo de vida: cada uno niega el 25, 50, 75 o 100 %, y el número sale junto al corazón.",
+    "Si hay dos cerca no se suman: cuenta el más fuerte."
+   ]
+  },
   {
    "v": "1.0.115",
    "date": "28-12-2026",
