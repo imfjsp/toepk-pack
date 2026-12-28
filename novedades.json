@@ -1,6 +1,15 @@
 {
- "latest": "1.0.111",
+ "latest": "1.0.112",
  "versions": [
+  {
+   "v": "1.0.112",
+   "date": "27-12-2026",
+   "title": "Armaduras de T.O y recetas de Cataclysm",
+   "changes": [
+    "Las armaduras de T.O Magic 'n Extras protegen como los sets de T'O EPK de su nivel.",
+    "El Ojo mecánico y otros 5 objetos de Cataclysm se pueden fabricar otra vez en la mesa de crafteo."
+   ]
+  },
   {
    "v": "1.0.111",
    "date": "27-12-2026",
