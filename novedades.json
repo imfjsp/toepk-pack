@@ -1,14 +1,17 @@
 {
- "latest": "1.0.123",
+ "latest": "1.0.124",
  "versions": [
   {
-   "v": "1.0.123",
+   "v": "1.0.124",
    "date": "29-12-2026",
-   "title": "Faro de calma",
+   "title": "El Archimago despierta",
    "changes": [
-    "Objeto nuevo: el Faro de calma. Se pone en el suelo y tiene dos modos.",
-    "En Calma no aparecen monstruos alrededor: ideal para tu base.",
-    "En Señuelo los monstruos caminan hacia él: ideal para cazar con amigos."
+    "Cripta del eclipse: el jefe pelea en el centro, con menos vida, muchos efectos nuevos y un sello que te deja sin magia.",
+    "En su eclipse, quien no esté en la luz cae al suelo. ¡Levántalo!",
+    "Menos enemigos en grupo, con rachas y portadores del sol.",
+    "Cristales arcanos sin fin: camina por el aire todo lo que quieras.",
+    "Los dragones salvajes duermen en su nido y sus huevos se crían más fácil.",
+    "En el spawn ya nadie recibe daño."
    ]
   }
  ]
