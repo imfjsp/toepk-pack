@@ -1,15 +1,14 @@
 {
- "latest": "1.0.120",
+ "latest": "1.0.121",
  "versions": [
   {
-   "v": "1.0.120",
+   "v": "1.0.121",
    "date": "29-12-2026",
-   "title": "Ajustes en la forja de estrellas",
+   "title": "Núcleo de portal",
    "changes": [
-    "Ajustes en la interfaz del herrero de estrellas: más grande y con letras fáciles de leer.",
-    "El herrero se ve mucho más grande dentro de la ventana.",
-    "Al poner una armadura, el herrero la coloca en su yunque y la martilla.",
-    "Chispas y destellos en cada martillazo."
+    "Objeto nuevo: el Núcleo de portal. Abre tu mapa, elige un lugar y crúzalo.",
+    "El mapa muestra hasta dónde llega el portal.",
+    "Animaciones y efectos nuevos al abrirlo, al cruzarlo y al llegar."
    ]
   }
  ]
