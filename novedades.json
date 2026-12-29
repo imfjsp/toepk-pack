@@ -1,14 +1,14 @@
 {
- "latest": "1.0.122",
+ "latest": "1.0.123",
  "versions": [
   {
-   "v": "1.0.122",
+   "v": "1.0.123",
    "date": "29-12-2026",
-   "title": "Cristales arcanos",
+   "title": "Faro de calma",
    "changes": [
-    "Objeto nuevo: los Cristales arcanos. Salta en el aire y se abre un suelo de cristal bajo tus pies.",
-    "Perfectos para construir en las alturas: el suelo se queda mientras haya alguien encima.",
-    "Animaciones, luces y sonidos nuevos."
+    "Objeto nuevo: el Faro de calma. Se pone en el suelo y tiene dos modos.",
+    "En Calma no aparecen monstruos alrededor: ideal para tu base.",
+    "En Señuelo los monstruos caminan hacia él: ideal para cazar con amigos."
    ]
   }
  ]
