@@ -1,18 +1,15 @@
 {
- "latest": "1.0.125",
+ "latest": "1.0.126",
  "versions": [
   {
-   "v": "1.0.125",
+   "v": "1.0.126",
    "date": "29-12-2026",
-   "title": "El Archimago despierta",
+   "title": "Pergamino de sellado",
    "changes": [
-    "Cripta del eclipse: el jefe pelea en el centro, con menos vida, muchos efectos nuevos y un sello que te deja sin magia.",
-    "En su eclipse, quien no esté en la luz cae al suelo. ¡Levántalo!",
-    "Menos enemigos en grupo, con rachas y portadores del sol.",
-    "Cristales arcanos sin fin: camina por el aire todo lo que quieras.",
-    "Los dragones salvajes duermen en su nido y sus huevos se crían más fácil.",
-    "En el spawn ya nadie recibe daño.",
-    "Arreglado: el juego se cerraba al entrar al servidor."
+    "Clic derecho en un cofre, un animal o un aldeano: lo cargas en la espalda.",
+    "Clic derecho en el suelo: lo sueltas.",
+    "El cofre viaja con todo lo que tiene dentro.",
+    "Todos ven lo que llevas."
    ]
   }
  ]
