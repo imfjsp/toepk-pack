@@ -1,8 +1,8 @@
 {
- "latest": "1.0.124",
+ "latest": "1.0.125",
  "versions": [
   {
-   "v": "1.0.124",
+   "v": "1.0.125",
    "date": "29-12-2026",
    "title": "El Archimago despierta",
    "changes": [
@@ -11,7 +11,8 @@
     "Menos enemigos en grupo, con rachas y portadores del sol.",
     "Cristales arcanos sin fin: camina por el aire todo lo que quieras.",
     "Los dragones salvajes duermen en su nido y sus huevos se crían más fácil.",
-    "En el spawn ya nadie recibe daño."
+    "En el spawn ya nadie recibe daño.",
+    "Arreglado: el juego se cerraba al entrar al servidor."
    ]
   }
  ]
