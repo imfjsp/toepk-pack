@@ -1,14 +1,14 @@
 {
- "latest": "1.0.121",
+ "latest": "1.0.122",
  "versions": [
   {
-   "v": "1.0.121",
+   "v": "1.0.122",
    "date": "29-12-2026",
-   "title": "Núcleo de portal",
+   "title": "Cristales arcanos",
    "changes": [
-    "Objeto nuevo: el Núcleo de portal. Abre tu mapa, elige un lugar y crúzalo.",
-    "El mapa muestra hasta dónde llega el portal.",
-    "Animaciones y efectos nuevos al abrirlo, al cruzarlo y al llegar."
+    "Objeto nuevo: los Cristales arcanos. Salta en el aire y se abre un suelo de cristal bajo tus pies.",
+    "Perfectos para construir en las alturas: el suelo se queda mientras haya alguien encima.",
+    "Animaciones, luces y sonidos nuevos."
    ]
   }
  ]
