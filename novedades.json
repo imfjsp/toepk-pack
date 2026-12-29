@@ -1,15 +1,13 @@
 {
- "latest": "1.0.126",
+ "latest": "1.0.132",
  "versions": [
   {
-   "v": "1.0.126",
+   "v": "1.0.132",
    "date": "29-12-2026",
-   "title": "Pergamino de sellado",
+   "title": "Hada guardiana",
    "changes": [
-    "Clic derecho en un cofre, un animal o un aldeano: lo cargas en la espalda.",
-    "Clic derecho en el suelo: lo sueltas.",
-    "El cofre viaja con todo lo que tiene dentro.",
-    "Todos ven lo que llevas."
+    "Nuevo artefacto: un hada que te cura, te cubre con su escudo y te salva de la muerte.",
+    "Los artefactos ya no se pueden fabricar."
    ]
   }
  ]
