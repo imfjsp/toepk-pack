@@ -1,0 +1,12 @@
+name = "Kaleidoscope Grilling"
+filename = "kaleidoscope_grilling-1.1.1-forge1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "b7792ed45fa4202d2a4e2713c0397b25a3625e5bd9c7d45c83eca27fdebb4de27a1c33bb4d39f604941fbd7d1131cc76e665afec0b1ee7cb4d4774f377b186a5"
+url = "https://cdn.modrinth.com/data/LPZkep5R/versions/dwwwzjdV/kaleidoscope_grilling-1.1.1-forge1.20.1.jar"
+
+[update.modrinth]
+mod-id = "LPZkep5R"
+version = "dwwwzjdV"

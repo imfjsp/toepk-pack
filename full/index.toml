@@ -2753,6 +2753,11 @@ hash = "df9c37d1d69b430100311281c57f4d467aa10c37acd0fb6968bf000ea436abe6"
 metafile = true
 
 [[files]]
+file = "mods/fancy-tab-sections.pw.toml"
+hash = "9fd8e4a3ba507592726176a458db29bdfdea14fdcd23876b11d4ecd3da313d8d"
+metafile = true
+
+[[files]]
 file = "mods/fancy-trail.pw.toml"
 hash = "0fc0db250319ffbfa48fa5e0b49a3e63d4e2ceb264b5f06ad8b82116fd563e86"
 metafile = true
@@ -3003,6 +3008,11 @@ hash = "b28e965ad3cf55ebf4525571075f6a2f0a4097abc7feccd0828cc2ded8aa51d5"
 metafile = true
 
 [[files]]
+file = "mods/kaleidoscope-grilling.pw.toml"
+hash = "d66db262cb7a67ed6f556201eab42c2a5bcc17afd9d15431b82d88ca15345c28"
+metafile = true
+
+[[files]]
 file = "mods/knight-lib.pw.toml"
 hash = "cb349fdef057a1f25c7d7e8aa12d915a4a6481c531615bfb5af5742c7e0a84cc"
 metafile = true
@@ -3044,7 +3054,7 @@ metafile = true
 
 [[files]]
 file = "mods/libtooltips.pw.toml"
-hash = "3d972ef1ed307c34e1395d5ed6303a85e87d43295575c093a5c8e54f04e27cc0"
+hash = "614535e028bbe5fd52cd42b750b6327731bd2ee7e062a013dfea3558851613d0"
 metafile = true
 
 [[files]]
@@ -3493,6 +3503,16 @@ hash = "de94d37bfb41cb75e13b0e821f1e6bee6504a820ea064a3e013894ecf0a600d2"
 metafile = true
 
 [[files]]
+file = "mods/starcatcher.pw.toml"
+hash = "c0950c967b649bf0893b669e8609454e06bdf75012a587331f5cdd115e35e779"
+metafile = true
+
+[[files]]
+file = "mods/starcatchers-delight.pw.toml"
+hash = "cd3bd2fa600894dfa9ae2ac8809b1fa170b48823da57d6dc367c8e83d99708de"
+metafile = true
+
+[[files]]
 file = "mods/structure-layout-optimizer.pw.toml"
 hash = "715c605d6e2a206c51d5a1141aa617e596cae05a6fcb552211596b55dc1f5da5"
 metafile = true
@@ -3515,6 +3535,11 @@ metafile = true
 [[files]]
 file = "mods/thalassophobia.pw.toml"
 hash = "32852eb05f841ece22c24ddf8425e4005a1a237baecb5ddf96b41a0475f724b4"
+metafile = true
+
+[[files]]
+file = "mods/tide.pw.toml"
+hash = "e473fbc91f0d0383d86ae392178f12dc08dd87db26cf06b4b417129b2016aadb"
 metafile = true
 
 [[files]]
@@ -3578,6 +3603,11 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "6b6478d8cd9e45c1203161fbaa910b1613fe1bdd3e1dea83ac3ce467e970d46b"
+metafile = true
+
+[[files]]
+file = "mods/wds-selling-bin.pw.toml"
+hash = "ae4b6f901a343903059cfeee177c82775b641e98e000ccc856d1778b709a8b77"
 metafile = true
 
 [[files]]

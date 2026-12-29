@@ -1,0 +1,12 @@
+name = "LibTooltips"
+filename = "libtooltips-4.0-FORGE-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "776961ac74af9353c69ade042e3060783b97531116cdfd69f596645ea6bdbc538d9e157ef428618d177012c23ab6dc2f47c78a7ea77a14cc5b0d576f564507cb"
+url = "https://cdn.modrinth.com/data/L95W3cqk/versions/KxEZ2MH4/libtooltips-4.0-FORGE-1.20.1.jar"
+
+[update.modrinth]
+mod-id = "L95W3cqk"
+version = "KxEZ2MH4"

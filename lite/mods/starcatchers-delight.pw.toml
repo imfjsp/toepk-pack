@@ -1,0 +1,12 @@
+name = "Starcatcher's Delight"
+filename = "starcatcher_delight-4.1-FORGE-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "2446b1395a669cee10289cb3c60a8940bcc9a32fe61b7d5f396332a676b6b7f3ae365dfbbdf6f006a7b1124a20e8e245437a456bcb3fa4364168f217b534e8be"
+url = "https://cdn.modrinth.com/data/NCXwQVxD/versions/hqDiabRQ/starcatcher_delight-4.1-FORGE-1.20.1.jar"
+
+[update.modrinth]
+mod-id = "NCXwQVxD"
+version = "hqDiabRQ"

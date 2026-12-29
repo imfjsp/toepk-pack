@@ -1,0 +1,12 @@
+name = "Fancy Tab Sections"
+filename = "fancytabsections-7.0-FORGE-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "8f0ea3097b77ab8e0a4402fc1cca7ca78d966510b4b68fda9ca70f24c7e2a0927cedbd452e704e4fc429b8f7a5e216d3a23605ed8585a45a1401a5fc947bae44"
+url = "https://cdn.modrinth.com/data/K0NYarUG/versions/DWjIwSi8/fancytabsections-7.0-FORGE-1.20.1.jar"
+
+[update.modrinth]
+mod-id = "K0NYarUG"
+version = "DWjIwSi8"

@@ -1,0 +1,12 @@
+name = "wd's Selling Bin"
+filename = "selling_bin-2.2-FORGE-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "b894038a50fc3e88d1c033ef4bad916c16de5ae38b49e829e6c0c0e219ae191d5f2a1d0b901c952cf8e1d9406d374fbf23f5357b2989c85ea4ba65b7372798b5"
+url = "https://cdn.modrinth.com/data/niDbB1Li/versions/rZ42ygwe/selling_bin-2.2-FORGE-1.20.1.jar"
+
+[update.modrinth]
+mod-id = "niDbB1Li"
+version = "rZ42ygwe"

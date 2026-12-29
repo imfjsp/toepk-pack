@@ -1,0 +1,12 @@
+name = "Tide 2"
+filename = "tide-forge-1.20.1-2.1.1-hotfix.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "f1c225b898655599cfa6906f7a18f4a6f42ed9ffda8ee6f9195f341d98663201c2d27eac21396defca30e14ecffeab400da99b121db3f483642f1ead70a7b4ca"
+url = "https://cdn.modrinth.com/data/die1AF7i/versions/umdDq2ok/tide-forge-1.20.1-2.1.1-hotfix.jar"
+
+[update.modrinth]
+mod-id = "die1AF7i"
+version = "umdDq2ok"

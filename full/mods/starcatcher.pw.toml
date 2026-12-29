@@ -1,0 +1,12 @@
+name = "Starcatcher"
+filename = "starcatcher-6.4-FORGE-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha512"
+hash = "5a784042e2520c9d45c40897dc09274b68000ca4754df9f4175b5689f336cebc1a665f022d3b4a9db96ac60a74ad2ac744a4d0ec3ffb610d336f5a281aa88562"
+url = "https://cdn.modrinth.com/data/h2jXvxNR/versions/rZNYjb4D/starcatcher-6.4-FORGE-1.20.1.jar"
+
+[update.modrinth]
+mod-id = "h2jXvxNR"
+version = "rZNYjb4D"
