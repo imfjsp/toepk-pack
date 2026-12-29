@@ -737,6 +737,10 @@ file = "config/deeperdarker-common.toml"
 hash = "8cbd895ecaf34f553f3fc87b5009edcfad3f22fbc44c85d2364b3dd50b38d1b5"
 
 [[files]]
+file = "config/draconicimpulse-common.toml"
+hash = "549cfbb47e134abc8156ffb53e5d15a309d08dc5256455853514eaa9b64523ec"
+
+[[files]]
 file = "config/dungeon_crawl.toml"
 hash = "ff56eb5193313c4e0acabe78b8179e14144391fced80f43aef8890b7b181c0f5"
 
@@ -3120,8 +3124,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.126.jar"
-hash = "ca2e0a64e94b19b76baee3ede4bd3bd324ee80532baae5758b1b85a6a86a2a2b"
+file = "mods/toepk-1.0.127.jar"
+hash = "00100b2aeb242116df1758fa6465e9a7abf6873c82d1a9b93fdfccf51e4afc7b"
 
 [[files]]
 file = "mods/toepk-servidor-1.2.0.jar"

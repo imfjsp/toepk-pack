@@ -758,7 +758,7 @@ hash = "71d740a537445a42ca6971017820e63adf956d11c005702cdbbb6f31033f1e41"
 
 [[files]]
 file = "config/draconicimpulse-common.toml"
-hash = "b7c2dfab2a11232df731197bef5808871487bd8b85b2942d62cb55a5da7aa50a"
+hash = "549cfbb47e134abc8156ffb53e5d15a309d08dc5256455853514eaa9b64523ec"
 
 [[files]]
 file = "config/dungeon_crawl.toml"
@@ -3548,8 +3548,8 @@ hash = "0322f3682b3b7789baa121a26a96f4469963648fdcbe7f3c065752358f395fc1"
 metafile = true
 
 [[files]]
-file = "mods/toepk-1.0.126.jar"
-hash = "ca2e0a64e94b19b76baee3ede4bd3bd324ee80532baae5758b1b85a6a86a2a2b"
+file = "mods/toepk-1.0.127.jar"
+hash = "00100b2aeb242116df1758fa6465e9a7abf6873c82d1a9b93fdfccf51e4afc7b"
 
 [[files]]
 file = "mods/toepktweaks-1.0.4.jar"

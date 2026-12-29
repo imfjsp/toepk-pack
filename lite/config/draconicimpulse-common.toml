@@ -1,0 +1,145 @@
+
+#Common gameplay settings for Draconic Impulse.
+[gameplay]
+	#Allow walking on adult dragons and dismounting mid-air onto a hovering dragon.
+	enableWalkableDragonBack = true
+	#Push nearby mobs away when a dragon lands hard from flight.
+	enableLandingKnockback = true
+	#Weather and biome flight bonuses: Lightning flies faster in rain/storms, Ice glides longer in cold biomes, Fire climbs faster in hot biomes and the Nether.
+	enableElementalFlightAdvantages = true
+	#Break leaves, snow layers, and vines during Aerial Sprint (respects mobGriefing).
+	enableSprintFoliageBreak = true
+	#Deal AoE damage on heavy landings scaled by fall height (max 80, skips owner and riders).
+	enableLandingImpactDamage = true
+	#Tamed adult dragons roar to scare off weak mobs (<= 20 HP) targeting nearby players.
+	enableIntimidatingRoar = true
+	#Prevent dragon abilities from damaging or knocking back allies, pets, and mounts.
+	dragonFriendlyFireProtection = false
+	#Dragons killed mid-air fall and crash into the ground.
+	enableDragonAerialDeathCrash = true
+	#Allow aerial death crashes to carve a crater (respects mobGriefing).
+	dragonDeathCrashBreaksBlocks = false
+	#Gradually remove dead dragon corpses and skeletons over time.
+	enableDragonBoneDecay = true
+	#Minutes before dead dragon corpses and skeletons decay.
+	#Range: 1 ~ 240
+	dragonBoneDecayMinutes = 20
+	#Multiplier applied to dragon breath damage (0.0 deals no breath damage).
+	#Range: 0.0 ~ 5.0
+	dragonBreathDamageMultiplier = 1.0
+	#Scales dragon breath reach in blocks; synced with clients.
+	#Range: 0.25 ~ 2.0
+	dragonBreathRangeMultiplier = 1.0
+
+[dragon_whistle]
+	#Allow using a bound Dragon Whistle while falling to summon a mid-air catch.
+	enableAerialWhistleRescue = true
+	#Max block range for Dragon Whistle calls and aerial rescues.
+	#Range: 32 ~ 512
+	whistleMaxRange = 160
+
+[dragon_skills]
+	#Master toggle for dragon spells, casting, wild dragon spells, and skill HUD.
+	enableDragonSpells = true
+	#Global damage multiplier for dragon spells.
+	#Range: 0.1 ~ 20.0
+	dragonSkillDamageMultiplier = 1.0
+	#Global mana cost multiplier for dragon spells (0.0 = free).
+	#Range: 0.0 ~ 10.0
+	dragonSkillManaCostMultiplier = 1.0
+	#Lets unpiloted tamed dragons cast Primitive spells in combat when Iron's Spellbooks is installed.
+	tamedDragonsCastSpells = false
+	#If false, autonomous tamed dragon spells will not ignite fires or alter blocks.
+	tamedDragonSpellGriefing = false
+
+[wild_dragon_magic]
+	#Allow wild dragons to cast Primitive spells matching their element and stage (requires Iron's Spellbooks).
+	enableWildDragonSpells = false
+	#Cooldown in seconds between wild dragon spell casts.
+	#Range: 4 ~ 60
+	wildDragonSpellCooldownSeconds = 12
+	#Damage multiplier for spells cast by wild dragons.
+	#Range: 0.0 ~ 5.0
+	wildDragonSpellDamageMultiplier = 0.6
+	#When false, wild dragon spells cannot set blocks on fire or destroy terrain.
+	wildDragonSpellGriefing = true
+
+[ultimate_sacrifice_spells]
+	#Enable Tier 5 sacrifice ultimates (Draconic Supernova, Eternal Winter, Heaven's Ruin).
+	enableUltimateSacrificeSpells = true
+	#True sacrifices the dragon on cast; false leaves it alive at low health with a long cooldown.
+	ultimateKillsDragon = true
+	#Mana cost to cast a Tier 5 dragon ultimate.
+	#Range: 1 ~ 1000000
+	ultimateSpellManaCost = 25000
+	#Area damage dealt by Tier 5 dragon ultimates.
+	#Range: 1.0 ~ 100000.0
+	ultimateSpellDamage = 1230.0
+	#Terrain destruction scale for Tier 5 ultimates (0.0 disables).
+	#Range: 0.0 ~ 3.0
+	supremeTerrainDestructionScale = 1.0
+
+[creatures]
+	#Smooth the grab path when a Cyclops lifts a mob to eat it.
+	enableCyclopsEatGrabSmoothing = true
+	#Damage needed while grabbed by a Cyclops to break free.
+	#Range: 1.0 ~ 200.0
+	cyclopsGrabEscapeDamage = 18.0
+	#Cooldown in seconds before a Cyclops can grab a target again.
+	#Range: 0.0 ~ 60.0
+	cyclopsGrabCooldownSeconds = 3.0
+	#Disable upward buoyancy so Hippocampi stay submerged underwater.
+	enableHippocampusSubmergedBehavior = true
+
+[world_and_sky_dragons]
+	#Restrict surface dragon roosts to mountain peaks at or above roostMinY.
+	enableMountainPeakRoosts = true
+	#Minimum Y level for surface dragon roosts.
+	#Range: 64 ~ 300
+	roostMinY = 120
+	#Minimum height above surrounding terrain for roosts (0 disables).
+	#Range: 0 ~ 64
+	roostMinProminence = 0
+	#Spawn wild stage 3 dragons flying at high altitude in the Overworld.
+	enableSkyRoamingDragons = false
+	#Minimum cruising Y level for sky-roaming dragons.
+	#Range: 140 ~ 360
+	skyDragonMinY = 220
+	#Maximum cruising Y level for sky-roaming dragons.
+	#Range: 160 ~ 380
+	skyDragonMaxY = 330
+	#Interval in seconds between sky dragon spawn checks.
+	#Range: 10 ~ 600
+	skyDragonSpawnCheckSeconds = 45
+	#Chance per check to spawn a sky dragon when below the nearby cap.
+	#Range: 0.01 ~ 1.0
+	skyDragonSpawnChance = 0.35
+	#Max sky-roaming dragons allowed near a player.
+	#Range: 1 ~ 12
+	skyDragonMaxNearby = 2
+	#Relative weight for Stage 1 sky spawns (0 disables).
+	#Range: 0 ~ 10000
+	skySpawnStage1Weight = 0
+	#Weight for Stage 2 dragons in the sky spawner.
+	#Range: 0 ~ 10000
+	skySpawnStage2Weight = 0
+	#Stage 3 spawn weight; used as fallback if all stage weights are 0.
+	#Range: 0 ~ 10000
+	skySpawnStage3Weight = 100
+	#Relative chance weight for Stage 4 sky dragons.
+	#Range: 0 ~ 10000
+	skySpawnStage4Weight = 0
+	#Weight for Stage 5 dragons spawning in the sky.
+	#Range: 0 ~ 10000
+	skySpawnStage5Weight = 0
+	#Idle seconds before a provoked sky dragon returns to cruising altitude.
+	#Range: 10 ~ 300
+	skyDragonCalmReturnSeconds = 45
+	#Allow wild airborne dragons to fight each other.
+	enableSkyDragonAirFights = true
+	#Allow wild airborne dragons of the same element to fight.
+	skyDragonFightSameType = false
+	#Block range for wild airborne dragon fight detection.
+	#Range: 24 ~ 160
+	skyDragonFightRange = 72
+

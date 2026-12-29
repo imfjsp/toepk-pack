@@ -101,7 +101,7 @@
 	#Range: 0 ~ 64
 	roostMinProminence = 0
 	#Spawn wild stage 3 dragons flying at high altitude in the Overworld.
-	enableSkyRoamingDragons = true
+	enableSkyRoamingDragons = false
 	#Minimum cruising Y level for sky-roaming dragons.
 	#Range: 140 ~ 360
 	skyDragonMinY = 220
