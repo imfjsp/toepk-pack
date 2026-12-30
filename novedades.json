@@ -1,13 +1,13 @@
 {
- "latest": "1.0.132",
+ "latest": "1.0.133",
  "versions": [
   {
-   "v": "1.0.132",
-   "date": "29-12-2026",
-   "title": "Hada guardiana",
+   "v": "1.0.133",
+   "date": "30-12-2026",
+   "title": "La catedral de Thanatos",
    "changes": [
-    "Nuevo artefacto: un hada que te cura, te cubre con su escudo y te salva de la muerte.",
-    "Los artefactos ya no se pueden fabricar."
+    "Una nueva cripta se está levantando: su nave ya está en pie, con sellos de luz, trampas y nuevos enemigos.",
+    "Aún no se puede entrar: se abrirá cuando esté terminada."
    ]
   }
  ]
