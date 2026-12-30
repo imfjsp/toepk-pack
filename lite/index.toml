@@ -3266,8 +3266,8 @@ file = "mods/toepk-1.0.132-r2.jar"
 hash = "a8d218125d640d9082758de949f0707eb48e27f5887cefabceac8769eff4ad16"
 
 [[files]]
-file = "mods/toepktweaks-1.0.4.jar"
-hash = "b46f541b4c8aee9e309203132da0adeb1ae3ba6f56d6d9c457058cbcf293345d"
+file = "mods/toepktweaks-1.0.4-r2.jar"
+hash = "cc9cc273013777f412b5c44d56add18bbefee5c272e17194f6fd5c5a34f12a2c"
 
 [[files]]
 file = "mods/txnilib.pw.toml"
