@@ -1,0 +1,23 @@
+name: publicar
+on:
+  push:
+    branches: [publicar-1.0.133]
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: h}
+      - uses: actions/checkout@v4
+        with: {ref: main, path: m}
+      - run: python3 h/publicar.py "$PWD/h" "$PWD/m"
+      - run: |
+          cd m
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "toepk 1.0.133: criptas con nivel propio" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>"
+          git show --stat --oneline HEAD
+          git push origin main
