@@ -1,14 +1,16 @@
 {
- "latest": "1.0.133",
+ "latest": "1.0.134",
  "versions": [
   {
-   "v": "1.0.133",
-   "date": "31-12-2026",
-   "title": "Criptas con nivel propio",
+   "v": "1.0.134",
+   "date": "01-01-2027",
+   "title": "Cambios en la torre maldita",
    "changes": [
-    "Cada cripta tiene su nivel fijo: cobre 10-20, jade 30-40, abisal 50-60, obsidiana 70-80 y eclipse 90-100.",
-    "El nivel de los jugadores, su equipo y los castigos ya no hacen más fuertes a los enemigos de las criptas.",
-    "Los eventos del mundo ya no llegan al interior de las criptas."
+    "Hay cofres de botín en todas las salas de la torre: 2 por sala y 3 en la del rey. Cada jugador tiene su propio botín.",
+    "Los enemigos que quedan se ven marcados a través de las paredes. Con 3 o menos, una flecha señala a los que tienes detrás.",
+    "Los enemigos ya no salen de su piso.",
+    "Las cajas de premio aparecen siempre dentro de la sala.",
+    "El evento tiene un icono nuevo."
    ]
   }
  ]
