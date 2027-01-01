@@ -1,16 +1,15 @@
 {
- "latest": "1.0.134",
+ "latest": "1.0.135",
  "versions": [
   {
-   "v": "1.0.134",
+   "v": "1.0.135",
    "date": "01-01-2027",
-   "title": "Cambios en la torre maldita",
+   "title": "Apuestas en el billar",
    "changes": [
-    "Hay cofres de botín en todas las salas de la torre: 2 por sala y 3 en la del rey. Cada jugador tiene su propio botín.",
-    "Los enemigos que quedan se ven marcados a través de las paredes. Con 3 o menos, una flecha señala a los que tienes detrás.",
-    "Los enemigos ya no salen de su piso.",
-    "Las cajas de premio aparecen siempre dentro de la sala.",
-    "El evento tiene un icono nuevo."
+    "Billar: el pozo queda abierto hasta el saque. Antes se cerraba al sentarse el último jugador.",
+    "Billar: al sentarte en una mesa con apuesta se abre la ventana para entrar al pozo o jugar sin apostar. El saque espera 30 segundos.",
+    "Los textos de técnicas, jefes, eventos y guía son más cortos y claros.",
+    "Ya no sale el mensaje «La cripta guardaba: Aire»."
    ]
   }
  ]
